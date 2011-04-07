@@ -1,1 +1,1 @@
-Welcome to the archi wiki!
+Welcome to the Archi wiki!
