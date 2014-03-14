@@ -1,6 +1,6 @@
 ## Introduction
 ### Objective
-The goal of this page is to collecte as many feature requests as possible and group them into topics that make sens as a whole. Grouping them by use case could also be a potential reusable material for the ["Tips & Tricks" website section](http://www.archimatetool.com/res/tips). The idea being to see the whole enterprise and thus focus on several workflows/use cases Architects develop around Archi.
+The goal of [this section](Feature-Requests-and-Roadmap) is to collecte as many feature requests as possible and group them into topics that make sens as a whole. Grouping them by use case could also be a potential reusable material for the ["Tips & Tricks" website section](http://www.archimatetool.com/res/tips). The idea being to see the whole enterprise and thus focus on several workflows/use cases Architects develop around Archi.
 
 ### Workflow example
 #### Create and share a baseline model
