@@ -2,7 +2,7 @@ _The goal of this section is to collecte as many feature requests as possible an
 
 _Please see the [guidelines page](Feature-requests-and-roadmap-\(guidelines\)) before contributing._
 
-_If you want to discuss some potential edits before doing them, you can use the [discussion page](Feature-requests-and-roadmap-\(discussion\))_
+_If you want to discuss some potential edits before doing them, you can use the [discussion page](Feature-requests-and-roadmap-\(discussion\))._
 
 ## Uncategorized feature request
 This is the default category used when collecting information from various sources
