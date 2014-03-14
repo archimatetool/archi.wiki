@@ -17,3 +17,8 @@ Typical workflow followed when one starts doing EA:
 * **Rationale:** why this seems needed, in which context
 * **Use cases:** example of use cases where this feature can be used
 * **Description:** details about the feature, its use or possible implementations
+
+### Proposed Wiki Organization
+Each workflow or topic should have its own section. A summary of the workflow/topic should present it in brief and a link to a more detailed page can be added. A good way to document this workflow is to create a small ArchiMate view of the process alongside with supported application services or functions.
+
+Then we should find the list of feature requests using the proposed template. Don't hesitate to create a dedicated page if the associated description starts growing.
