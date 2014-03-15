@@ -1,6 +1,6 @@
 So you'd like to add a patch or a feature to Archi. How should you do it?
 
-Here's some quick points to get the ball rolling in no particular order. Please contribute to this page with your experiences and guidance. We can then tidy it up into sections later.
+Here's some key points in no particular order. Please contribute to this page with your experiences and guidance. We can then tidy it up later.
 
 * See [Using Pull Requests - GitHub Help](https://help.github.com/articles/using-pull-requests)
 * The default branch for Archi is the "develop" branch. Once you've forked the Archi repository, check out the "develop" branch. This is where we do the development work.
