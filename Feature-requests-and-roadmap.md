@@ -4,6 +4,10 @@ _Please read the [guidelines](Feature-requests-and-roadmap-\(guidelines\)) befor
 
 _If you want to discuss some potential edits before doing them, you can use the [discussion page](Feature-requests-and-roadmap-\(discussion\))._
 
+# THIS IS STILL IN CONSTRUCTION
+_I'm basically copying here all answers I got to my posts on LinkedIn and Archi's user forum. This will obviously take some time to make all this digest._
+_Jean-Baptiste Sarrodie (17/3/2014)_
+
 ## Uncategorized feature request
 This is the default category used when collecting information from various sources
 
