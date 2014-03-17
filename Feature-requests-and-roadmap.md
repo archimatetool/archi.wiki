@@ -14,7 +14,10 @@ This is the default category used when collecting information from various sourc
 #### Model repository, 
 * **Rationale:** This will allow team to collaborate on a common models set. Models in repository are easy to be integrated, exported, imported, analyzed, reported and trustworthy.
 * **Use cases:** Team cooperation
-* **Description:** Need collaborations and Versioning. Judith_Jones@LinkedIn could contribute requirements and help in testing.
+* **Description:**
+ * Need collaborations and Versioning. Judith_Jones@LinkedIn could contribute requirements and help in testing.
+ * A repository with 'tagging' so that multi-version models and model elements can be maintained. This will allow for multiple versions of a model to be in production at any point-in-time.
+ * Secondly, any quantitative performance analysis of models as they are adapted will be more easily compared against performance analysis of past models, for example, if particular bottlenecks in different tagged versions are able to be compared (the Properties of the Elements can be captured n the repository at each point-in-time based on the 'tags', and these Properties could hold Response Times, Frequency of events being triggered, etc.). See [this post on LinkedIn](http://www.linkedin.com/groups/Is-there-anyone-who-uses-50758.S.5831485904207773699)
 
 #### UI enhancements
 * **Rationale:** 
