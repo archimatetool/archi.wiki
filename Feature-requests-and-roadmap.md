@@ -110,13 +110,3 @@ The tabular view could be editable to allow for each update of properties across
 * **Rationale:** 
 * **Use cases:** For example, that way a property "Plateau" could be defined with values "as-is" or "to-be". The respective viewpoint would then hide/ghost those elements that are not in the corresponding plateau.
 * **Description:** 
-
-#### 
-* **Rationale:** 
-* **Use cases:** 
-* **Description:** 
-
-#### 
-* **Rationale:** 
-* **Use cases:** 
-* **Description:** 
