@@ -19,14 +19,25 @@ This is the default category used when collecting information from various sourc
  * A repository with 'tagging' so that multi-version models and model elements can be maintained. This will allow for multiple versions of a model to be in production at any point-in-time.
  * Secondly, any quantitative performance analysis of models as they are adapted will be more easily compared against performance analysis of past models, for example, if particular bottlenecks in different tagged versions are able to be compared (the Properties of the Elements can be captured n the repository at each point-in-time based on the 'tags', and these Properties could hold Response Times, Frequency of events being triggered, etc.). See [this post on LinkedIn](http://www.linkedin.com/groups/Is-there-anyone-who-uses-50758.S.5831485904207773699)
 
-#### UI enhancements
+#### Miscellaneous UI enhancements
+_This has to be sorted/splitted_
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
  * Ability to change the start/end position of a relationship "line" within the concept symbol. Another small improvement to the UI would be that when I have manually changed the relationship line to be angled (e.g. two 90-degree angles), and I then move one of the concepts it connects, the angles should remain unchanged.
  * If Manhattan option is selected in Connection Router, then add 'handles' to relation line in order to adjust route. 
  * Add Print Preview to File Menu 
- * Add Page Orientation selection (Landscape, Portrait) 
+ * Add Page Orientation selection (Landscape, Portrait)
+ * Customizable default size for symbols in diagrams when pulled from the palette.
+ * A "replace" function to go along with "search".
+ * Add the following standard attributes to elements, relationships, and connectors: timestamp and user initials for creation, timestamp and user initials for last update. These would be displayed on the Main section of the Properties tab. The user initials could be saved in the preferences.
+ * Manual addition of user-defined properties is time-consuming and error-prone. It would be helpful if, for example, a set of properties could be defined for a folder and each new element added to the folder automatically inherited them. Other option: re-usable Property templates.
+ * Controlled manipulations: merge and split operations, type change - so I can change the type of an object, merge two objects, make two connected objects from one... This includes promotion of objects from the Sketch views and Canvases. And why not use model objects in Sketch Views and Canvases.
+ * Present all relations in navigators and magic connector without regard to direction (so I stand on one object and choose either "uses" or "used by", or similar).
+ * Copy views between one model to another model
+ * Merging two elements together (to remove duplicates elements eg)
+ * Find items / relationships / models with property values
+ * The searchbar should search into properties keys **and** values
 
 #### Reporting
 * **Rationale:** 
@@ -35,6 +46,8 @@ This is the default category used when collecting information from various sourc
  * Been able to produce a view centric only report with details and PDF index (Olivier_Rey@LinkedIn created such report)
  * Make Jasper report use SVG/Vector Graphics
  * Add option to render documentation items as Markdown in JasperReport wizard
+ * We should model a report structurally and semantically by defining the structure of the report (chapters, sections, sub-sections, paragraphs) and the structure of the view which this report has on the model, and the relationships between syntactical elements of the reports with the filling of content coming from the nodes navigation within the model (without forgetting the necessary definition of the initial context of the report).
+ * Catalogs, Reports, Matrices, based on queries: All ApplicationComponents, Flow relations with X in property Y. Maybe even diagrams that have a specification for what elements to include in the form of a query: A Collaboration View including everything tagged as "ToBe"
 
 #### Integration, import/export capability
 * **Rationale:** 
@@ -46,9 +59,11 @@ This is the default category used when collecting information from various sourc
 * **Use cases:**
  * Model analysis.
  * Locate and report unused objects.
+ * [Heatmaps](http://sourceforge.net/p/archimate/feature-requests/88/)
  * CMDB synchronization.
  * Scripts in read only mode. This would be mainly for extraction/reporting purposes, offering a similar feature as what BIZZdesign Architect include. No issues with undo/redo stack so can be seen as a potential Archi feature or plugin. If GroovyConsole doesn't integrate well with eclipse, a simple UI can be created.
  * Scripts in update mode. This would be mainly for model maniulation purposes. Undo/redo stack could be an issue, so this could be (at least at the begining) a companion tool, but not integrated into Archi itself. In this case, GroovyConsole UI is  perfect so we just have to focus on EMF integration through [Beans](http://groovy.codehaus.org/Using+the+Eclipse+Modeling+Framework+\(EMF\)) and/or [EMF Builder](http://dinkla.net/en/programming/groovy-emf.html).
+ * A tool for content analysis so that the result could create a color view or text view for instance : What are the application components used by this process ? what processes are impacted by a device failure ? This kind of query should be possible with any element of the base ARCHI.
 * **Description:** After some research, it seams that groovy is a good candidate (can be used as a standalone script engine) and a cool way of doing it is through an embedded groovy console. This would allow us to work on EMF model with the help of EMF Builder and thus access all elements and properties without (to many) issues.
 
 #### Add Images to ArchiMate Views
@@ -85,14 +100,15 @@ This is the default category used when collecting information from various sourc
  * Group elements on subgraphs based on architecture layers and use a Tree Layout Algorithm. This would allow to create a layered view.
  * With all these enhancements, we could create a new concept: the "virtual view". A "virtual view" could be seen as a saved Visualizer context (selected object, rendering configuration). Of course the rendering would never be as good as a manually created view, but this could help managing big models.
 
-#### 
+#### Matrices
 * **Rationale:** 
 * **Use cases:** 
-* **Description:** 
+* **Description:** A customizable tabular view that can display selected propetries and relations between one or two types of elements. "For all Requirements, show me the content of property Name and property X",  "For all Business Functions and all Actors, show me for which combinations a Assignment Relations excist".
+The tabular view could be editable to allow for each update of properties across many elements, or deletion of unwanted properties. The tabular view could be exportable as a rtf document.
 
-#### 
+#### Custom/Property based Viewpoint
 * **Rationale:** 
-* **Use cases:** 
+* **Use cases:** For example, that way a property "Plateau" could be defined with values "as-is" or "to-be". The respective viewpoint would then hide/ghost those elements that are not in the corresponding plateau.
 * **Description:** 
 
 #### 
