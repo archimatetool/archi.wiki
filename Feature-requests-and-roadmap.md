@@ -28,26 +28,62 @@ This is the default category used when collecting information from various sourc
  * Add Print Preview to File Menu 
  * Add Page Orientation selection (Landscape, Portrait) 
 
-#### Properties and profiles management
-* **Rationale:** 
-* **Use cases:** 
-* **Description:** 
-
 #### Reporting
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
  * Been able to produce a view centric only report with details and PDF index (Olivier_Rey@LinkedIn created such report)
+ * Make Jasper report use SVG/Vector Graphics
+ * Add option to render documentation items as Markdown in JasperReport wizard
 
 #### Integration, import/export capability
 * **Rationale:** 
 * **Use cases:** CMDB synchronization
 * **Description:** Import capability with possibility to customize the import with data mapping is a key.
 
-#### Script support
+#### Scripting engine
 * **Rationale:** 
-* **Use cases:** Model analysis. Locate and report unused objects. CMDB synchronization.
+* **Use cases:**
+ * Model analysis.
+ * Locate and report unused objects.
+ * CMDB synchronization.
+ * Scripts in read only mode. This would be mainly for extraction/reporting purposes, offering a similar feature as what BIZZdesign Architect include. No issues with undo/redo stack so can be seen as a potential Archi feature or plugin. If GroovyConsole doesn't integrate well with eclipse, a simple UI can be created.
+ * Scripts in update mode. This would be mainly for model maniulation purposes. Undo/redo stack could be an issue, so this could be (at least at the begining) a companion tool, but not integrated into Archi itself. In this case, GroovyConsole UI is  perfect so we just have to focus on EMF integration through [Beans](http://groovy.codehaus.org/Using+the+Eclipse+Modeling+Framework+\(EMF\)) and/or [EMF Builder](http://dinkla.net/en/programming/groovy-emf.html).
+* **Description:** After some research, it seams that groovy is a good candidate (can be used as a standalone script engine) and a cool way of doing it is through an embedded groovy console. This would allow us to work on EMF model with the help of EMF Builder and thus access all elements and properties without (to many) issues.
+
+#### Add Images to ArchiMate Views
+* **Rationale:** 
+* **Use cases:** 
 * **Description:** 
+
+#### Concepts specialization through properties and "stereotypes"
+* **Rationale:** Ease specialization of concepts without the need to change the meta-model.
+* **Use cases:** 
+* **Description:**
+ * As of today, Archi comes with no predefined list of property name. I suggest to add one named "Stereotype". It could then be used by users to better define some concepts. The goal here is just to avoid users having to type it (and misspell it).
+ * Create a new option in preference to either:
+    * do nothing (same as now),
+    * add "<< _stereotypename_ >>" under all figures and use concept name if no stereotype defined (this would be very close to Gerben naming suggestion to ease readability,
+    * add "<< _stereotypename_ >>" only under figures that are linked to concepts having the "Stereotype" property set.
+<br>![](https://googledrive.com/host/0B0WsokejBIkgQ2d2Tk9ZUXhDWVk/groups/stereotype.png)
+
+#### Pattern Library
+* **Rationale:** 
+* **Use cases:** 
+* **Description:** This would then open a new tab on Archi, listing all views contained on that model. At first  each view would be collapsed, but with ability to be "opened" to see a small version of the view:
+<br>![](http://gdriv.es/miscellaneous/github/PatternFeatureRequest.png)
+<br>The pattern name would be the view name, and hovering would display the view documentation...
+<br>With this "Pattern Library", it could then be really easy to add a whole bunch of elements and relation to a new model (without having to open a model, the view, selecting all, copying, switch to the model being edited, pasting, removing unwanted "(copy)" suffixes...).
+<br>So basically its a kind of enhanced copy/past buffer.
+
+#### Enhanced Visualizer / Virtual Views
+* **Rationale:** 
+* **Use cases:** 
+* **Description:**
+ * Use real archimate figures. This would make image export more attractive.
+ * Filter element types through archimate viewpoints. On rich models, the Visualizer output gets clutter. Been able to apply dynamic viewpoint would allow to focus on context dependent needs.
+ * Group elements on subgraphs based on architecture layers and use a Tree Layout Algorithm. This would allow to create a layered view.
+ * With all these enhancements, we could create a new concept: the "virtual view". A "virtual view" could be seen as a saved Visualizer context (selected object, rendering configuration). Of course the rendering would never be as good as a manually created view, but this could help managing big models.
 
 #### 
 * **Rationale:** 
