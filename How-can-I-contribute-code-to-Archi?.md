@@ -2,7 +2,7 @@ So you'd like to add a patch or a feature to Archi. How should you do it?
 
 ### Things to consider
 
-If your planned contribution is providing some new functionality it may be better to discuss it first by opening a new Issue. This way we can discuss how, or if, it will fit into the roadmap.
+If your planned contribution is to provide new functionality please present it first by opening a new Issue. This way we can discuss how, or if, it will fit into the roadmap. It may be that the feature will fit into another proposal or it is dependent on something else.
 
 ### Contribution Overview
 
