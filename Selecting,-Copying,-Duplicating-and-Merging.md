@@ -1,6 +1,6 @@
 This page is some thoughts about how copying and pasting elements in Archi currently works, how I think it could be improved, and how this could be implemented. This page is meant to be temporary, but may eventually become the basis of the documentation for these processes in Archi, if Phil agrees that the changes are desirable.
 
-The focus is on supporting the user, both such that the actions are not surprising, and such that one gets a few more possibilities when copy-paste than is currently supported. 
+The focus is on supporting the user, both such that the actions are not surprising, and such that one gets a few more possibilities when copy-paste than is currently supported. (However, this page is not meant to be read by users, but only by developers).
 
 Relevant issues currently are https://github.com/Phillipus/archi/issues/60 and https://github.com/Phillipus/archi/issues/26. More may be relevant.
 
@@ -24,4 +24,21 @@ Archi internally differs between Archimate elements, and Diagram elements. Archi
 
 Every Diagram element have an associated Archimate element, but Archimate elements can exist without any associated Diagram elements.
 
-When the user manipulates elements in views, he is manipulating Diagram elements. For some operations, such as naming, the associated Archimate element will be manipulated too, for others, such as the color, only the Diagram element is affected.
+When the user manipulates elements in views, he is manipulating Diagram elements. For some operations, such as naming, the associated Archimate element will be manipulated too, for others, such as the color, only the Diagram element is affected. When the user manipulates elements in the view, he is manipulating Archimate elements, and for many operations, the associated elements will not be affected. For others, such as a delete, the associated elements will absolutely be affected.
+
+### Notation for elements, objects and relation
+
+In the following, assume the following notation:
+
+ * S notes a selection
+
+### Selecting elements
+
+When selecting in the model tree, the archimate elements from the model are selected, and worked upon. A selection therefore contains a set (possibly with duplicates?) of archimate elements, which we can write like this S = SM = {AE0, AE1, ...} = {AO0, AO1, ..., AR0, AR1, ...}, where AE are archimate elements, divided into AO (archimate objects) and AR, (archimate relations).
+
+When selecting in the views (diagrams), the diagram elements are selected. In this case, we can write S = SD = {DE0, DE1, ...} = {DO0, DO1, ..., DR0, DR1, ...}, where DE are diagram elements, divided into DO (diagram objects) and DR (archimate relations). (Again, duplicates may be a possibility?)
+
+In some cases, when selecting a DE, the visual feedback is different from the actual selection that archimate gives. This is true when the DE is a container, where other DE's are nested inside. Assume that DO0 is an object that have an aggregation relation DR0 to DO1. If DO1 is nested inside DO0, a selection of DO0, followed by a delete (from view) operation, will mean that the SD' = {DO0, DO1}. (Note, that DR0 is not part of the selection, because it is actually not present in the diagram model when nesting. Might need some clarification here). If, however, DO1 is not nested in DO1, then SD' becomes {DO0, DR0}. Note, that in both cases, the delete operation works on something different from the users visual feedback.
+
+Also, for some operations, the set of associated archimate elements may be relevant to the selection. For e.g. delete on the model tree, if SM = {AO0}, the delete operation actually have to work on the set SM', that contains {AO0, AR0, AR1, ...} where AR0, AR1, ... are the relations in the archimate model that have AO0 as a source or taget. And, because all diagram elements DE that refers to a given AE must also be deleted, the delete operation needs to work on both SM' and SD', where SD' is the set of associated DE that matches the set of AE in SM'.
+
