@@ -71,7 +71,11 @@ When the user have made a selection SD in the diagram, and chooses the Copy acti
 When pasting, the DE's from SD is pasted, but also recursed, so any elements they contain, gets pasted too. Then the connections are pasted.
 
 To complicate matters a bit: when pasting, if an associated AE has been deleted, OR, the target diagram contains a DE that is associated with an AE, the paste operation creates new AE's for *the entire selection* and associate them with the DE's, before pasting them (each gets marked "(copy)").
-TODO: Continue
+
+###### Quirks
+
+* If a container DO_p contains two elements DO_c_0 and DO_c_1 (nested) and the user makes a selection S = {DO_p, DO_c_1} and pastes it to an empty view, all of {DO_p, DO_c_1, DO_c_1} is pasted.
+* Likewise, if two elements DO_0, DO_1 are connected by two different DR's: DR_0, DR_1, and the user selects both DO's, but only one of the DR's, all are copied anyway.
 
 ###### Details of the operation
 
