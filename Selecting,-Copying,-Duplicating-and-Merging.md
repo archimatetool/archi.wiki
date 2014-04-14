@@ -79,10 +79,24 @@ To complicate matters a bit: when pasting, if an associated AE has been deleted,
 
 ###### Details of the operation
 
-This CopySnapshot builds a representation of SD based on SD' (lets call this new representation SD''). 
+Assume the user have made a selection SD and chooses the Copy action.
 
-The building of SD'' is quite complicated. First, only the toplevel objects from SD' is used.
-Because there (intentionally) are no relations in S', the CopySnapshot builds the relations by looking at the associated elements (AE's) from the DO's in SD' to build the representation. A relation DR is created in SD'', if and only if there exists DO_t and DO_s, where the associated AE's, AO_t and AO_s have a relation AR.
+Archi first filters SD to SD' where only the DO's of SD is kept. DR's are not passed on to the CopySnapshot created afterwards (```com.archimatetool.editor.diagram.actions.CopyAction.run```)
+
+Then a CopySnapshot is made from SD', but only from the toplevel elements in SD'.(```CopySnapshot.getTopLevelObjectsToCopy()```, ```.createSnapshotObjects()```). This is the "snapshot".
+Lets refer to the snapshot of objects as SS_Obj. Conceptually, it sort of a selection, based on SD' (which again was based on SD). But, SS_Obj does not contain references to the objects in SD', but rather copies. A 1-to-1 mapping between the objects is created, that is, from SS_Obj to objects in SD' (```fOriginalToSnapshotObjectsMapping```). Lets call the objects that matches SS_Obj in the original model for SS_Obj_Org.
+
+Then a number of relations are added. The relations are found by looking at all the elements in SS_Obj_Org, look at all source connections, and check if the target of the relation is part of SS_Obj_Org. (```getConnectionsToCopy()```). If it is, it is added to a list of relations (SS_Rel_Org), that are then traversed. For each relation in SS_Rel_org, it is checked if SS_Obj contains both the target and source object (which, I believe, it should, as we got the relations from the 1-to-1 mapping ```fOriginalToSnapshotObjectsMapping```!). If the source and target objects are present, a new relation is created, based on the relation from SS_Rel_Org, and inserted into the set of relations in the snapshot SS_Rel. A 1-to-1 map between SS_Rel_Org and SS_Rel is maintained in the ```fOriginalToSnapshotConnectionsMapping``` variable.
+
+(Phew).
+
+When it is time for *pasting*, it goes somewhat like this:
+
+The main method is ```getPasteCommand```. The first thing it does, is to determine if the AE's that SS_Org and SS_Rel_Org points to, are to be *reused* for the paste operation, or if *new ones* are to be created. (```needsCopiedArchimateElements()```). (This is a global consideration, which I would like to challenge, but for now, I am just describing what it does).
+
+
+
+one or more of the AO's that the SO contains, have been deleted
 
 ###### Example
 
