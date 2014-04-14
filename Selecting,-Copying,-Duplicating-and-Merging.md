@@ -112,24 +112,57 @@ Something about that it might be good if there was a greated kind of corresponda
 
 For containers that are nested, it makes sense. But, perhaps not so much for other stuff? The selection tool explicitly does not relations - but they get copied and pasted anyway? I think that is confusing.
 
-##### Merge feature
-TODO: write this.
-
-Merge is really: do not create new AE's when pasting into the same archimate model, but only if absolutely needed.
-
-
 ##### Duplicate
 
-Duplicate - copy and paste all DE's, but do not create new AE's?
+There are probably two ways to understand duplicate. In the context of the Model Tree view, it is already established, that "_To duplicate Elements or Views in the Model Tree select "Duplicate" from the main "Edit" menu or from the right-click context menu. Note that Duplicate Views contain references to the original elements copied._" This Duplicate does what a duplicate should do, it creates a copy of the selected entity in the same context, with a slightly different name. 
+
+For the diagrams, there appears to be two alternatives. Assume that the user has selected a number of DE, in the selection SD. In the same view, he chooses "Duplicate", then "Paste" (This could also be Copy + Duplicate, or similar).
+
+Alternatives are
+ * a) A new set of DEs appears, associated with at a new set of AEs
+ * b) A new set of DEs appears, associated with the existing set of AEs.
+
+Currently, the a) option is what copy-paste does, when pasted to the same diagram. But, it does the b) option, if copy-pasting to another diagram than the source diagram. I would suggest that duplicate does the second option, and that duplicate is an instant action, that only works on the current diagram. This is consistent with the duplicate command for the Model Tree, and eliminates the need for tracking "deletes". (Alternative would be duplicate to another diagram - this really is a modified paste option).
+
+There is however, the issue of naming. The Copy-Paste operation in diagrams suffixes the string "(copy)" to the AE's when it needs to copy them. Because the duplicate operation does not create new AEs, it can not add this string. From the user point of view, this might be slightly confusing: Duplicate in the model tree appends "(copy)" when used, Duplicate in the diagrams does not. However, this is actually consistent: when using Duplicate in the Model Tree, "(copy)" is only added to new elements in the model tree, *not* to new elements in the diagrams.
+
+So, my suggestion is, that at some point, there should be a "Duplicate" entry on the context menu, that creates a new set of DEs, associated with the existing AEs. This is similar to the drag-n-drop operation from the modeltree, btw.
+
+This is probably not a much sought for feature, but it can actually be implemented as a special case Paste command: simply paste without creating new AEs.
+
+##### Merge feature
+
+The merge feature is really my motivation for writing all of this.
+
+UI wise, I think Merge may need to have its own entry in the menus, just below paste. It might also just be a alt+Paste action, or similar, for advanced users.
+
+The merge command, "merges" the DE's in the current diagram with the DE's in the clipboard (CopySnapshot). It does this by the following major principles:
+
+1. If a DE is pasted that is identical (same instance) a DE in the diagram, it is not actually pasted, but the existing DE is used as a "reference". (This is, AFAICT, only possibly if pasting to the same diagram as the selection was copied from, not?)
+2. If a DE is pasted that is not present in the diagram, but one or more DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is not actually pasted, but the set of existing DEs are used as a "reference".
+3. If a DE is pasted that is not present in the diagram, and no DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is pasted, and used as reference.
+
+A special note about relations and multiple occurencies of a single AE element through multiple DEs: In that case, all existing relations between the DEs in the selection and the existing DEs that is used as a reference, should should be pasted in all permutations, as it is much easier for the user to remove these connections from the diagram, than manually making sure all are present. This goes both for DE's that are already in the diagram, and DEs that are present multiple times in the selection. There are some pathetic corner cases, where multiple represented AEs in the selection "collapses" to a single AE in the model, if the AE is already represented in the target diagram, but that is consistent with a merge situation.
+
+(TODO: Need to clear the above up).
+
+A few examples: 
+
+- If the user selects all instances in a digram, copies them, and paste-merge them into the diagram again, nothing happens: all DEs in the snapshot are already present in the diagram, and only principle 1 is actually used.
+- If the user first duplicate a view (diagram) where *no* AE's are multiple represented via multiple DEs, then select all elements in the source diagram copies and pastes them to the new view, nothing happens: the selection merges into the existing diagram, using principle 2
+- If the user first duplicate a view (diagram) where AE's are multiple represented via multiple DEs, then select all elements in the source diagram copies and pastes them to the new view, no changes in the DOs takes place, as the existing DOs are used for reference, *however* a number of DRs may be added, because DRs are added to all DEs representing a given AE. (TODO: Give simple example).
+- If there is no overlap in the AEs represented by the DEs in the target diagram and the AEs represented by the DEs in the snapshot, the paste-merge is like a normal paste.
+
+TODO: DELETES between copy and paste-merge
+TODO: Nested DOs
+TODO: More formally, using sets.
 
 ##### Complications
 
-TODO: Write this
+TODO: Write this / integrate into above.
 
 Connections are directional - they are only registered with the source???
 
 If a source of target DE is not pasted - can you create a connection anyway for merge (does this even make sense, I am writing right now?)
 
-Can you create new DR's if pasting two elements with a relation, and you decide to reuse an existing DE?
-
-What to do if several DE's in the diagram already when pasting and you have a connection? Connect to all?
+Can you create new DR's if pasting two elements with a relation, and you decide to reuse an existing DE? How are they layoutet? It must be similar to drag and drop. What does it do, if there are multiple elements, btw?
