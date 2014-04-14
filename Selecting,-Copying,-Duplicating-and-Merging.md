@@ -1,4 +1,4 @@
-This page is some thoughts about how copying and pasting elements in Archi currently works, how I think it could be improved, and how this could be implemented. This page is meant to be temporary, but may eventually become the basis of the documentation for these processes in Archi, if Phil agrees that the changes are desirable.
+This page contains some thoughts about how copying and pasting elements in Archi currently works, how I think it could be improved, and how this could be implemented. This page is meant to be temporary, but may eventually become the basis of the documentation for these processes in Archi, if Phil agrees that the changes are desirable.
 
 The focus is on supporting the user, both such that the actions are not surprising, and such that one gets a few more possibilities when copy-paste than is currently supported. (However, this page is not meant to be read by users, but only by developers).
 
@@ -92,17 +92,44 @@ Then a number of relations are added. The relations are found by looking at all 
 
 When it is time for *pasting*, it goes somewhat like this:
 
-The main method is ```getPasteCommand```. The first thing it does, is to determine if the AE's that SS_Org and SS_Rel_Org points to, are to be *reused* for the paste operation, or if *new ones* are to be created. (```needsCopiedArchimateElements()```). (This is a global consideration, which I would like to challenge, but for now, I am just describing what it does).
+The main method is ```getPasteCommand``` - the purpose of this method is to create a command that does the pasting of the individual DE into the view/diagram in question.
 
+The first thing the method does, is to determine if the AE's that SS_Org and SS_Rel_Org points to, are to be *reused* for the paste operation, or if *new ones* are to be created. (```needsCopiedArchimateElements()```). (This is a global consideration, which I would like to challenge, but for now, I am just describing what it does. The way it does it is slightly complicated, actually).
 
+The paste command creates a new set of objects and relations from the existing sets SS_Obj and SS_Obj_Rel. This is (probably) because you should be able to paste several times, to different views, etc, so the snapshot can't be pasted, it has to be a copy of the set that gets pasted.
 
-one or more of the AO's that the SO contains, have been deleted
+The paste command has to do some bookkeeping for mouse coordinates, and for making sure that the new DO's that is created on the basis of SS_Obj, gets new DR's that matches the source and targets, and that if new AE's are needed, these are created and set up correspondingly. But aside from this, it is a pretty straight forward process, where the sets are traversed (recursively for DO's that are containers) and instances of an internal command (```PasteDiagramObjectCommand```) are created to do the actual inserting of DE's and AE's into the diagram and model respectively. (And support removal during undo, if needed, and so on).
 
 ###### Example
 
-An example:
+An example might be needed?
 
 ##### Suggested behaviour of copy and paste
 
-##### Merge feature
+TODO: Write this.
 
+Something about that it might be good if there was a greated kind of correspondance between what the users sees as selected, and what gets pasted?
+
+For containers that are nested, it makes sense. But, perhaps not so much for other stuff? The selection tool explicitly does not relations - but they get copied and pasted anyway? I think that is confusing.
+
+##### Merge feature
+TODO: write this.
+
+Merge is really: do not create new AE's when pasting into the same archimate model, but only if absolutely needed.
+
+
+##### Duplicate
+
+Duplicate - copy and paste all DE's, but do not create new AE's?
+
+##### Complications
+
+TODO: Write this
+
+Connections are directional - they are only registered with the source???
+
+If a source of target DE is not pasted - can you create a connection anyway for merge (does this even make sense, I am writing right now?)
+
+Can you create new DR's if pasting two elements with a relation, and you decide to reuse an existing DE?
+
+What to do if several DE's in the diagram already when pasting and you have a connection? Connect to all?
