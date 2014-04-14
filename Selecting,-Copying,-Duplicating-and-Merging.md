@@ -30,7 +30,15 @@ When the user manipulates elements in views, he is manipulating Diagram elements
 
 In the following, assume the following notation:
 
- * S notes a selection
+ * An Archimate Element is shorthanded to AE, this can be either an
+   * Archimate Object = AO or
+   * Archimate Relation = AR
+ * A Diagram Element is shorthanded to DE, this can be either a
+   * Diagram Object = DO or
+   * Diagram Element = DE
+ * S notes a selection, which can be one of or a combination of
+   * SM notes a selection of Archimate Elements from the model tree
+   * SD notes a selection of Diagram Elements from a diagram (view)
 
 ### Selecting elements
 
@@ -40,5 +48,43 @@ When selecting in the views (diagrams), the diagram elements are selected. In th
 
 In some cases, when selecting a DE, the visual feedback is different from the actual selection that archimate gives. This is true when the DE is a container, where other DE's are nested inside. Assume that DO0 is an object that have an aggregation relation DR0 to DO1. If DO1 is nested inside DO0, a selection of DO0, followed by a delete (from view) operation, will mean that the SD' = {DO0, DO1}. (Note, that DR0 is not part of the selection, because it is actually not present in the diagram model when nesting. Might need some clarification here). If, however, DO1 is not nested in DO1, then SD' becomes {DO0, DR0}. Note, that in both cases, the delete operation works on something different from the users visual feedback.
 
-Also, for some operations, the set of associated archimate elements may be relevant to the selection. For e.g. delete on the model tree, if SM = {AO0}, the delete operation actually have to work on the set SM', that contains {AO0, AR0, AR1, ...} where AR0, AR1, ... are the relations in the archimate model that have AO0 as a source or taget. And, because all diagram elements DE that refers to a given AE must also be deleted, the delete operation needs to work on both SM' and SD', where SD' is the set of associated DE that matches the set of AE in SM'.
+Also, for some operations, the set of associated archimate elements may be relevant to the selection. For e.g. delete on the model tree, if SM = {AO0}, the delete operation actually have to work on the set SM', that contains {AO0, AR0, AR1, ...} where AR0, AR1, ... are the relations in the archimate model that have AO0 as a source or taget. And, because all diagram elements DE that refers to a given AE must also be deleted, the delete operation needs to work on both SM' and SD', where SD' is the set of associated DE that matches the set of AE in SM'. Hence, the total set S to work on, becomes the combination of these sets of different elements.
+
+### Copying elements
+
+There are two places to support copying elements. One is in diagrams, the other in the tree. (I don't think there is a wasy to copy between these to representations, at least not currently).
+
+For both, a special consideration must be given to the case where the elements to copy gets deleted either during the copy (cut) operation, or between the copy and paste operations.
+
+#### Copying elements in the diagram
+
+Copying elements in the diagram is probably done by the user to either get a copy of the elements in the same diagram, or a copy in another diagram. However, because of the association between AE and DE, the semantics of the operation can be discussed: Is a copy a copy of the DE's with new AE's, or is it a copy of the DE's while maintaining the association to the existing AE's? In the following this is discussed with a starting point in the current Archi behaviour, then a few suggestions for additional operations.
+
+##### Current behaviour
+
+The current behavour has some "quirks", that give some interessting/suprising results.
+
+###### Overview
+
+When the user have made a selection SD in the diagram, and chooses the Copy action, Archi first filters SD to SD' where only the DO's of SD is kept. DR's are not kept. Then a CopySnapshot is made from SD', but only from the toplevel elements in SD'. Then a number of connections are added, based not on the selection, but on the associated AE's. 
+
+When pasting, the DE's from SD is pasted, but also recursed, so any elements they contain, gets pasted too. Then the connections are pasted.
+
+To complicate matters a bit: when pasting, if an associated AE has been deleted, OR, the target diagram contains a DE that is associated with an AE, the paste operation creates new AE's for *the entire selection* and associate them with the DE's, before pasting them (each gets marked "(copy)").
+TODO: Continue
+
+###### Details of the operation
+
+This CopySnapshot builds a representation of SD based on SD' (lets call this new representation SD''). 
+
+The building of SD'' is quite complicated. First, only the toplevel objects from SD' is used.
+Because there (intentionally) are no relations in S', the CopySnapshot builds the relations by looking at the associated elements (AE's) from the DO's in SD' to build the representation. A relation DR is created in SD'', if and only if there exists DO_t and DO_s, where the associated AE's, AO_t and AO_s have a relation AR.
+
+###### Example
+
+An example:
+
+##### Suggested behaviour of copy and paste
+
+##### Merge feature
 
