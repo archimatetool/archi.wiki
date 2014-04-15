@@ -156,7 +156,7 @@ A few examples (all "extreme" situations):
 - If the user first duplicate a view (diagram) where AE's are multiple represented via multiple DEs, then select all elements in the source diagram copies and pastes them to the new view, no changes in the DOs takes place, as the existing DOs are used for reference, *however* a number of DRs may be added, because DRs are added to all DEs representing a given AE. (TODO: Give simple example).
 - If there is no overlap in the AEs represented by the DEs in the target diagram and the AEs represented by the DEs in the snapshot, the paste-merge is like a normal paste.
 
-TODO: Nested DOs - can't the same algorithem be followed? (I think so)
+TODO: Nested DOs - can't the same algorithem be followed? (I think so). One needs to make sure when pasting a DO with other DOs embedded, that any new DO based on the embedded ones, reference the right DO in the new diagram - this might be an existing DO.
 
 TODO: More formally, using sets.
 
