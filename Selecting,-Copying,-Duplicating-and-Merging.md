@@ -38,6 +38,14 @@ In the following, assume the following notation:
  * A Diagram Element is shorthanded to DE, this can be either a
    * Diagram Object = DO or
    * Diagram Element = DE
+ * If one needs to explicitly indicate which AE a DE is associated with, the AE is put in ()
+   * DO_0(AO_0) indicates that the Diagram Element 0 is associated with the Archimate Object 0.
+   * DR_4(AR_7) indicates that Diagram Relation 4 is associated with the Archimate Relation 7.
+ * If one needs to indicate what Objects a relation refers to, the Objects are put in ()
+   * DR_4(DO_0, DO_1) indicates that the Diagram Relation 4, has Digram Object 0 as a source, and Diagram Object 1 as a target
+   * AR_7(AO_4, AO_9) indidates that the Archimate Relation 7, has Archimate Object 4 as a source, and Archimate Object 9 as a target.
+  * For DR relations, AR and DO references can be combined:
+   * DR_4(AR_2,DO_0, DO_1) indicates that the Diagram Relation 4 is associated with Archimate Relation 2, and in the Digram, has Digram Object 0 as a source, and Diagram Object 1 as a target
  * S notes a selection, which can be one of or a combination of
    * SM notes a selection of Archimate Elements from the model tree
    * SD notes a selection of Diagram Elements from a diagram (view)
@@ -138,16 +146,17 @@ The merge feature is really my motivation for writing all of this.
 
 UI wise, I think Merge may need to have its own entry in the menus, just below paste. It might also just be a alt+Paste action, or similar, for advanced users.
 
-The merge command, "merges" the DE's in the current diagram with the DE's in the clipboard (CopySnapshot). It does this by the following major principles:
+The merge command, "merges" the DE's in the current diagram with the DE's in the clipboard (CopySnapshot). It does this by the following major principles, first for the objects.
 
-1. If a DE is pasted that is identical (same instance) a DE in the diagram, it is not actually pasted, but the existing DE is used as a "reference". (This is, AFAICT, only possibly if pasting to the same diagram as the selection was copied from, not?)
-2. If a DE is pasted that is not present in the diagram, but one or more DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is not actually pasted, but the set of existing DEs are used as a "reference".
-3. If a DE is pasted that is not present in the diagram, and no DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is pasted, and used as reference.
-4. If a DE is pasted that is not present in the diagram, and no DEs in the diagram is associated with the same AE as the DE that is pasted, is, and the AE the DE is associated with no longer exists, then the DE is pasted, with a new AE, and the pasted DE is used as a reference.
+1. If a DO is pasted that is identical (same instance) to a DO in the diagram, it is not actually pasted, but the existing DO is used as a "reference" when pasting DR's.
+2. If a DO is pasted that is not present in the diagram, but one or more DOs in the diagram is associated with the same AE as the DO that is pasted, is, then the DO is not actually pasted, but the set of existing DOs are used as a "reference".
+3. If a DO is pasted that is not present in the diagram, and no DOs in the diagram is associated with the same AE as the DO that is pasted, is, then the DO is pasted (as a copy), and used as reference.
+4. If a DO is pasted that is not present in the diagram, and no DOs in the diagram is associated with the same AE as the DO that is pasted, is, and the AE the DO is associated with no longer exists, then the DO is pasted (as a copy), with a new AE, and the pasted DO is used as a reference.
+
+After "pasting" all the DO's its time to paste the relations. This  is done by this principle:
+1. For a given DR, the set of sources and targets in the diagram that is pasted into is found. For each combination, a DR is created in the diagram, that mimics the DR.
 
 A special note about relations and multiple occurencies of a single AE element through multiple DEs: In that case, all existing relations between the DEs in the selection and the existing DEs that is used as a reference, should should be pasted in all permutations, as it is much easier for the user to remove these connections from the diagram, than manually making sure all are present. This goes both for DE's that are already in the diagram, and DEs that are present multiple times in the selection. There are some pathetic corner cases, where multiple represented AEs in the selection "collapses" to a single AE in the model, if the AE is already represented in the target diagram, but that is consistent with a merge situation.
-
-(TODO: Need to clear the above up).
 
 A few examples (all "extreme" situations): 
 
@@ -158,14 +167,97 @@ A few examples (all "extreme" situations):
 
 TODO: Nested DOs - can't the same algorithem be followed? (I think so). One needs to make sure when pasting a DO with other DOs embedded, that any new DO based on the embedded ones, reference the right DO in the new diagram - this might be an existing DO.
 
-TODO: More formally, using sets.
+TODO: More formally, using sets?
+
+Lets say we have the a Diagram named "*SOURCE*", containing the following elements:
+
+DO_0(AE_0), DO_1(AE_1), DO_2(AE_2), DO_3(AE_3), DO_4(AE_4)
+
+(In other words, five DO's with five associated AE's).
+Lets assume these relations:
+
+DR_0(AR_0,DO_1,DO_3), DR_1(AR_1,DO_0,DO_3), DR_2(AR_2,DO_0,DO_4), DR_3(AR_3,DO_2,DO_4)
+
+Additionally, lets assume that DO_1 and DO_2 are nested in DO_0 (with an implicit aggregation relation).
+
+Lets assume that another Diagram, named "*TARGET*", contains the following elements:
+
+DO_10(AE_0), DO_11(AE_1), DO_12(AE_3), DO_13(AE_3), DO_14(AE5), and the relations:
+
+DR_10(AR_0,DO_11,DO_13), DR_11(AR_1,DO_10,DO_12), DR_12(AR_4,DO_12,DO_14)
+
+Lets now assume that the user selects all DE's on the SOURCE diagram, and wants to merge them into TARGET.
+Lets look at the objects first:
+
+*SOURCE_O* = { DO_0(AE_0), DO_1(AE_1), DO_2(AE_2), DO_3(AE_3), DO_4(AE_4) }
+
+*TARGET_O* = { DO_10(AE_0), DO_11(AE_1), DO_12(AE_3), DO_13(AE_3), DO_14(AE5) }
+
+REFERENCE_O = {}
+
+Applying the principle, for DO_0, we find that DO_10 also references AE_0, so this gives rise to 
+
+REFERENCE_O = { Ref_DO_0 = { DO_10(AE_0) } }
+
+Applying for the rest, we find that:
+
+REFERENCE_O = { 
+  Ref_DO_0 = { DO_10(AE_0) }, 
+  Ref_DO_1 = { DO_11(AE_1) }, 
+  Ref_DO_2 = { CopyOf_DO_2(AE_2) }, 
+  Ref_DO_3 = { DO_12(AE_3), DO_13(AE_3) },
+  Ref_DO_4 = { CopyOf_DO_4(AE_4) }
+}
+
+Two points: Only DO_2 and DO_4 must be "copied" to the target diagram. For the rest, existing DOs can be used as the reference. Second point: For DO_3, multiple references exists. This has implications for the relations.
+
+NEW_O = { CopyOf_DO_2(AE_2), CopyOf_DO_4(AE_4) }
+
+We can set up a new set of objects, that are the "merged" objects of TARGET and REFERENCE:
+
+MERGED_O = TARGET + NEW_O = { DO_10(AE_0), DO_11(AE_1), DO_12(AE_3), DO_13(AE_3), DO_14(AE5), CopyOf_DO_2(AE_2), CopyOf_DO_4(AE_4) }
+
+Now, relations:
+
+SOURCE_R = { DR_0(AR_0,DO_1,DO_3), DR_1(AR_1,DO_0,DO_3), DR_2(AR_2,DO_0,DO_4), DR_3(AR_3,DO_2,DO_4) }
+
+TARGET_R = { DR_10(AR_0,DO_11,DO_13), DR_11(AR_1,DO_10,DO_12), DR_12(AR_4,DO_12,DO_14) }
+
+Applying the principle, where the REFERENCE_O are used to resolve references from SOURCE to TARGET, we get:
+
+*DR_0(AR_0,DO_1,DO_3)*: The REFERENCE_O, says the source end (DO_1) must be mapped to DO_11. It says the target end must be mapped to DO_12 and DO_13. Checking the TARGET_R, there is already a connection DR_10(AR_0,DO_11,DO_13), so this is not recreated. However, there is no DR_X(AR_0,DO_11,DO_12), so this must be created as a copy of DR_0: *CopyOf_DR_0(AR_0,D0_11,DO_12)*.
+
+NEW_R = { CopyOf_DR_0(AR_0,D0_11,DO_12) }.
+
+*DR_1(AR_1,DO_0,DO_3)*: The reference maps to s:DO_10(AE_0) and t:{DO_12,DO_13}. Checking TARGET_R, there is already a connection DR_11(AR_1,DO_10,DO_12), but no DR_11(AR_1,DO_10,DO_13). This is created as *CopyOf_DR_1(AR_1,DO_10,DO_13)*.
+
+NEW_R = { CopyOf_DR_0(AR_0,D0_11,DO_12), CopyOf_DR_1(AR_1,DO_10,DO_13) }.
+
+Applying furter, we end up with:
+
+NEW_R = { 
+  CopyOf_DR_0(AR_0,D0_11,DO_12), 
+  CopyOf_DR_1(AR_1,DO_10,DO_13),
+  CopyOf_DR_2(AR_2,DO_10,CopyOf_DO_4),
+  CopyOf_DR_3(AR_3,CopyOf_DO_2(AE_2),CopyOf_DO_4)
+}
+
+So, the end situation is that:
+
+*MERGED_O* = { DO_10(AE_0), DO_11(AE_1), DO_12(AE_3), DO_13(AE_3), DO_14(AE5), CopyOf_DO_2(AE_2), CopyOf_DO_4(AE_4) }
+
+*MERGED_R* = { DR_10(AR_0,DO_11,DO_13), DR_11(AR_1,DO_10,DO_12), DR_12(AR_4,DO_12,DO_14),   CopyOf_DR_0(AR_0,D0_11,DO_12), 
+  CopyOf_DR_1(AR_1,DO_10,DO_13),
+  CopyOf_DR_2(AR_2,DO_10,CopyOf_DO_4),
+  CopyOf_DR_3(AR_3,CopyOf_DO_2(AE_2),CopyOf_DO_4)
+ }
+
+Note: The merge operation still needs to track nested stuff, and there are some issues about creating new connections between elements (but, drag and drop solves this, so I guess it is possibly), and laying out new objects, but I am sure that is solvable.
 
 ##### Complications
 
-TODO: Write this / integrate into above.
+TODO: Write this / integrate into above / might be ignored.
 
-Connections are directional - they are only registered with the source???
+- Connections are directional - they are only registered with the source??? If a source of target DE is not pasted - can you create a connection anyway for merge (does this even make sense, I am writing right now?)
 
-If a source of target DE is not pasted - can you create a connection anyway for merge (does this even make sense, I am writing right now?)
-
-Can you create new DR's if pasting two elements with a relation, and you decide to reuse an existing DE? How are they layoutet? It must be similar to drag and drop. What does it do, if there are multiple elements, btw?
+- Can you create new DR's if pasting two elements with a relation, and you decide to reuse an existing DE? How are they layouted? It must be similar to drag and drop. What does it do, if there are multiple elements, btw?
