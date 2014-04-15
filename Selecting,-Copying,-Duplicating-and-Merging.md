@@ -169,6 +169,8 @@ TODO: Nested DOs - can't the same algorithem be followed? (I think so). One need
 
 ###### Example of merge
 
+Note: In the following, if an AE associated with any of the DE's in the original selection have been deleted, new ones are created, that obviously are different from any existing...
+
 Lets say we have the a Diagram named "*SOURCE*", containing the following elements:
 
 DO_0(AE_0), DO_1(AE_1), DO_2(AE_2), DO_3(AE_3), DO_4(AE_4)
