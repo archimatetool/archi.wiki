@@ -6,25 +6,27 @@ Relevant issues currently are https://github.com/Phillipus/archi/issues/60 and h
 
 ### Overview of the Archi model
 
-For the sake of the discussion, it is probably beneficial to consider how Archi works, with respect to the Archimate model and the views. The following is my understanding, which is surely simplific, but hopefully close enough to be usable.
+For the sake of the discussion, it is probably beneficial to consider how Archi works, with respect to the Archimate model tree and the views. The following is my understanding, which is surely simplific, but hopefully close enough to be usable.
 
 The Archimate standard uses "Concepts" and "Relations". In this text, Concept will be called objects, relations will be either relations or connections, and "Elements" will be used to cover both types (concepts and relations).
 
 #### Manipulating elements as seen from the users perspective
 
-The user have two main ways to manipulate elements: The tree view, or a given view on the model. If the tree and the view is linked, a click on an element in the view will highlight an element in the tree. A click on an element in the tree, will highligth an element, if it is visible in the current active view.
+The user have two main ways to manipulate elements: The model tree, or a given view on the model. If the model tree and the view is linked, a click on an element in the view will highlight an element in the model tree. A click on an element in the model tree, will highligth an element in the current active view, if the element is present in that view.
 
-From the users point of view, elements can be part of several views, but the element can have e.g. different appearence properties in different views. Elements can even be present several times in the same view, and all instances will highlight when the element is selected in the treeview (in the linked case).
+From the users point of view, elements can be part of several views, but the element can have e.g. different appearence properties in different views. Elements can even be present several times in the same view, and all instances will highlight when the element is selected in the model view (in the linked case).
 
 #### Archimate elements and Diagram elements
 
-Although it appears to the user that the elements in the tree and in the views are "the same", to Archi, there is (and must) be a difference.
+Although it appears to the user that the elements in the model tree and in the views are "the same", to Archi, there is (and must be) a difference.
 
-Archi internally differs between Archimate elements, and Diagram elements. Archimate elements are elements (objects and relations) that are part of the Archimate model that the user works on. These elements are part of the model tree in the Archi GUI. Diagram elements are the representation of these elements in different views. They, obviously, appears in the views, but have no direct representation in the model tree. 
+First a note about naming: Archi internally categories code related to the tree model, as "view" code, and code related to the views as "diagram" codes. I believe this is because the Archi code bases follows the conventions from the Eclipse RCF - but obviously this can be the source of some confusion for the newcomer to the code base (cough), and I might even risk using the terms confusingly in this text. Hopefully it is clear from the context.
 
-Every Diagram element have an associated Archimate element, but Archimate elements can exist without any associated Diagram elements.
+So, Archi internally differs between Archimate elements, and Diagram elements. Archimate elements are elements (objects and relations) that are part of the Archimate model that the user works on. These elements are part of the model tree in the Archi GUI. Diagram elements are the representation of these elements in different views. They, obviously, appears in the views, but have no direct representation in the model tree. 
 
-When the user manipulates elements in views, he is manipulating Diagram elements. For some operations, such as naming, the associated Archimate element will be manipulated too, for others, such as the color, only the Diagram element is affected. When the user manipulates elements in the view, he is manipulating Archimate elements, and for many operations, the associated elements will not be affected. For others, such as a delete, the associated elements will absolutely be affected.
+Every Diagram element have an associated Archimate element, but Archimate elements can exist without any associated Diagram elements. Several Diagram elements can be associated with the same Archimate element.
+
+When the user manipulates elements in views, he is manipulating Diagram elements. For some operations, such as naming, the associated Archimate element will be manipulated too, for others, such as the color, only the Diagram element is affected. When the user manipulates elements in the model tree, he is manipulating Archimate elements, and for many operations, the associated elements will not be affected. For others, such as a delete, the associated elements will absolutely be affected.
 
 ### Notation for elements, objects and relation
 
@@ -42,17 +44,17 @@ In the following, assume the following notation:
 
 ### Selecting elements
 
-When selecting in the model tree, the archimate elements from the model are selected, and worked upon. A selection therefore contains a set (possibly with duplicates?) of archimate elements, which we can write like this S = SM = {AE0, AE1, ...} = {AO0, AO1, ..., AR0, AR1, ...}, where AE are archimate elements, divided into AO (archimate objects) and AR, (archimate relations).
+When selecting in the model tree, AEs from the model are selected, and worked upon. A selection therefore contains a set (possibly with duplicates?) of AEs, which we can write like this S = SM = {AE_0, AE_1, ...} = {AO_0, AO_1, ..., AR_0, AR_1, ...}.
 
-When selecting in the views (diagrams), the diagram elements are selected. In this case, we can write S = SD = {DE0, DE1, ...} = {DO0, DO1, ..., DR0, DR1, ...}, where DE are diagram elements, divided into DO (diagram objects) and DR (archimate relations). (Again, duplicates may be a possibility?)
+When selecting in the views (diagrams), DEs are selected and worked upon. In this case, we can write S = SD = {DE_0, DE_1, ...} = {DO_0, DO_1, ..., DR_0, DR_1, ...}. (Again, duplicates may be a possibility?)
 
-In some cases, when selecting a DE, the visual feedback is different from the actual selection that archimate gives. This is true when the DE is a container, where other DE's are nested inside. Assume that DO0 is an object that have an aggregation relation DR0 to DO1. If DO1 is nested inside DO0, a selection of DO0, followed by a delete (from view) operation, will mean that the SD' = {DO0, DO1}. (Note, that DR0 is not part of the selection, because it is actually not present in the diagram model when nesting. Might need some clarification here). If, however, DO1 is not nested in DO1, then SD' becomes {DO0, DR0}. Note, that in both cases, the delete operation works on something different from the users visual feedback.
+In some cases, when selecting a DE, the visual feedback is different from the actual selection that archimate gives. This is true when the DE is a container where other DE's are nested inside. Assume that DO_0 is an object that have an aggregation relation DR_0 to DO_1. If DO_1 is nested inside DO_0, a selection of DO_0, followed by a delete (from the view) operation, will mean that the SD' = {DO_0, DO_1}. (Note, that DR_0 is not part of the selection, because it is actually not present in the diagram model when nesting. Might need some clarification here). If, however, DO_1 is not nested in DO_0, then SD' becomes {DO_0, DR_0}. Note, that in both cases, the delete operation works on something different from the users visual feedback.
 
-Also, for some operations, the set of associated archimate elements may be relevant to the selection. For e.g. delete on the model tree, if SM = {AO0}, the delete operation actually have to work on the set SM', that contains {AO0, AR0, AR1, ...} where AR0, AR1, ... are the relations in the archimate model that have AO0 as a source or taget. And, because all diagram elements DE that refers to a given AE must also be deleted, the delete operation needs to work on both SM' and SD', where SD' is the set of associated DE that matches the set of AE in SM'. Hence, the total set S to work on, becomes the combination of these sets of different elements.
+Also, for some operations, the set of associated archimate elements may be relevant to the selection. For e.g. delete on the model tree, if SM = {AO_0}, the delete operation actually have to work on the set SM', that contains {AO_0, AR_0, AR_1, ...} where AR_0, AR_1, ... are the relations in the archimate model that have AO_0 as a source or taget. And, because all diagram elements DE that refers to a given AE must also be deleted, the delete operation needs to work on both SM' and SD', where SD' is the set of associated DE that matches the set of AE in SM'. Hence, the total set S to work on, becomes the combination of these sets of different elements.
 
 ### Copying elements
 
-There are two places to support copying elements. One is in diagrams, the other in the tree. (I don't think there is a wasy to copy between these to representations, at least not currently).
+There are two places to support copying elements. One is in the model tree, the other in the views. (I don't think there is a way to copy between these to representations, at least not currently).
 
 For both, a special consideration must be given to the case where the elements to copy gets deleted either during the copy (cut) operation, or between the copy and paste operations.
 
@@ -66,7 +68,7 @@ The current behavour has some "quirks", that give some interessting/suprising re
 
 ###### Overview
 
-When the user have made a selection SD in the diagram, and chooses the Copy action, Archi first filters SD to SD' where only the DO's of SD is kept. DR's are not kept. Then a CopySnapshot is made from SD', but only from the toplevel elements in SD'. Then a number of connections are added, based not on the selection, but on the associated AE's. 
+When the user have made a selection SD in the diagram, and chooses the Copy action, Archi first filters SD to SD' where only the DO's of SD is kept. DR's are not kept. Then a CopySnapshot is made from SD', but only from the toplevel elements in SD'. Then a number of connections are added, based not on the selection (because the selection now does not contain any DR's), but on the relations present between the various DE's in the selection.
 
 When pasting, the DE's from SD is pasted, but also recursed, so any elements they contain, gets pasted too. Then the connections are pasted.
 
@@ -108,9 +110,9 @@ An example might be needed?
 
 TODO: Write this.
 
-Something about that it might be good if there was a greated kind of correspondance between what the users sees as selected, and what gets pasted?
+Something about that it might be good if there was a greate correspondance between what the users sees as selected, and what gets copy/pasted?
 
-For containers that are nested, it makes sense. But, perhaps not so much for other stuff? The selection tool explicitly does not relations - but they get copied and pasted anyway? I think that is confusing.
+For containers that are nested, it makes sense. But, perhaps not so much for other stuff? The selection tool explicitly does not select relations - but they get copied and pasted anyway? I think that is confusing.
 
 ##### Duplicate
 
@@ -128,7 +130,7 @@ There is however, the issue of naming. The Copy-Paste operation in diagrams suff
 
 So, my suggestion is, that at some point, there should be a "Duplicate" entry on the context menu, that creates a new set of DEs, associated with the existing AEs. This is similar to the drag-n-drop operation from the modeltree, btw.
 
-This is probably not a much sought for feature, but it can actually be implemented as a special case Paste command: simply paste without creating new AEs.
+This is probably not a much sought for feature, but it can actually be implemented as a special case Paste command: simply paste without creating new AEs. (It will still suffer from the quirks copy-paste currently does, though).
 
 ##### Merge feature
 
@@ -141,20 +143,21 @@ The merge command, "merges" the DE's in the current diagram with the DE's in the
 1. If a DE is pasted that is identical (same instance) a DE in the diagram, it is not actually pasted, but the existing DE is used as a "reference". (This is, AFAICT, only possibly if pasting to the same diagram as the selection was copied from, not?)
 2. If a DE is pasted that is not present in the diagram, but one or more DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is not actually pasted, but the set of existing DEs are used as a "reference".
 3. If a DE is pasted that is not present in the diagram, and no DEs in the diagram is associated with the same AE as the DE that is pasted, is, then the DE is pasted, and used as reference.
+4. If a DE is pasted that is not present in the diagram, and no DEs in the diagram is associated with the same AE as the DE that is pasted, is, and the AE the DE is associated with no longer exists, then the DE is pasted, with a new AE, and the pasted DE is used as a reference.
 
 A special note about relations and multiple occurencies of a single AE element through multiple DEs: In that case, all existing relations between the DEs in the selection and the existing DEs that is used as a reference, should should be pasted in all permutations, as it is much easier for the user to remove these connections from the diagram, than manually making sure all are present. This goes both for DE's that are already in the diagram, and DEs that are present multiple times in the selection. There are some pathetic corner cases, where multiple represented AEs in the selection "collapses" to a single AE in the model, if the AE is already represented in the target diagram, but that is consistent with a merge situation.
 
 (TODO: Need to clear the above up).
 
-A few examples: 
+A few examples (all "extreme" situations): 
 
 - If the user selects all instances in a digram, copies them, and paste-merge them into the diagram again, nothing happens: all DEs in the snapshot are already present in the diagram, and only principle 1 is actually used.
 - If the user first duplicate a view (diagram) where *no* AE's are multiple represented via multiple DEs, then select all elements in the source diagram copies and pastes them to the new view, nothing happens: the selection merges into the existing diagram, using principle 2
 - If the user first duplicate a view (diagram) where AE's are multiple represented via multiple DEs, then select all elements in the source diagram copies and pastes them to the new view, no changes in the DOs takes place, as the existing DOs are used for reference, *however* a number of DRs may be added, because DRs are added to all DEs representing a given AE. (TODO: Give simple example).
 - If there is no overlap in the AEs represented by the DEs in the target diagram and the AEs represented by the DEs in the snapshot, the paste-merge is like a normal paste.
 
-TODO: DELETES between copy and paste-merge
-TODO: Nested DOs
+TODO: Nested DOs - can't the same algorithem be followed? (I think so)
+
 TODO: More formally, using sets.
 
 ##### Complications
