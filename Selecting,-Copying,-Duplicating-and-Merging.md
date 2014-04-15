@@ -167,7 +167,7 @@ A few examples (all "extreme" situations):
 
 TODO: Nested DOs - can't the same algorithem be followed? (I think so). One needs to make sure when pasting a DO with other DOs embedded, that any new DO based on the embedded ones, reference the right DO in the new diagram - this might be an existing DO.
 
-TODO: More formally, using sets?
+###### Example of merge
 
 Lets say we have the a Diagram named "*SOURCE*", containing the following elements:
 
