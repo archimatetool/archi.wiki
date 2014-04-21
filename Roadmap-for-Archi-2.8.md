@@ -2,7 +2,7 @@ _**Code name:** First ArchiMate journey_
 
 This page aims at describing Archi 2.8 features and enhancements. In an attempt to provide clear guidance for development, a "story" has been defined to help focus on features or use cases in a coordinated manner.
 
-### The story
+## The story
 
 The choosen story is the first ArchiMate journey of an EA practitioner. Thus we will try to focus on typical use cases followed when one starts building models using ArchiMate:
 * Collect material from several sources (CMDB, misc. referentials...).
@@ -13,16 +13,16 @@ The choosen story is the first ArchiMate journey of an EA practitioner. Thus we 
 
 You'll note that repository features are not (yet) needed at this stage because a "beginner" will not be at the maturity level which requires this kind of features. When climbing the ladder of maturity level, some more specific workflows or use-cases will appear (collaborative work, scripting engine...) but that's for another release.
 
-### The requirements
+## The requirements
 
-Starting with these requirements, we can then try to figure how to improve Archi to best cover these needs. Here is a feature list comming in mind:
+Starting with these use cases, we can then try to figure how to improve Archi to best cover these needs. Here is a feature list comming in mind:
 * Simple, text based (CSV), export import capability.
 * Viewpoint based filter.
 * Documentation enhancements.
 * Enhance the magic connector to show all possible relations based on 2 elements independently of which one is the source and which one is the target.
 * Reporting feature: to be honest I think it should be fully rewritten, but at least we could better document how to customize a report, how to build one from scratch... We could also add more report templates to cover matrices and catalogs (which are both popular requests). Last, the jasperreport lib included is really old and should be updated (today one has to use the old 4.5.1 version of iReport to work with Archi).
 
-##### CSV export / import
+### CSV export / import
 _See [this issue](https://github.com/Phillipus/archi/issues/63) for even more details_
 
 After reflection, it has been decided that this feature plugin should create/read 3 files to cover all needs:
@@ -62,4 +62,9 @@ We should also have an option to import into an already existing model so that e
 * Import the CSV into the model and choose to ignore warnings about already existing elements/properties
 * New elements/properties are added to the model.
 
-This raise some questions about properties update as there are no id associated and multiple keys are allowed. The best solution/workaround is to create a new property only if it does not exist, and update the first match in all other cases. That's the best we can do and is more aligned with what a user expect from an update feature. 
+This raise some questions about properties update as there are no id associated and multiple keys are allowed. The best solution/workaround is to create a new property only if it does not exist, and update the first match in all other cases. That's the best we can do and is more aligned with what a user expect from an update feature.
+
+### Enhanced Visualizer with viewpoint based filter
+_See [this issue](https://github.com/Phillipus/archi/issues/17) for even more details_
+
+On big models, the Visualizer output quickly gets clutter. Been able to apply dynamic viewpoint would allow to focus on context dependent needs. ArchiMate viewpoints are the obvious choice, but we should add an option to navigate through incoming or outgoing relationships only. This would turn visualizer in a potential impact analysis tool.
