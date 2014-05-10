@@ -38,6 +38,8 @@ _This has to be sorted/splitted_
  * Merging two elements together (to remove duplicates elements eg)
  * Find items / relationships / models with property values
  * The searchbar should search into properties keys **and** values
+ * Add left and right scroll to SHIFT-MOUSEWHEEL-DOWN and SHIFT-MOUSEWHEEL-UP respectively.  This is common to Visio, Adobe and other tools.
+
 
 #### Reporting
 * **Rationale:** 
