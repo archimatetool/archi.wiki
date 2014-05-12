@@ -4,11 +4,11 @@ Unfortunately, some Linux users experience that Archi crashes under Linux, with 
 
 ### What gives?
 
-Archi is built on the Eclipse Rich Client Framework, version 3.8.2, which is a rather old version of Eclipse RFC. This is because Archi uses some features from this platform that are buggy in newer versions (4.x) of Eclipse. (Moving Archi to 4.x of Eclipse is tracked here seperate issue, see https://github.com/Phillipus/archi/issues/21).
+Archi is built on the Eclipse Rich Client Platform (RCP), version 3.8.2, which is a rather old version of Eclipse RCP. This is because Archi uses some features from this platform that are buggy in newer versions (4.x) of Eclipse. (Moving Archi to 4.x of Eclipse is tracked here separate issue, see https://github.com/Phillipus/archi/issues/21).
 
-Libwebkit is used by Eclipse RCF to render HTML, which Archi uses in the hints windows. Unfortunately, Eclipse in versions prior to approx. 4.3.x contains an error, where it crashes when calling into libwebkit for versions >= 1.11.91 under certain conditions. See the Eclipse bug here: https://bugs.eclipse.org/bugs/show_bug.cgi?id=404776.
+Libwebkit is used by Eclipse RCP to render HTML, which Archi uses in the Hints windows. Unfortunately, Eclipse in versions prior to approx. 4.3.x contains an error, where it crashes when calling into libwebkit for versions >= 1.11.91 under certain conditions. See the Eclipse bug here: https://bugs.eclipse.org/bugs/show_bug.cgi?id=404776.
 
-For Eclipse, this is only a problem if you have a rather old Eclipse installation, in combination with a somewhat new libwebkit package. For Archi, as Eclipse can not be upgraded, it is a problem if you have versions of libwebkit >= 1.11.91.
+For Eclipse, this is only a problem if you have a rather old Eclipse installation, in combination with a somewhat new libwebkit package. For Archi, as Eclipse can not be upgraded yet, it is a problem if you have versions of libwebkit >= 1.11.91.
 
 ### How do I figure out my version of libwebkit?
 
@@ -20,7 +20,7 @@ It will list the actual version of the installed package. It this number is >= 1
 
 ### What do I do then?
 
-Since upgrading Eclipse is out of the question, you need to focus on libwebkit. Either force Archi to *not* use it all, or try to downgrade it.
+Since upgrading Eclipse is out of the question for now, you need to focus on libwebkit. Either force Archi to *not* use it all, or try to downgrade it.
 
 #### Not using libwebkit
 
