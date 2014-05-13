@@ -30,7 +30,7 @@ Some users have had success with disabling the use of libwebkit for rendering HT
 -Dorg.eclipse.swt.browser.DefaultType=mozilla
 ```
 
-This should prevent the crash, but the hints window will no longer work. This is due to a workaround for older versions of Eclipse (3.6) in the Archi code, that will hopefully be resolved soon.
+This should prevent the crash, but the hints window will no longer work. This is due to a workaround for older versions of Eclipse (3.6) in the Archi code, that will hopefully be resolved soon. (As of the 13th of May 2014, there now is a fix in the git repository for Archi, that will become part of the next release).
 
 #### Downgrade libwebkit
 
