@@ -1,3 +1,5 @@
+### _[Update 4th July 2014] We have moved development to Eclipse 4.4. This should fix the problem._
+
 ### Problem 
 
 Unfortunately, some Linux users experience that Archi crashes under Linux, with a reference to libwebkit/WebKitGTk. The crash usually occurs on startup, or when selecting the "hint" Window.
