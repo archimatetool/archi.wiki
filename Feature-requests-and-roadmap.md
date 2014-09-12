@@ -42,6 +42,7 @@ _This has to be sorted/splitted_
 
 
 #### Reporting
+* This section is further worked out in: [[Generate Delivarbles (Reporting) Requirements|Generate Delivarbles (Reporting) Requirements]] 
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
