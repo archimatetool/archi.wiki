@@ -1,10 +1,10 @@
-# Context:
+## Context:
 As an architect I would  manage the complete life cycle of my building blocks and on request generate a deliverable that I want to share with my stakeholders . To achieve this goal I need a tool that is capable to; 
 Manage my building blocks in a structure manner
 Create views based on the building blocks
 Generate several types of deliverables that are based on collection of views.
 
-This section describe primary the aspect of **generating deliverables** (several types of documents). I would like to see the following type of documents, including the necessary artifacts ([catalogs, matrices, diagrams](http://pubs.opengroup.org/architecture/togaf9-doc/arch/chap35.html#tag_35_06) :
+This section describe primary the aspect of **generating deliverables** (several types of documents). I would like to see the following type of documents, including the necessary [artifacts](http://pubs.opengroup.org/architecture/togaf9-doc/arch/chap35.html#tag_35_06) (catalogs, matrices, diagrams):
 * [Architecture Principles](http://pubs.opengroup.org/architecture/togaf9-doc/arch/chap36.html#tag_36_02_04)
 * [Architecture Vision Document](http://pubs.opengroup.org/architecture/togaf9-doc/arch/chap36.html#tag_36_02_08)
 * [Architecture Requirement Specification](http://pubs.opengroup.org/architecture/togaf9-doc/arch/chap36.html#tag_36_02_06)
