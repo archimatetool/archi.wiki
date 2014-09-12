@@ -4,4 +4,5 @@ Contents of Wiki Pages
 * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
 * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
 * [Archi crash under recent Linux distributions](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
+* [[Generate Delivarbles (Reporting) Requirements|Generate Delivarbles (Reporting) Requirements]]
 
