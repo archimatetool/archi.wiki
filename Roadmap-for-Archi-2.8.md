@@ -1,3 +1,9 @@
+Update (2014/10/08):
+* Archi moved from 2.7.1 to 3.0 (justified by the migration to eclipse 4)
+* Most features included in Archi 3 (main exception "Viewpoint based filter", still in development)
+
+***
+
 _**Code name:** First ArchiMate journey_
 
 This page aims at describing Archi 2.8 features and enhancements. In an attempt to provide clear guidance for development, a "story" has been defined to help focus on features or use cases in a coordinated manner.
