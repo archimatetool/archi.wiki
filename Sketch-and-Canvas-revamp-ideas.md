@@ -2,7 +2,7 @@ Following some posts on [Tom Graves](http://weblog.tetradian.com/2014/10/06/ea-a
 
 The goal IMHO is to propose a solution to collect and organize the mess and help create (usefull) information from data.
 
-As a starting point (yet to be developed) here are some ideas:
+As a starting point (yet to be detailed) here are some ideas:
 * Sketch and Canvas should be merged. In fact Canvas offer same features as Sketch with the addition of templates that can be saved and reuse for later need. I propose to keep the name "Sketch" as Canvas is one usage between others.
 * All notes/postit/pictures should be created using the current Canvas "Block" element which allows both text and image whose position can be specified (we should add a "fill" option).
 * We should be able to add a link to every notes/postit/pictures. This link can be a URL, a file...
