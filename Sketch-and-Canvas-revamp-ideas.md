@@ -10,4 +10,5 @@ As a starting point (yet to be detailed) here are some ideas:
 * We should add an option to create a Sketch as a copy from an ArchiMate view. This would allow to replace archimate figures with any pictures or icons. The main goal is to create "free" sketch for presentation to stakeholders.
 * We should add an option to create a sketch from a picture. This would show a "file open window" to select a picture which will be added in a note used as a background. The goal is to help importing real sketchs done on paper (or whiteboard) and scanned (for example with apps like [CamScanner](https://play.google.com/store/apps/details?id=com.intsig.camscanner)).
 * We should add some easy way to add notes and relations (e.g "double clic" create a new note...)
+* We should be able to create transparent Notes (i.e. Notes with no color). This would allow to create Notes in front of background image (e.g. real sketch) to create "mixed-media" Sketchs (start with paper, end with digital).
 
