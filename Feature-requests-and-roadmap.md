@@ -93,6 +93,7 @@ _This has to be sorted/splitted_
 <br>The pattern name would be the view name, and hovering would display the view documentation...
 <br>With this "Pattern Library", it could then be really easy to add a whole bunch of elements and relation to a new model (without having to open a model, the view, selecting all, copying, switch to the model being edited, pasting, removing unwanted "(copy)" suffixes...).
 <br>So basically its a kind of enhanced copy/past buffer.
+<br>It could also be uses as a layout template. So, if you have modeled a server by hand in a certain way and it has minimally the same types of elements and relations as the one of the pattern, you could select one of the elements of what you have modelled and right click it to say “layout as pattern” further extending in a popup of all the patterns that can be used for this elements.
 
 #### Enhanced Visualizer / Virtual Views
 * **Rationale:** 
