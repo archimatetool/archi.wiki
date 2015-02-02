@@ -115,39 +115,3 @@ The tabular view could be editable to allow for each update of properties across
 * **Use cases:** For example, that way a property "Plateau" could be defined with values "as-is" or "to-be". The respective viewpoint would then hide/ghost those elements that are not in the corresponding plateau.
 * **Description:** 
 
-#### Shortcut References to Elements in Different Models
-* **Rationale:**
-Enabling of model re-use and team editing by supporting shortcut model elements that reference elements that are defined in different (external) Archi  models.
-* **Use Cases:** Define elements (ArchiMate objects & relationships) in one model and reference them from within other model(s).
-* **Description:**
-Currently, Archi only supports manipulation of elements (ArchiMate objects or relationships) that are stored within the current model file (.archimate). The addition of “shortcut” type elements that reference elements stored in different models allows elements to be defined in specialized model files, and be used by (i.e. referenced) from multiple model files.
-
-**Example scenario:**
-
-*Shared Model*
-Masters the following Motivation model elements:
-* Drivers
- * Profit
- * Revenues
- * Expenses
-* Goals
- * Reduce IT Operations Costs
-* Relationships
- * Aggregation relation (Profit – Revenues)
- * Aggregation relation (Profit – Expenses)
- * Influence relation (Reduce IT Operations Costs - Expenses)
-
-*Project Model*
-Masters the following Motivation mode elements:
-* Goals
- * Consolidate Datacenters
- * Consolidate Duplicate Applications
-* Relationships
- * Influence relation (Consolidate Datacenters - Reduce IT Operations Costs)
- * Influence relation (Consolidate Duplicate Applications - Reduce IT Operations Costs)
-
-Currently in Archi, if “Project Model” would want to use the model elements defined in “Shared Model”, they would need to be copied (by value) to the “Project Model”, resulting in duplicate elements in both models. Any changes to these elements in either model would not be reflected in the other model, since they are separate copies.
-The proposed enhancements add a new type of “shortcut element”, that references an element in another model. Within the Archi data model, these “shortcut elements” store the id of the model that the element is mastered in, in addition to the element id. 
-When the model that the “shortcut element” references is opened in Archi in addition to the model that contains the “shortcut element”, the properties of the “shortcut element” can be synchronized with their corresponding master definitions. There should be a capability to select the master of the “shortcut element” in the model browser.
-
-Visually, these types of “shortcut elements” could be represented as a standard ArchiMate element, overlaid by a “shortcut” icon (as illustrated). Other possible visual options include showing the text in a different color (e.g. blue), and/or in italics. Relationships would be shown without the icon, but could utilize a different line color, text color and/or font as well.
