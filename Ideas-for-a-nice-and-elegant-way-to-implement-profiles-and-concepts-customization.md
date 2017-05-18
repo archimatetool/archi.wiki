@@ -78,3 +78,9 @@ User could "promote" profiles to stereotype by adding them to a "Stereotype" vie
 
 Applying a stereotype on a concept could then just be done through a new drop down list (listing all stereotypes) between "Name" and "Documentation" fields in the Propertie tab. Applying a stereotype would immediately add the profile (thus the associated attribute list) and impact appearance.
 
+
+### Conclusion
+
+Using all those features, one could do whatever he wants with Archi. And all this could be easily exported to the ArchiMate Open Exchange File Format as no new EMF classes would have been created (only existing classes are used).
+
+_Isn't it a nice and elegant way ?_
