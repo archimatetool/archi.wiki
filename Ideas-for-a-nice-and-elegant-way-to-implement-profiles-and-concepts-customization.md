@@ -41,3 +41,22 @@ At this point it would even be possible to provide extension points which would 
 
 ### Viewpoint definition inside model and "by example"
 
+Let's jump into another related topic: Viewpoint definition.
+
+I think that a good viewpoint definition is:
+* easy to create for the user,
+* tighly linked to the model itself (it wouldn't make sens to share a model without the definition of viewpoints used in the model,
+* able to also influence figures used for concepts (e.g. if a viewpoint targets some [CxO](http://whatis.techtarget.com/definition/CxO), then you will certainly want to avoid default figures and icons and instead use only simple boxes and/or images)
+
+This leads me to this conclusion: viewpoint definitions are in fact some kind Archi views. Let me be clearer, I think we could use a view created in Archi as a specification for other views (lets call this a VPview):
+* the name of the VPview is the name of the viewpoint
+* the list of all VPview could be the list of viewpoints that you can see on the view properties tab
+* only concepts added to the VPview would be allowed in a view using the viewpoint
+* if the appearance of a concept is changed (font, figure, icon...), then this setting becomes the default when using the same type of concept in a view using the viewpoint
+
+Doing it this way, we could then rework Sketchs and Canvas to be in fact nothing more than specific viewpoints:
+* by default a VPview allows any type of ArchiMate concepts, Canvas & Sketch figures and generic figures (legacy grouping, note and connector)
+* Canvas is in fact defined through a VPview that contains only Canvas figures and generic figures
+* Sketch is in fact defined through a VPview that contains only Sketch figures and generic figures
+* ...
+
