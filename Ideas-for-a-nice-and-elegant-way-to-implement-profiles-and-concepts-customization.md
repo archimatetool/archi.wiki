@@ -60,3 +60,21 @@ Doing it this way, we could then rework Sketchs and Canvas to be in fact nothing
 * Sketch is in fact defined through a VPview that contains only Sketch figures and generic figures
 * ...
 
+Of course, doing so would requires a way to distinguish concepts created to be added on VPviews and concepts created as part of the model (added to "real" views). This could be managed by adding another top level folder inside the Archi model (together with Strategy, Business, Application...) for all those concepts and VPviews, and some code to avoid using them in "real" views. Lets call it the "Viewpoints" folder.
+
+
+### Profile definition
+
+A similar approach could be used for profiles: a profile definition could be just a concept created in a new, top level, "Profiles" folder:
+* the name of the concept is the name of the profile
+* properties defined for the concept would be pre-defined attributes for the profile
+
+A mecanism would then have to be added to Archi to provide access to these profiles definition when editing concept properties (and making sure that any property added to a profile is automatically added to concept using this profile.
+
+
+### Stereotype definition
+
+User could "promote" profiles to stereotype by adding them to a "Stereotype" view created inside a new, top level, "Stereotypes" folder, and if the appearance of a profile definition concept is changed (font, figure, icon...), then this setting becomes the default for the stereotype.
+
+Applying a stereotype on a concept could then just be done through a new drop down list (listing all stereotypes) between "Name" and "Documentation" fields in the Propertie tab. Applying a stereotype would immediately add the profile (thus the associated attribute list) and impact appearance.
+
