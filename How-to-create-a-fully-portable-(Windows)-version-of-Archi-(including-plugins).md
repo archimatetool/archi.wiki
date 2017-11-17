@@ -16,11 +16,11 @@ The "Portable Zip" version that you can find on the [download page](https://www.
 ## Instructions
 1. Download the "Windows 32-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
-1. Create a subfolder `Archi\Settings`
+1. Create a subfolder `Archi\settings`
 1. Edit `Archi\Archi.ini` and change the two lines that set `osgi.instance.area` and `osgi.configuration.area`variables:
     ````
-    -Dosgi.instance.area=@user.dir/Settings
-    -Dosgi.configuration.area=@user.dir/Settings/.config
+    -Dosgi.instance.area=@user.dir/settings
+    -Dosgi.configuration.area=@user.dir/settings/.config
     ````
 
 That's it, you now have a fully portable version of Archi.
