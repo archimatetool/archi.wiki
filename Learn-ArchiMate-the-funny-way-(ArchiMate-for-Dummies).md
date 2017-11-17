@@ -4,7 +4,7 @@ As a lot of people, my ArchiMate journey started with the official specification
 
 This document is an attempt to make ArchiMate meaningful in only a couple of days. I will share here what I would have liked to read more than 2 years ago, hoping it will be of some interest for you. And because, after all, ArchiMate can be used for a broad range of needs, I decided to make this document funny by using it to model... a familly!
 
-A first attempt (kind of POC) is [accessible on spotify](https://storify.com/public/templates/slideshow/index.html?src=//storify.com/jbsarrodie/learn-archimate-the-funny-way#1).
+A first attempt (kind of POC) is [accessible on storify](https://storify.com/public/templates/slideshow/index.html?src=//storify.com/jbsarrodie/learn-archimate-the-funny-way#1).
 
 _to be continued_
 
