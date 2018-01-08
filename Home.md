@@ -4,6 +4,6 @@ Contents of Wiki Pages
 * [Developer Documentation (Please Contribute)](Developer-Documentation)
 * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
 * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
-* [Archi crash under recent Linux distributions](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
+* [Command Line Interface](Command-Line-Interface)
 * [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]]
 * [[Sketch and Canvas revamp ideas|Sketch and Canvas revamp ideas]]
