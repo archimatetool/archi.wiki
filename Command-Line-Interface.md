@@ -117,7 +117,7 @@ This ensures that you can use more than one CLI provider's options on the same c
 
 There is the notion of the "Current Model" (CM). This is the current ArchiMate model loaded into memory that can be used as the basis for further tasks.
 
-Some examples:
+## Some examples
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --createEmptyModel```
 
