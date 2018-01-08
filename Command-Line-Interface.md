@@ -109,8 +109,24 @@ PRIORITY_REPORT_OR_EXPORT = 40
 PRIORITY_SAVE_MODEL = 50
 ```
 
+Lower numbers mean that this action will occur first. i.e. loading or creating an empty model will occur before importing from CSV, which will occur before exporting or saving.
+
 This ensures that you can use more than one CLI provider's options on the same command line.
 
 ## The Current Model
 
+There is the notion of the "Current Model" (CM). This is the current ArchiMate model loaded into memory that can be used as the basis for further tasks.
 
+Some examples:
+
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --createEmptyModel```
+
+Will create a blank, empty model and set this to the CM.
+
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate"```
+
+Will load a given model from file and set this to the CM.
+
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export \path\output```
+
+Will load a given model from file and set this to the CM and then export to CSV in the set output folder.
