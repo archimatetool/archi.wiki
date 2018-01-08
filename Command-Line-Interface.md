@@ -119,14 +119,14 @@ There is the notion of the "Current Model" (CM). This is the current ArchiMate m
 
 ## Some examples
 
+To create a blank, empty model and set this to the CM:
+
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --createEmptyModel```
 
-Will create a blank, empty model and set this to the CM.
+To load a given model from file and set this to the CM:
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate"```
 
-Will load a given model from file and set this to the CM.
+To load a given model from file and set this to the CM and then export to CSV in the set output folder:
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export \path\output```
-
-Will load a given model from file and set this to the CM and then export to CSV in the set output folder.
