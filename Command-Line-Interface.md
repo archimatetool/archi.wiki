@@ -111,7 +111,7 @@ PRIORITY_SAVE_MODEL = 50
 
 Lower numbers mean that this action will occur first. i.e. loading or creating an empty model will occur before importing from CSV, which will occur before exporting or saving.
 
-This ensures that you can use more than one CLI provider's options on the same command line.
+This ensures that you can use more than one CLI provider's options on the same command line without worrying about the order of the options.
 
 ## The Current Model
 
@@ -129,4 +129,4 @@ To load a given model from file and set this to the CM:
 
 To load a given model from file and set this to the CM and then export to CSV in the set output folder:
 
-```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export \path\output```
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export "\path\output"```
