@@ -22,7 +22,7 @@ This can be invoked from a terminal interface or as part of a script (bash, batc
 
 `Archi` - the name of the Archi application binary
 
-`-application com.archimatetool.commandline.app` - this ensures that the CLI and not the main application is launched
+`-application com.archimatetool.commandline.app` - this ensures that the ACLI and not the main application is launched
 
 `-consoleLog` - ensures that a log is visible to display messages and exceptions
 
