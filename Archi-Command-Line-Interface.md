@@ -20,7 +20,7 @@ Mac
 
 This can be invoked from a terminal interface or as part of a script (bash, batch, etc). The parts of this line are:
 
-`Archi` - the name of the binary
+`Archi` - the name of the Archi application binary
 
 `-application com.archimatetool.commandline.app` - this ensures that the CLI and not the main application is launched
 
