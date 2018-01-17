@@ -1,5 +1,5 @@
 # Introduction
-Since version 4.2, some Archi functions can be invoked from the Command Line Interface. This can be useful for automating tasks. It means that Archi runs without launching a GUI.
+Since version 4.2, some Archi functions can be invoked from the Archi Command Line Interface (ACLI). This can be useful for automating tasks. It means that Archi runs without launching a GUI.
 
 ## Basic format
 The basic format of the CLI is as follows.
