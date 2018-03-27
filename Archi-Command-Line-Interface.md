@@ -86,8 +86,8 @@ Options:
                                                       --modelrepository.loadModel (optional).
    --modelrepository.loadModel <path>                 Load a collaboration model from the given repository folder at <path> (required if
                                                       option --modelrepository.cloneModel is used).
-   --modelrepository.password <password>              Online repository login password (required if option --modelrepository.cloneModel is
-                                                      used).
+   --modelrepository.passFile <password file>         Path to a file containing the online repository login password (required if option
+                                                      --modelrepository.cloneModel is used).
    --modelrepository.userName <userName>              Online repository login user name (required if option --modelrepository.cloneModel is
                                                       used).
    --saveModel <*.archimate file>                     Save the current model to a *.archimate file.
