@@ -1,9 +1,26 @@
 Contents of Wiki Pages
 
-* [[How can I contribute code to Archi?|How can I contribute code to Archi?]]
-* [Developer Documentation (Please Contribute)](Developer-Documentation)
+About using Archi or Archimate
 * [Archi Command Line Interface](Archi-Command-Line-Interface)
+* [How to create a fully portable (Windows) version of Archi (including plugins)](How-to-create-a-fully-portable-(Windows)-version-of-Archi-(including-plugins))
+* [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
+* [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
+
+Roadmap related
 * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
-* [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
+* [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
+
+Know issues
+* [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
+
+About potential new features
 * [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]]
 * [[Sketch and Canvas revamp ideas|Sketch and Canvas revamp ideas]]
+* [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
+
+About development
+* [[How can I contribute code to Archi?|How can I contribute code to Archi?]]
+* [Developer Documentation (Please Contribute)](Developer-Documentation)
+* [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
+
+
