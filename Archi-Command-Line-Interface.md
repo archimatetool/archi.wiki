@@ -130,3 +130,13 @@ To load a given model from file and set this to the CM:
 To load a given model from file and set this to the CM and then export to CSV in the set output folder:
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export "\path\output"```
+
+## Running on Linux without graphics (headless)
+
+Because some libraries depend on having a display driver, if you run the ACLI from Linux you may need to install and run certain libraries like gtk3 and xvfb. For example:
+
+```
+Xvfb :99 && export DISPLAY=:99
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --options
+pkill -f 'Xvfb :99'
+```
