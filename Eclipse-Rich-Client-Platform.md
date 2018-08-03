@@ -7,17 +7,8 @@ Archi is built upon one of those frameworks, the <a href="http://wiki.eclipse.or
 ## Articles on RCP
 Here are a number of helpful articles:
 
-<ul>
-<li>
-                        <p><a href="http://www.vogella.de/articles/EclipseRCP/article.html">Eclipse RCP Tutorial</a> - An excellent tutorial by Lars Vogel describing how to develop Eclipse RCP applications. It is based on Eclipse 4.</p>
-</li>
-                    <li>
-                        <p><a href="http://wiki.eclipse.org/RCP_FAQ">RCP FAQ</a> - A wiki with lots of useful RCP info.</p>
-                    </li>
-                    <li>
-                        <p><a href="http://www.eclipse.org/home/categories/rcp.php">Rich Client Platform</a> RCP home with lots of useful resources.</p>
-                    </li>
-                    <li>
-                        <p><a href="http://www.modumind.com/what-is-rcp/">What is RCP and why should I care?</a> A useful overview.</p>
-                    </li>
-                </ul>
+* <a href="http://www.vogella.de/articles/EclipseRCP/article.html">Eclipse RCP Tutorial</a> - An excellent tutorial by Lars Vogel describing how to develop Eclipse RCP applications. It is based on Eclipse 4.
+* <a href="http://wiki.eclipse.org/RCP_FAQ">RCP FAQ</a> - A wiki with lots of useful RCP info.
+* <a href="http://www.eclipse.org/home/categories/rcp.php">Rich Client Platform</a> RCP home with lots of useful resources.
+* <a href="http://www.modumind.com/what-is-rcp/">What is RCP and why should I care?</a> A useful overview.
+
