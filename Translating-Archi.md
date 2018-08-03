@@ -116,3 +116,51 @@ Do this for all properties files in the target projects. Remember that in order 
 
 Note - you do not have to translate a string value if you wish to retain the default (English) value. In fact you can even delete the line in the target properties file. Archi will default to use the in-built English version.
 
+## Special Characters in the properties file
+
+Some characters should not be translated. The "&" character denotes a key shortcut for the letter that follows it. For example:
+
+```
+&Empty Model
+```
+
+This means that the "E" key will be used as the short-cut for this command in the application. The translator will have to position the "&" to where it makes sense.
+
+{0} and {1} are placeholders for values that will be inserted at runtime. For example:
+
+```
+File ''{0}'' is already open. Its name is ''{1}''.
+```
+
+At run-time this will become:
+
+```
+File 'c:\somefile.archimate' is already open. Its name is 'My Model'.
+```
+
+The translator will have to move the {0} and {1} placeholders to where they make sense in the translated sentence. Note the double apostrophe (two ' characters). Apostrophes that surround place-holders have to be doubled in order to show up.
+
+## Testing the translations
+
+At any time you can test your translations by Running Archi from Eclipse. See Running and Debugging Archi for instructions. Remember to add the translated target plug-ins to the list of selected plug-ins on the "Plug-ins" tab of the Run/Debug Configuration dialog.
+
+If you are not using a computer that has been set up to use the target language you can replace the switch -nl ${target.nl} with -nl xx in the Program Arguments on the "Arguments" tab of the Run/Debug Configuration dialog. "xx" should be replaced with the target language code (ru, fr, de, nl, etc).
+
+## Export the plug-in projects
+
+Once the translations are completed you need to export the projects as plug-ins.
+
+1. From the menu select "File -> Export..." In the wizard select "Deployable plug-ins and fragments".
+2. Select all the target plug-ins that end in "xx", where "xx" is the target language code (ru, fr, de, nl, etc):
+
+![export-nls1](https://user-images.githubusercontent.com/600504/43653268-79302732-973f-11e8-9338-65c91e29e7ac.png)
+
+3. Ensure the options on the "Options" tab are set as follows:
+
+![export-nls2](https://user-images.githubusercontent.com/600504/43653292-849db7d8-973f-11e8-9a72-13004613f0b4.png)
+
+4. Press Finish
+
+The plug-ins will be exported as folders to the destination directory in a "plugins" folder:
+
+![export-nls3](https://user-images.githubusercontent.com/600504/43653306-9044c2de-973f-11e8-9254-d118c41a94cc.png)
