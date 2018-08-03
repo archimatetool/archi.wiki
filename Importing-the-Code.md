@@ -11,8 +11,17 @@ The (read-only) URI for the Archi Git repository is:
 
 1. From within Eclipse choose "File -> Import..."
 2. In the wizard select "Git -> Projects from Git". Click "Next"
+
+![import_git1](https://user-images.githubusercontent.com/600504/43650944-fc772dfe-9738-11e8-9e6d-a18a086f4f69.png)
+
 3. Select "Clone URI" and then click "Next"
+
+![import_git2](https://user-images.githubusercontent.com/600504/43651064-45a7a31e-9739-11e8-8e0c-eace500d7a0c.png)
+
 4. Add the details for the repository's URI (see above) and then click "Next"</p>
+
+![import_git3](https://user-images.githubusercontent.com/600504/43651095-5ac98d70-9739-11e8-87d9-b2443d4cf892.png)
+
 5. Ensure that the "master" branch is selected (ignore all other branches taht you may see) and then click "Next"</p>
 6. Choose a directory where you wish to store your local copy of the code and then click "Next"</p>
 7. The code will be cloned and downloaded from the repository. This may take some time. When this is done, choose "Import existing projects" and then click "Next." </p>
