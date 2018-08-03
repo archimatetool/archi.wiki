@@ -13,3 +13,21 @@ Download an Eclipse IDE version 4.7 (Oxygen) from <a href="https://eclipse.org/d
 * You will be asked to select a "Workspace". If you're not sure, select the default and check "Use this as the default and do not ask again"
 * Dismiss the Welcome Screen
 * Set up Eclipse just how you would like to work with it. See <a href="http://help.eclipse.org/oxygen/index.jsp?nav=/0" target="_blank">here</a> for more details or search Help within Eclipse
+
+> Important!
+> Ensure that you set Eclipse to use the JDK 8 installed on your system, otherwise you won't be able to debug Java code. Set this up in Preferences, Java, Installed JREs and add the JDK.
+> 
+> **Note - Archi does not currently support Java 9.**
+
+## Adding additional plug-ins
+You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git integration. If this is the case you can add more plug-ins to your Eclipse IDE.
+
+You can add these plug-ins from within Eclipse itself:
+
+1. Choose Help-->Install New Software... to invoke the wizard
+2. In the "Work with" combo box select "Oxygen - http://download.eclipse.org/releases/oxygen"
+3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
+4. From the list under "Collaboration" select "Git integration for Eclipse"
+5. Click "Next" and Accept all terms to Finish the wizard.
+6. Note - sometimes this can take a long time...keep trying...
+7. The libraries should then be installed and you will need to restart Eclipse
