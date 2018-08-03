@@ -164,3 +164,21 @@ Once the translations are completed you need to export the projects as plug-ins.
 The plug-ins will be exported as folders to the destination directory in a "plugins" folder:
 
 ![export-nls3](https://user-images.githubusercontent.com/600504/43653306-9044c2de-973f-11e8-9254-d118c41a94cc.png)
+
+## Download the Eclipse language packs for the target language
+
+By this stage you have translated the language strings that are specific to Archi. However, remember that Archi is built upon the Eclipse platform which itself consists of a number of plug-ins. These plug-ins also need translating. Luckily this work has been done for some languages in the <a href="http://www.eclipse.org/babel/">Eclipse Babel Project</a>.
+
+Pick the language packs necessary for the "Oxygen" release. You will need one for the Eclipse workbench. For example for the Russian language you will need the following language pack:
+
+* BabelLanguagePack-eclipse-ru_4.7.0.v20171231020002.zip
+
+Unzip this somewhere. The "eclipse" folder contains two sub-folders, "features" and "plugins".
+
+## Package everything as a target language pack and install
+
+Combine the target language "plugins" folder that we exported earlier with the "plugins" folder from the Babel language pack. You should end up with a "features" folder and a "plugins" folder
+
+You will need to zip them up altogether into one bundle if you wish to re-distribute them.
+
+Finally the end user must unzip the contents of the bundle and copy or move the folders to the "features" and "plugins" folders of their Archi installation. If the target computer is set to run in the target language then Archi will launch using the target language.
