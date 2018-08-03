@@ -82,3 +82,20 @@ private String normalise(String s) {
     return s;
 }
 ```
+
+## Deploying the Plug-in
+
+The instructions given so far show you how to develop and run the plug-in from within Eclipse as a developer. The end-user will need to deploy your plug-in in their Archi installation separately in their "plugins" folder. You will therefore need to:
+
+1. Export the plug-in as a jar file from Eclipse (File -> Export -> Deployable plug-ins and fragments)
+2. Make the plug-in jar available to Archi users
+
+The Archi user will need to:
+
+1. Close Archi if it is open
+2. Copy the plug-in to the Archi installation "plugins" folder
+3. Relaunch Archi
+
+Note - Mac users will have to "Show Package Contents" on the Archi app in order to access the "plugins" folder.
+
+After relaunching Archi, the new export or import menu will be available in Archi.
