@@ -27,7 +27,11 @@ You can add these plug-ins from within Eclipse itself:
 1. Choose Help-->Install New Software... to invoke the wizard
 2. In the "Work with" combo box select "Oxygen - http://download.eclipse.org/releases/oxygen"
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
+![d](https://user-images.githubusercontent.com/600504/43642036-dc98c454-971d-11e8-9bf0-bf30dce1003f.png)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
 5. Click "Next" and Accept all terms to Finish the wizard.
 6. Note - sometimes this can take a long time...keep trying...
 7. The libraries should then be installed and you will need to restart Eclipse
+
+## Next steps
+Now you are ready to move onto the next stage, [[Importing the Code|Importing-the-Code]].
