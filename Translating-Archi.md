@@ -104,3 +104,15 @@ There is also a "nl" folder. This may be empty for some projects. Don't worry if
 
 Now that you have created the target projects you need to translate all the values (the strings to the right of the equals sign ("=") in the target properties files. If you are translating to a language that uses basic ASCII characters (like English) you can edit the properties files directly. If not then you have to edit the files using a tool that saves Unicode characters. Install the translation tool as described above.
 
+1. Select the properties file to be translated and right-click on it and select the menu item "Open With -> Language Properties Editor":
+
+![nls-properties-editor1](https://user-images.githubusercontent.com/600504/43653035-ccd99720-973e-11e8-8074-54dc301cc219.png)
+
+2. The file will open so you can edit the values:
+
+![nls-properties-editor2](https://user-images.githubusercontent.com/600504/43653050-d8784ff4-973e-11e8-944d-5d58f5501879.png)
+
+Do this for all properties files in the target projects. Remember that in order to enter non-English characters you have to using a computer that is set to the target language.
+
+Note - you do not have to translate a string value if you wish to retain the default (English) value. In fact you can even delete the line in the target properties file. Archi will default to use the in-built English version.
+
