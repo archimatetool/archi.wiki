@@ -53,3 +53,38 @@ SaveAll_text=\u0421\u043e&\u0445\u0440\u0430\u043d\u0438\u0442\u044c \u0432\u044
 SaveAll_toolTip=\u0421\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c \u0432\u0441\u0435
 ```
 Fortunately, the Russian translator does not have to worry about this, as there are tools that allow the user to type the string values in the native language and the tool will save the values as Unicode characters.
+
+## Translation Tool
+We have written such a tool that can be used within Eclipse itself. It is an editor plug-in that allows you to edit the properties files in the user's native language.
+        
+The tool can be downloaded here:
+        
+<a href="/downloads/tools/com.dadabeatnik.properties.editor_1.0.0.201202091951.jar">com.dadabeatnik.properties.editor_1.0.0.201202091951.jar</a>
+        
+Place this jar file in the "dropins" folder of your Eclipse installation and restart Eclipse. We will use this tool later.
+
+## Steps for Translation
+
+The necessary steps for translation are:
+
+1. Create target plug-in projects for the Archi plug-ins
+2. Translate the strings in the properties files
+3. Export the plug-in projects
+4. Download the Eclipse language packs for the target language from the Eclipse Babel Project
+5. Package everything as a target language pack and install
+
+## Create target plug-in projects for the Archi plug-ins
+
+1. Launch Eclipse
+2. Open the "com.archimatetool.nls" project in the Package Explorer and find the "create-nls.xml" file and open it.
+3. This file is an Ant script that will create the language pack projects from source projects. You will need to edit some values before you run it:
+
+Change the first value from "en" to the language code of the target language (for example, "ru" for Russian, "de" for German).
+
+Change the second value to the version of the language pack you are creating.
+
+4. Save the file "create-nls.xml"
+5. Right-click on the file "create-nls.xml" in the Package Explorer in Eclipse and select "Run As -> Ant Build". The language plug-ins will be created but you won't see them yet in the Package Explorer until you import them.
+6. From the main Eclipse menu select "File -> Import...". In the Import wizard select "General -> Existing Projects into Workspace".
+7. In the wizard select the "nls" folder that has now been created in your Archi source folder:
+8. Press "Finish" in the wizard
