@@ -18,15 +18,29 @@ The (read-only) URI for the Archi Git repository is:
 
 ![import_git2](https://user-images.githubusercontent.com/600504/43651064-45a7a31e-9739-11e8-8e0c-eace500d7a0c.png)
 
-4. Add the details for the repository's URI (see above) and then click "Next"</p>
+4. Add the details for the repository's URI (see above) and then click "Next"
 
 ![import_git3](https://user-images.githubusercontent.com/600504/43651095-5ac98d70-9739-11e8-87d9-b2443d4cf892.png)
 
-5. Ensure that the "master" branch is selected (ignore all other branches taht you may see) and then click "Next"</p>
-6. Choose a directory where you wish to store your local copy of the code and then click "Next"</p>
-7. The code will be cloned and downloaded from the repository. This may take some time. When this is done, choose "Import existing projects" and then click "Next." </p>
-8. Import all of the projects and then click "Finish"</p>
+5. Ensure that the "master" branch is selected (ignore all other branches taht you may see) and then click "Next"
+
+![import_git4](https://user-images.githubusercontent.com/600504/43651139-7c546ab4-9739-11e8-94b2-3748c14c1b97.png)
+
+6. Choose a directory where you wish to store your local copy of the code and then click "Next"
+
+![import_git5](https://user-images.githubusercontent.com/600504/43651198-a2d6a792-9739-11e8-9fdb-3e7393b5d659.png)
+
+7. The code will be cloned and downloaded from the repository. This may take some time. When this is done, choose "Import existing projects" and then click "Next."
+
+![import_git6](https://user-images.githubusercontent.com/600504/43651221-b444683e-9739-11e8-8ce3-cc0b01e45972.png)
+
+8. Import all of the projects and then click "Finish"
+
+![import_git7](https://user-images.githubusercontent.com/600504/43651225-b5ca892c-9739-11e8-8706-f13f1fb6b120.png)
+
 9. Your workspace should now contain all the projects (note - the actual projects may differ to those shown in this screenshot depending on how recent the code is):
+
+![import_git8](https://user-images.githubusercontent.com/600504/43651267-cf40648a-9739-11e8-9dd5-58225a90418e.png)
 
 You're not done yet! You'll see that the various projects have red crosses on them. We need to fix that in the next stage.
 
