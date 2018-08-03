@@ -79,6 +79,8 @@ The necessary steps for translation are:
 2. Open the "com.archimatetool.nls" project in the Package Explorer and find the "create-nls.xml" file and open it.
 3. This file is an Ant script that will create the language pack projects from source projects. You will need to edit some values before you run it:
 
+![edit-nls-ant](https://user-images.githubusercontent.com/600504/43652873-599db250-973e-11e8-9f68-e6bbfcf1c2a5.png)
+
 Change the first value from "en" to the language code of the target language (for example, "ru" for Russian, "de" for German).
 
 Change the second value to the version of the language pack you are creating.
@@ -87,4 +89,7 @@ Change the second value to the version of the language pack you are creating.
 5. Right-click on the file "create-nls.xml" in the Package Explorer in Eclipse and select "Run As -> Ant Build". The language plug-ins will be created but you won't see them yet in the Package Explorer until you import them.
 6. From the main Eclipse menu select "File -> Import...". In the Import wizard select "General -> Existing Projects into Workspace".
 7. In the wizard select the "nls" folder that has now been created in your Archi source folder:
+
+![import-nls](https://user-images.githubusercontent.com/600504/43652904-6e7efae4-973e-11e8-90c9-e8569b93464b.png)
+
 8. Press "Finish" in the wizard
