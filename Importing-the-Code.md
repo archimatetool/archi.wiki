@@ -21,4 +21,14 @@ The (read-only) URI for the Archi Git repository is:
 
 You're not done yet! You'll see that the various projects have red crosses on them. We need to fix that in the next stage.
 
+## Importing the projects into Eclipse
+
+1. Choose "File->Import..." from the main menu in Eclipse
+2. Select "General" and "Existing Projects into Workspace"
+3. Select the root folder containing the Archi Projects that you got from the Git repository
+4. Select all the Projects
+5. Click "Finish"
+
+
 ## Next Steps
+Now you are ready to move onto the next stage, [[Running and Debugging Archi|Running-and-Debugging-Archi]].
