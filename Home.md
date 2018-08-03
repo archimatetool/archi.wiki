@@ -1,5 +1,9 @@
 Contents of Wiki Pages
 
+Developer
+* [[How can I contribute code to Archi?|How can I contribute code to Archi?]]
+* [Developer Documentation](Developer-Documentation)
+
 About using Archi or ArchiMate
 * [Archi Command Line Interface](Archi-Command-Line-Interface)
 * [How to create a fully portable (Windows) version of Archi (including plugins)](How-to-create-a-fully-portable-(Windows)-version-of-Archi-(including-plugins))
@@ -19,9 +23,7 @@ About potential new features
 * [[Sketch and Canvas revamp ideas|Sketch and Canvas revamp ideas]]
 * [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
 
-About development
-* [[How can I contribute code to Archi?|How can I contribute code to Archi?]]
-* [Developer Documentation (Please Contribute)](Developer-Documentation)
+Other
 * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
 
 
