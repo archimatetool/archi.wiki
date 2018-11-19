@@ -7,7 +7,7 @@ Once you have the projects imported into Eclipse you need to set up the target p
 To set up the target platform:
 
 1. In Eclipse's Package Explorer find the target file, "com.archimatetool.editor.product/archi.target", and open the file in the Eclipse Target Editor
-2. In the editor, click "Reload Target Platform" (top right of the editor, might be required to click first "Set as active platform")
+2. In the editor, at the top-right, click **"Set as Active Target Platform"**. NOTE - in some cases this may read **"Reload Target Platform"**
 3. Now let Eclipse download all the required dependencies. This might take a while, so be patient! Progress can be seen in the lower right part of the status bar.
 
 ## Running Archi from Eclipse
