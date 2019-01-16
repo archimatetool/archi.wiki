@@ -16,3 +16,5 @@ This offers several advantages:
 - You have a pattern based palette that keeps consistency of the pattern (even hidden/nested relations are copied)
 - No more "(copy)" suffixes as the copy/paste operation is done across models
 - All attributes are copied: Elements/relations properties but also visual properties.
+
+>*Related post:** https://forum.archimatetool.com/index.php?topic=187.0
