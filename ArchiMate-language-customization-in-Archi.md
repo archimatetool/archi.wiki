@@ -1,6 +1,6 @@
 ArchiMate defines several ways to extend the language. These are explained in the chapter ["Language Customization Mechanisms"](http://pubs.opengroup.org/architecture/archimate3-doc/chap15.html).
 
-_Language cuatomization is not possible in Archi, but there are some ways to achieve something similar._
+_Language customization is not possible in Archi, but there are some ways to achieve something similar._
 
 For **profiles**, you can use a naming convention that prefixes the "profile name" to your properties name. For example if you want a profile named "Cost" that contains two properties "build cost" and "run cost", then you can use the following properties: "Cost:Build cost" and "Cost:Run cost". By doing so it will then be easier to add needed properties in one go using the "New multiple..." feature of the properties's panel (see [manual](https://www.archimatetool.com/downloads/release/Archi%20User%20Guide.pdf) on page 65) as they will be listed by alphabetical order. Note that using the "Manage" feature (same page in the manual) you'll be able to rename them if needed in one operation. Of course if you later decide to add another property in the profile, you'll have to add it manually on all elements where the other properties appear. This can be done automatically, but you can use the search feature (see page 14 of the manual) to quickly find elements that already have the "profile" applied (ie. elements that have one of its properties).
 
