@@ -6,7 +6,7 @@ If your planned contribution is to provide new functionality please present it f
 
 ### Contribution Overview
 
-For all practical purposes, the Archi project follows standard github procedures. To contribute code, you would usually perform the following steps.
+For all practical purposes, the Archi project follows standard GitHub procedures. To contribute code, you would usually perform the following steps.
 
 1. **Fork** the Archi project (*)
 2. **Clone** your new fork to your own PC & configure a remote (*)
@@ -14,11 +14,9 @@ For all practical purposes, the Archi project follows standard github procedures
 4. Make the **changes** to the code/docs you wish to make (compile, test as needed).
 5. **Commit** the changes to your local clone
 6. **Push** the changes to your forked repository on GitHub
-7. Create a **pull request** for the feature branch
+7. Create a **Draft Pull Request** for the feature branch
 
-The steps marked with (*) are typically only done once, whereas you do the other steps for each featurebranch.
-
-When your pull request is closed (accepted or discarded), remember to clean up your branches in your own repo, and checkout the main branch: "develop".
+The steps marked with (*) are typically only done once, whereas you do the other steps for each feature branch.
 
 For details about the steps, see [Forking and Cloning - GitHub Help](https://help.github.com/articles/fork-a-repo) and [Using Pull Requests - GitHub Help](https://help.github.com/articles/using-pull-requests).
 
