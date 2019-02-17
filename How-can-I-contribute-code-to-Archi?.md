@@ -6,6 +6,9 @@ If your planned contribution is to provide new functionality please present it f
 
 ### Contribution Overview
 
+** PLEASE NOTE THAT WE WILL ONLY CONSIDER DRAFT PULL REQUESTS **
+** If you decide to create a Pull Request please choose the "Draft" option. It can be converted to a normal Pull Request later after agreement and review **
+
 For all practical purposes, the Archi project follows standard GitHub procedures. To contribute code, you would usually perform the following steps.
 
 1. **Fork** the Archi project (*)
@@ -19,8 +22,6 @@ For all practical purposes, the Archi project follows standard GitHub procedures
 The steps marked with (*) are typically only done once, whereas you do the other steps for each feature branch.
 
 For details about the steps, see [Forking and Cloning - GitHub Help](https://help.github.com/articles/fork-a-repo) and [About Pull Requests - GitHub Help](https://help.github.com/articles/about-pull-requests/#draft-pull-requests).
-
-** PLEASE NOTE THAT WE WILL ONLY CONSIDER DRAFT PULL REQUESTS **
 
 ### Example session
 
