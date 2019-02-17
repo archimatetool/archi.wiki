@@ -18,7 +18,9 @@ For all practical purposes, the Archi project follows standard GitHub procedures
 
 The steps marked with (*) are typically only done once, whereas you do the other steps for each feature branch.
 
-For details about the steps, see [Forking and Cloning - GitHub Help](https://help.github.com/articles/fork-a-repo) and [Using Pull Requests - GitHub Help](https://help.github.com/articles/using-pull-requests).
+For details about the steps, see [Forking and Cloning - GitHub Help](https://help.github.com/articles/fork-a-repo) and [About Pull Requests - GitHub Help](https://help.github.com/articles/about-pull-requests/#draft-pull-requests).
+
+** PLEASE NOTE THAT WE WILL ONLY CONSIDER DRAFT PULL REQUESTS **
 
 ### Example session
 
@@ -49,13 +51,13 @@ $ git commit -a
 $ git push origin myfeature
 # Pushes the changes from your local repo, branch "myfeature" too your forked repo, branch myfeature
 ```
-After you have pushed your changes to your forked repo on github, visit [Archi at GitHub](https://github.com/Phillipus/archi) and create a pull request from your recently pushed branch.
+After you have pushed your changes to your forked repo on github, visit [Archi at GitHub](https://github.com/Phillipus/archi) and create a Draft Pull Request from your recently pushed branch.
 
-Please try to describe in as much detail as possible what the Pull Request is for - does it fix a bug? Does it fulfil a feature request? 
+Please try to describe in as much detail as possible what the Draft Pull Request is for - does it fix a bug? Does it fulfil a feature request? 
 
 #### Cleaning up
 
-When the request is closed, you can delete the feature branch on github and in your local repo. On github this is done as part of closing the pull request. In your local repo, you do something like this:
+When the request is closed, you can delete the feature branch on GitHub and in your local repo. On GitHub this is done as part of closing the pull request. In your local repo, you do something like this:
 
 ```bash
 $ git -D myfeature
@@ -66,7 +68,7 @@ $ git checkout master
 
 ### Additional Notes
 
-Here's some addtional points in no particular order. Please contribute to this page with your experiences and guidance. We can then tidy it up later.
+Here's some additional points in no particular order. Please contribute to this page with your experiences and guidance. We can then tidy it up later.
 
 * The default branch for Archi is the "master" branch. We use a partial implementation of the "Git Flow" method, using feature and release branches. Please see [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for an explanation of the Git Flow methodology
 * Git commit messages should be short and to the point. See [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) and search on Google for best practice. We can't always get this 100% right, but we can try.
