@@ -73,7 +73,7 @@ Options:
    --csv.exportLeadingZeros                            Use Excel leading zeros/spaces workaround for CSV export (optional, default is
                                                        false).
    --csv.exportStripNewLines                           Strip newline characters for CSV export (optional, default is false).
-   --csv.import <elements.csv file>                    Import into the current model in CSV format from the supplied elements.csv file.
+   --csv.import <*.csv file>                           Import into the current model in CSV format from the supplied csv file.
    --html.createReport <path>                          Create a HTML Report from the current model to the folder set at <path>.
    --jasper.createReport <path>                        Create Jasper Reports from the current model to the folder set at <path>.
    --jasper.filename <name>                            File name to use for Jasper Reports (required).
