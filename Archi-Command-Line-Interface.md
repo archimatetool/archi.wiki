@@ -87,12 +87,14 @@ Options:
    --loadModel <*.archimate file>                      Load a *.archimate model from file and set to the current model.
    --modelrepository.cloneModel <url>                  Clone a collaboration model from <url> to the <path> set in option
                                                        --modelrepository.loadModel (optional).
-   --modelrepository.loadModel <path>                  Load a collaboration model from the given repository folder at <path> (required if
-                                                       option --modelrepository.cloneModel is used).
-   --modelrepository.passFile <password file>          Path to a file containing the online repository login password (required if option
-                                                       --modelrepository.cloneModel is used).
-   --modelrepository.userName <userName>               Online repository login user name (required if option --modelrepository.cloneModel is
-                                                       used).
+   --modelrepository.identityFile <identity file>      Path to SSH identity file (if option modelrepository.cloneModel is used with SSH
+                                                       protocol))
+   --modelrepository.loadModel <path>                  Load a collaboration model from the given repository folder at <path> (required
+                                                       if option --modelrepository.cloneModel is used).
+   --modelrepository.passFile <password file>          Path to a file containing the HTTP login password or the password to the SSH
+                                                       identity file (required if option --modelrepository.cloneModel is used).
+   --modelrepository.userName <userName>               Online repository login user name (required if option
+                                                       --modelrepository.cloneModel is used with HTTP protocol).
    --saveModel <*.archimate file>                      Save the current model to a *.archimate file.
    --script.runScript <script file>                    Run the script in the given file
    --xmlexchange.export <path>                         Export the current model in Open Exchange XML format to <path>.
