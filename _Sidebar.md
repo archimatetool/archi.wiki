@@ -7,7 +7,6 @@
   * [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
   * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
   * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
-  * [Proxy settings](Proxy-Settings)
 * Roadmap related
   * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
   * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
