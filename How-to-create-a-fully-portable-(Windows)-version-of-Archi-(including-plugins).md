@@ -1,17 +1,43 @@
 _Note that this howto is related to Windows OS only_
 
-## What is a fully portable software
+## What is a fully portable software?
 A portable software is a one:
 * that you dont have to install through a setup.exe or similar installer
 * that doesn't require you to have any administration right, neither for installation or usage
 * that can run from any folder on your computer, including removable storage like USB key
 * that stores all its files (including configuration) inside the same folder
 
-## Why using a portable version of Archi
+## Why using a portable version of Archi?
 There are a number of use-cases where a fully portable version of Archi is useful. Maybe you don't have the rights to install a software on your corporate computer or maybe you want to make sure that everybody in your team uses the exact same setup.
 
-## But there is already a "Portable Zip" version on main download page
+## But there is already a "Portable Zip" version on main download page...
 The "Portable Zip" version that you can find on the [download page](https://www.archimatetool.com/download) doesn't require administration rights but stores configuration in your user profile which is useful if you often upgrade Archi and expect you configuration to be kept, but is not the intended behavior of a true portable software.
+
+## What you will get
+This how-to will allow you to build a single executable. During the installation, this self-extractible ZIP archive will prompt you to select the folder in which Archi and the local data (configuration, report templates, scripts...) will be uncompressed. This folder should not be related to a specific version of Archi as it will be used for subsequent updates.
+
+Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up a directory structure similar to:
+````
+C:\ArchiMate\
+|
+|--- Archi-4.4.0\
+|    |--- configuration\
+|    |--- docs\
+|    |--- features\
+|    |--- jre\
+|    |--- plugins\
+|    |--- [...]
+|    `--- Archi.exe
+|
+|--- LocalData\
+|    |--- .metadata\
+|    |--- jasper-reports\
+|    |--- [...]
+.    .
+.    .
+````
+
+__**TODO**: Update the whole how-to__
 
 ## Instructions
 1. Download the "Windows 32-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
