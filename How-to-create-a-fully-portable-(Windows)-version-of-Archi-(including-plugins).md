@@ -37,7 +37,7 @@ C:\ArchiMate\
 .    .
 ````
 
-__**TODO**: Update the whole how-to__
+__**TODO**: Update the whole how-to and don't explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)__
 
 ## Instructions
 1. Download the "Windows 32-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
