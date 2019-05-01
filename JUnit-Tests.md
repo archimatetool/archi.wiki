@@ -13,6 +13,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run in UI thread: **off**
 
 ### Main
+* Clear: **workspace**
 * Run an application: **[No Application] - Headless Mode**
 
 ### Plug-ins
