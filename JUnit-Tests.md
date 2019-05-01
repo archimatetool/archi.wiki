@@ -20,4 +20,9 @@ Important settings for each tab (if a setting is not shown below, it is optional
   * `com.archimatetool.tests.feature`
 * Press "Select Required" button to add other required features
 * Use features from workspace if available: **on** (You must select this!!)
-* Validate Plug-ins automatically prior to launching: **off** (Also important!) 
+* Validate Plug-ins automatically prior to launching: **off** (Also important!)
+
+### Configuration
+* Use default location: **on**
+* Clear the configuration area before launching: **on**
+* Generate a config.ini file as a template: **on**
