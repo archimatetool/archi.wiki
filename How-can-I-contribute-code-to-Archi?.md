@@ -1,14 +1,14 @@
 So you'd like to add a patch or a feature to Archi. How should you do it?
 
-### Things to consider
+### Before submitting a Pull Request
 
-If your planned contribution is to provide new functionality please present it first by opening a new Issue. This way we can discuss how, or if, it will fit into the roadmap. It may be that the feature will fit into another proposal or it is dependent on something else.
+If your planned contribution is to provide new functionality please present it first by opening a new Issue for discussion. This way we can discuss how, or if, it will fit into the roadmap. It may be that the feature will fit into another proposal or is dependent on some other feature or fix.
+
+**Please do not write code for a PR or bug without prior discussion. You might be wasting your time!**
 
 ### Contribution Overview
 
-**** PLEASE NOTE THAT WE WILL ONLY CONSIDER DRAFT PULL REQUESTS ****
-
-**If you decide to create a Pull Request please choose the "Draft" option. It can be converted to a normal Pull Request later after agreement and review**
+If is is agreed to create a Pull Request please choose the **"Draft"** option. It can be converted to a normal Pull Request later after agreement and review
 
 For all practical purposes, the Archi project follows standard GitHub procedures. To contribute code, you would usually perform the following steps.
 
