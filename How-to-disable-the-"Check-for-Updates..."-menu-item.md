@@ -6,8 +6,6 @@ This can be achieved by editing the user's Archi prefs file.
 
 Ensure Archi is not running and edit this file by adding this line:
 
-and add this:
-
 `updateURL=`
 
 Restart Archi.
