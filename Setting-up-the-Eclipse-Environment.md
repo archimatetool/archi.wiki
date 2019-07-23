@@ -27,10 +27,7 @@ You can add these plug-ins from within Eclipse itself:
 1. Choose Help-->Install New Software... to invoke the wizard
 2. In the "Work with" combo box select `2019-03 - http://download.eclipse.org/releases/2019-03`
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
-
-
-
-![d](https://user-images.githubusercontent.com/600504/43642036-dc98c454-971d-11e8-9bf0-bf30dce1003f.png)
+![install](https://user-images.githubusercontent.com/600504/61714616-31bef600-ad53-11e9-8c78-cd32528299e6.png)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
 5. Click "Next" and Accept all terms to Finish the wizard.
 6. Note - sometimes this can take a long time...keep trying...
