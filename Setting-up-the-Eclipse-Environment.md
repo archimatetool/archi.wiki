@@ -5,7 +5,9 @@ Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_P
 Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but we recommend <a href="https://adoptopenjdk.net/" target="_blank">AdoptOpenJDK</a>. Make sure you choose the right version for your platform and that you choose Java 8 or 11. Archi does not yet support Java 12. Linux users may prefer to install OpenJDK from their Install Manager. JDK 11 is the preferred version supported.
 
 ## Download Eclipse
-Download an Eclipse IDE version 4.11 (March 2019) from <a href="https://eclipse.org/downloads/eclipse-packages" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plugin and RCP development (for example "Eclipse for RCP and RAP Developers"). If you choose a basic package you will have to install additional Eclipse plugins (for example, Git integration).
+Download the Eclipse IDE version 4.11 (March 2019) from <a href="https://www.eclipse.org/downloads/packages/release/2019-03/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+
+To be honest, the variety of packages available is confusing for a beginner. You need a package that supports both Java and RCP (Rich Client Platform) development. We recommend the <a href="https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-ide-rcp-and-rap-developers" target="_blank">Eclipse for RCP and RAP Developers</a> package
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
