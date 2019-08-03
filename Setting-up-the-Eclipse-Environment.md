@@ -7,7 +7,9 @@ Eclipse runs on top of Java so you need to ensure that you have installed the co
 ## Download Eclipse
 Download the Eclipse IDE version 4.11 (March 2019) from <a href="https://www.eclipse.org/downloads/packages/release/2019-03/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
-To be honest, the variety of packages available is confusing for a beginner. You need a package that supports both Java and RCP (Rich Client Platform) development. We recommend the <a href="https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-ide-rcp-and-rap-developers" target="_blank">Eclipse for RCP and RAP Developers</a> package.
+To be honest, the variety of packages available is confusing for a beginner. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the <a href="https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-ide-rcp-and-rap-developers" target="_blank">Eclipse for RCP and RAP Developers</a> package.
+
+Note - I find that the Eclipse packages are not really suited to my needs. I use the <a href="https://download.eclipse.org/eclipse/downloads/drops4/R-4.11-201903070500/" target="_blank">Eclipse SDK</a> and manually add Git integration as described below.
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
