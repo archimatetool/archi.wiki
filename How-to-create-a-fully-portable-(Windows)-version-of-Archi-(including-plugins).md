@@ -20,7 +20,7 @@ Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up a di
 ````
 C:\ArchiMate\
 |
-|--- Archi-4.4.0\
+|--- Archi-4.5.0\
 |    |--- configuration\
 |    |--- docs\
 |    |--- features\
@@ -40,21 +40,26 @@ C:\ArchiMate\
 __**TODO**: Update the whole how-to and don't explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)__
 
 ## Instructions
-1. Download the "Windows 32-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
+1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
 1. Create a subfolder `Archi\settings`
-1. Edit `Archi\Archi.ini` and change the two lines that set `osgi.instance.area` and `osgi.configuration.area`variables:
-    ````
-    -Dosgi.instance.area=@user.dir/settings
-    -Dosgi.configuration.area=@user.dir/settings/.config
-    ````
+1. Edit `Archi\Archi.ini` so it is as follows:
+```
+-clean
+--launcher.defaultAction
+openFile
+-vmargs
+-Dosgi.requiredJavaVersion=1.8
+-Dosgi.instance.area=@user.dir/settings
+--add-modules=ALL-SYSTEM
+```
 
 That's it, you now have a fully portable version of Archi.
 
 ### Optional
 If your goal is to prepare a version that will be used by your team, you might want to include plugins and customized configuration.
 
-1. Add additional plugins (.JAR files) inside the `Archi\plugins`folder. A nice one to add is the [Collaboration plugin](https://github.com/archi-contribs/archi-modelrepository-plugin/releases/) which allows a team to collaborate on a model.
+1. Add additional plugins (.JAR files) inside the `Archi\dropins`folder. A nice one to add is the [Collaboration plugin](https://github.com/archi-contribs/archi-modelrepository-plugin/releases/) which allows a team to collaborate on a model.
 1. If some of your plugins rely on SSL/TLS certificates, you have can add them to the `Archi\jre\lib\security\cacerts`:
    1. Open a Windows command shell (you can use the `WIN R` keyboard shortcut to open the "Run" box, enter `cmd` and press Enter)
    1. Go the the `Archi\jre\bin` folder
