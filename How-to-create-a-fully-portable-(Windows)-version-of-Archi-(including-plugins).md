@@ -43,6 +43,7 @@ __**TODO**: Update the whole how-to and don't explain how to configure ["check f
 1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
 1. Create a subfolder `Archi\settings`
+1. Create a subfolder `Archi\dropins`
 1. Edit `Archi\Archi.ini` so it is as follows:
 ```
 -clean
