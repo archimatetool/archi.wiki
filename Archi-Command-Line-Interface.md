@@ -149,4 +149,4 @@ pkill -f 'Xvfb :99'
 ```
 
 ## Related
-Additional information can be find in [this issue](https://github.com/archimatetool/archi/issues/333).
+Additional information can be find in [this issue](https://github.com/archimatetool/archi/issues/333#issuecomment-353290656).
