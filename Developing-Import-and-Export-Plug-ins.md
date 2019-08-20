@@ -108,9 +108,21 @@ The instructions given so far show you how to develop and run the plug-in from w
 The Archi user will need to:
 
 1. Close Archi if it is open
-2. Copy the plug-in to the Archi installation "plugins" folder
+2. Copy the plug-in to the Archi's "dropins" folder (if this does not exist you will need to create it)
 3. Relaunch Archi
+4. After relaunching Archi, the new export or import menu will be available in Archi.
 
-Note - Mac users will have to "Show Package Contents" on the Archi app in order to access the "plugins" folder.
+Note:
 
-After relaunching Archi, the new export or import menu will be available in Archi.
+The default "dropins" folder is located in the following places:
+
+```
+Windows: %user.home%/AppData/Roaming/Archi4/dropins
+Mac: %user.home%/Library/Application Support/Archi4/dropins
+Linux: %user.home%/.archi4/dropins
+
+("%user.home%" denotes your home directory.)
+```
+
+Or you can manually create a "dropins" folder alongside the Archi installation's "plugins" folder.
+
