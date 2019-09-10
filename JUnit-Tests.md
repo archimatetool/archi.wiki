@@ -26,4 +26,4 @@ Important settings for each tab (if a setting is not shown below, it is optional
 ### Configuration
 * Use default location: **on**
 * Clear the configuration area before launching: **on**
-* Generate a config.ini file as a template: **on**
+* Generate a config.ini file with default content: **on**
