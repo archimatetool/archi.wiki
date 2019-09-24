@@ -1,1 +1,23 @@
-HTML export v3
+## History
+HTML export has been redesign accross the years:
+- HTML export v1 was a simple, one page export of the model content and should be concidered a POC. It was superseeded by v2 in 2014.
+- HTML export v2 is the current version (as of writing in 2019) and offers a UI similar to Archi itself with a model tree (top left), a preview of selected concept (bottom left) and the current view (right). A query tool has been added lately and is available on the "model purpose" page:
+  ![image](https://user-images.githubusercontent.com/5757396/65491644-c4912380-deaf-11e9-8822-be3174d63931.png)
+
+## HTML export v3
+A new version (v3) is being developped and will address the following...
+
+### A more "modern" look (think material design or similar "flat" design):
+![](https://pbs.twimg.com/media/DcX5q3OWAAAnuTP?format=jpg&name=large)
+
+### A search engine:
+  ![](https://pbs.twimg.com/media/DcX5q70WkAAo3K4?format=jpg&name=large)
+
+### A better query tool:
+- Will be still powered by [AlaSQL](http://alasql.org/)
+- Will provide a better way to explore data (for example using [DataTables](https://datatables.net/)):
+  ![image](https://user-images.githubusercontent.com/5757396/65493045-569a2b80-deb2-11e9-86d7-7e86e4f6c0db.png)
+- Will provide a way to reorganize data through [pivot tables](https://pivottable.js.org):
+  ![image](https://user-images.githubusercontent.com/5757396/65493648-8990ef00-deb3-11e9-935a-cfc8157a22d2.png)
+- Will provide a way to convert a pivot table to a chart:
+  ![image](https://user-images.githubusercontent.com/5757396/65493764-cceb5d80-deb3-11e9-9bae-cd140970da76.png)
