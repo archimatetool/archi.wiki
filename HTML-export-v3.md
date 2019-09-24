@@ -21,3 +21,13 @@ A new version (v3) is being developped and will address the following...
   ![image](https://user-images.githubusercontent.com/5757396/65493648-8990ef00-deb3-11e9-935a-cfc8157a22d2.png)
 - Will provide a way to convert a pivot table to a chart:
   ![image](https://user-images.githubusercontent.com/5757396/65493764-cceb5d80-deb3-11e9-9bae-cd140970da76.png)
+- Will allow to save a report (query+presentation): a URL will be created with all needed information url-encoded
+
+### Deep links
+It should be possible to bookmark a view or a concept
+
+### Encryption and password
+It should be possible to have the content encrypted and readable only after password input.
+
+### Single Page Application
+The new report should be designed as a Single Page Application (SPA). The SPA should load the model content from a `model.js` file which is the (encrypted) JSON serialization of the (AlaSQL) database. Images (ArchiMate views, Canvas...) should be separate files (encrypted version of the base64 PNG).
