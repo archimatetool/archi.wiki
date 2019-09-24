@@ -1,20 +1,22 @@
 * Developer
   * [[How can I contribute code to Archi?|How can I contribute code to Archi?]]
   * [Developer Documentation](Developer-Documentation)
+  * [How to create a theme for Archi?](How-to-create-a-theme-for-Archi)
 * About using Archi or ArchiMate
   * [Archi Command Line Interface](Archi-Command-Line-Interface)
   * [How to create a fully portable (Windows) version of Archi (including plugins)](How-to-create-a-fully-portable-(Windows)-version-of-Archi-(including-plugins))
   * [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
   * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
   * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
-* Roadmap related
+  * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
+* Roadmap or potential new features
+  * [HTML export v3](HTML-export-v3)
   * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
-  * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
-* Know issues
-  * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
-* About potential new features
   * [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]]
   * [[Sketch and Canvas revamp ideas|Sketch and Canvas revamp ideas]]
   * [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
+  * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
+* Know issues
+  * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
 * Other
   * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
