@@ -3,6 +3,7 @@ Archi being based on Eclipse framework, it is possible to tune its appearance a 
 Here are some useful links on that topic:
 - https://www.vogella.com/tutorials/Eclipse4CSS/article.html
 - https://wiki.eclipse.org/E4/CSS/SWT_Mapping
+- https://books.google.fr/books?id=oQjVDQAAQBAJ&pg=PA252#v=onepage&q&f=false
 
 And here is an example:
 ![Archi-Theme](https://user-images.githubusercontent.com/5757396/65417231-df08c580-ddf9-11e9-8779-a9006dd86261.png)
