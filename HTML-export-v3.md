@@ -26,6 +26,9 @@ A new version (v3) is being developped and will address the following...
 ### Deep links
 It should be possible to bookmark a view or a concept
 
+### Export notes' content
+It sould be possible to access the content of notes (to be able, for example, to copy/paste their content)
+
 ### Encryption and password
 It should be possible to have the content encrypted and readable only after password input.
 
