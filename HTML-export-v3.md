@@ -29,5 +29,17 @@ It should be possible to bookmark a view or a concept
 ### Encryption and password
 It should be possible to have the content encrypted and readable only after password input.
 
+### Theme
+It should be easy for an end user to choose between several themes (and maybe to create his own theme).
+
+
+## Software design and Technology stack
+
 ### Single Page Application
 The new report should be designed as a Single Page Application (SPA). The SPA should load the model content from a `model.js` file which is the (encrypted) JSON serialization of the (AlaSQL) database. Images (ArchiMate views, Canvas...) should be separate files (encrypted version of the base64 PNG).
+
+### Frameworks and libraries
+Asof writing, the following frameworks and libraries are being evaluated:
+- [Bootstrap](https://getbootstrap.com/) for the UI
+- [Bootswatch themes](https://bootswatch.com/materia/) and especially "Materia" which (loosely) follows material design guidelines
+- [Backbone.js](https://backbonejs.org/) and [Underscore.js](http://underscorejs.org/) for the internal routing (needed for deep links) and templating system. _still under investigation. Other candidates are: [Riot.js](https://riot.js.org/), [Preact](https://preactjs.com/), [DisplayJS](https://github.com/arguiot/DisplayJS)_
