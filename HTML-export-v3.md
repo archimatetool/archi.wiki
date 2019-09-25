@@ -45,5 +45,9 @@ The new report should be designed as a Single Page Application (SPA). The SPA sh
 Asof writing, the following frameworks and libraries are being evaluated:
 - [Bootstrap](https://getbootstrap.com/) for the UI
 - [Bootswatch themes](https://bootswatch.com/materia/) and especially "Materia" which (loosely) follows material design guidelines
+- [DataTables](https://datatables.net/)
+- [PivotTable.js](https://pivottable.js.org). CSS can be tuned a bit ([this](https://react-pivottable.js.org/) can be an inspiration)
+- [jQuery](https://jquery.com/) has to be included because it is needed for both [DataTables](https://datatables.net/) and [PivotTable.js](https://pivottable.js.org)
+- [jQueryUI](https://jqueryui.com/) has to be included because it is needed for [PivotTable.js](https://pivottable.js.org)
 - A simple hash router like: [Routie](https://github.com/jgallen23/routie), [Navigo router](https://github.com/krasimir/navigo) or [Vaadin](https://vaadin.com/router). Small frameworks like [Backbone.js](https://backbonejs.org/), [Riot.js](https://riot.js.org/) or [Preact](https://preactjs.com/) have been evaluated but are still too big and complex.
 - A simple template system like [JsRender](https://www.jsviews.com/#jsr-quickstart) or the one included in [Underscore.js](http://underscorejs.org/). This is a prefered approach over simply binding some parts of the DOM to variables using [DisplayJS](https://github.com/arguiot/DisplayJS)
