@@ -43,11 +43,12 @@ The new report should be designed as a Single Page Application (SPA). The SPA sh
 
 ### Frameworks and libraries
 Asof writing, the following frameworks and libraries are being evaluated:
-- [Bootstrap](https://getbootstrap.com/) for the UI
-- [Bootswatch themes](https://bootswatch.com/materia/) and especially "Materia" which (loosely) follows material design guidelines
-- [DataTables](https://datatables.net/)
+- [Semantic UI](https://semantic-ui.com/) or [Bootstrap](https://getbootstrap.com/) for the UI. Semantic UI requires jQuery which is also needed for both [DataTables](https://datatables.net/) and [PivotTable.js](https://pivottable.js.org)
+  > I personnaly (JB Sarrodie) don't think jQuery should be mandatory as it is now possible to work without it in most cases with recent browsers and frameworks. That being said, as several components rely on it, why not leverage it? (and, BTW, we like jQuery's API as we use a similar one with jArchi;-)
+- [Bootswatch themes](https://bootswatch.com/materia/) and especially "Materia" which (loosely) follows material design guidelines if Bootstrap is choosen for the UI.
+- [DataTables](https://datatables.net/) with Sematic UI or Bootstrap integration.
 - [PivotTable.js](https://pivottable.js.org). CSS can be tuned a bit ([this](https://react-pivottable.js.org/) can be an inspiration)
 - [jQuery](https://jquery.com/) has to be included because it is needed for both [DataTables](https://datatables.net/) and [PivotTable.js](https://pivottable.js.org)
 - [jQueryUI](https://jqueryui.com/) has to be included because it is needed for [PivotTable.js](https://pivottable.js.org)
 - A simple hash router like: [Routie](https://github.com/jgallen23/routie), [Navigo router](https://github.com/krasimir/navigo) or [Vaadin](https://vaadin.com/router). Small frameworks like [Backbone.js](https://backbonejs.org/), [Riot.js](https://riot.js.org/) or [Preact](https://preactjs.com/) have been evaluated but are still too big and complex.
-- A simple template system like [JsRender](https://www.jsviews.com/#jsr-quickstart) or the one included in [Underscore.js](http://underscorejs.org/). This is a prefered approach over simply binding some parts of the DOM to variables using [DisplayJS](https://github.com/arguiot/DisplayJS)
+- A simple template system like [JsRender](https://www.jsviews.com/#jsr-quickstart) or the one included in [Underscore.js](http://underscorejs.org/). This is a prefered approach over simply binding some parts of the DOM to variables using [DisplayJS](https://github.com/arguiot/DisplayJS). Another option could be to use a template system which also provide HTML preprocessing (similar to [Pug](https://pugjs.org))
