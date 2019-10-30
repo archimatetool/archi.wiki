@@ -16,7 +16,7 @@ As a starting point (yet to be detailed) here are some ideas:
 * We should add an option to **create a sketch from a picture**. This would show a "file open window" to select a picture which will be added in a note used as a background. The goal is to help importing real sketchs done on paper (or whiteboard) and scanned (for example with apps like [CamScanner](https://play.google.com/store/apps/details?id=com.intsig.camscanner)).
 * An alternative to picture import would be to **be able to draw on screen**. This would allow users of Windows or Linux based tablet to create sketch with stylet.
 
-  --- Wouldn't this be rather a waste of the developers' time? There are plenty of drawing packages out there that result in an image - no need to reinvent that wheel. Better to allow an imported image as a sketch background and have clickable elements in front - and that problem was solved 25 years ago with the HTML Image Map.
+* re: above - Wouldn't this be rather a waste of the developers' time? There are plenty of drawing packages out there that result in an image - no need to reinvent that wheel. Better to allow an imported image as a sketch background and have clickable elements in front - and that problem was solved 25 years ago with the HTML Image Map.
 
 * We should add some **easy way to add notes and relations** (e.g "double clic" create a new note...). This would allow user to create **[concept maps](http://en.wikipedia.org/wiki/Concept_map)** easily (like the very good [CmapTools](http://cmap.ihmc.us/))
 * We should be able to create transparent Notes (i.e. Notes with no color). This would allow to create Notes in front of background image (e.g. real sketch) to create "mixed-media" Sketchs (start with paper, end with digital).
