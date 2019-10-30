@@ -13,3 +13,8 @@ As a starting point (yet to be detailed) here are some ideas:
 * An alternative to picture import would be to **be able to draw on screen**. This would allow users of Windows or Linux based tablet to create sketch with stylet.
 * We should add some **easy way to add notes and relations** (e.g "double clic" create a new note...). This would allow user to create **[concept maps](http://en.wikipedia.org/wiki/Concept_map)** easily (like the very good [CmapTools](http://cmap.ihmc.us/))
 * We should be able to create transparent Notes (i.e. Notes with no color). This would allow to create Notes in front of background image (e.g. real sketch) to create "mixed-media" Sketchs (start with paper, end with digital).
+
+
+Suggestion:
+
+Regard Sketches/Canvases (no real distinction between them) as just special Views that are not subject to Archimate constraints. Would also suggest that such views support HTML Image Maps - ie comprise two parts - the (static) image itself and clickable elements logically in front that are associated with a URL or link to other views or elements in the model - or indeed web pages elsewhere. Media-wiki does this quite well.
