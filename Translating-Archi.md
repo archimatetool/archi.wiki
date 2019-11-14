@@ -59,7 +59,7 @@ We have written such a tool that can be used within Eclipse itself. It is an edi
         
 The tool can be downloaded here:
         
-<a href="/downloads/tools/com.dadabeatnik.properties.editor_1.0.0.201202091951.jar">com.dadabeatnik.properties.editor_1.0.0.201202091951.jar</a>
+<a href="https://www.archimatetool.com/downloads/plugins/com.dadabeatnik.properties.editor_1.0.0.201202091951.jar">com.dadabeatnik.properties.editor_1.0.0.201202091951.jar</a>
         
 Place this jar file in the "dropins" folder of your Eclipse installation and restart Eclipse. We will use this tool later.
 
