@@ -157,5 +157,11 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --opt
 pkill -f 'Xvfb :99'
 ```
 
+Or use ```xvfb-run```. It will start and stop Xvfb:
+
+```
+xvfb-run Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --options
+```
+
 ## Related
 Additional information can be find in [this issue](https://github.com/archimatetool/archi/issues/333#issuecomment-353290656).
