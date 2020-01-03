@@ -43,16 +43,22 @@ C:\ArchiMate\
 .    .
 ````
 
-# Update in progress below this line.
-_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
 
 ## Instructions
 1. [Setup your workspace](#setup-your-workspace)
 1. [(Optional) Add some tools](#add-some-tools)
 1. [Start with an official ZIP version of Archi](#start-with-an-official-zip-version-of-archi)
 1. [(Optional) Use another JVM](#use-another-jvm)
-1. [Change configuration's defaults](#change-configurations-defaults)
 1. [(Optional) Add plugins](#add-plugins)
+1. [Change configuration's defaults](#change-configurations-defaults)
+1. [(Optional) Use custom certificates](#use-custom-certificates)
+1. [Build the package](#build-the-package)
+1. [Test the package](#test-the-package)
+
+# Update in progress below this line.
+_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
+
+
 
 ### Setup your workspace
 
@@ -63,9 +69,19 @@ _This step is optional_
 
 ### Use another JVM
 _This step is optional_
-### Change configuration's defaults
 
 ### Add plugins
+_This step is optional_
+
+### Change configuration's defaults
+
+### Use custom certificates
+_This step is optional_
+
+### Build the package
+
+### Test the package
+
 
 1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
