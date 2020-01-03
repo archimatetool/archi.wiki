@@ -113,6 +113,14 @@ I (JB Sarrodie) have personaly been using the [OpenJ9](https://www.eclipse.org/o
 ### Add plugins
 _This step is optional_
 
+If you rely on some plugins (e.g. coArchi, jArchi or some of the plugins developed by [Hervé Jouin](https://github.com/orgs/archi-contribs/people/herve91)) you can make them part of your package.
+
+There are two approaches for that:
+- Either use the new Archi's plugin manager and its `dropins` folder. This makes the plugins visible in the plugin manager and let users remove or update them easily (which might be an issue if you want to make sure everyone use the exact same version). Note that the `dropins`folder must be writable by the user.
+- Or you can make them part of Archi itself and deploy them in the `plugins` folder. They then won't be visible in the plugin manager.
+
+_TO BE COMPLETED_
+
 ### Change configuration's defaults
 _Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
 
