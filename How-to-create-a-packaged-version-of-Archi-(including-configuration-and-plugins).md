@@ -1,5 +1,5 @@
 ## What is a pre-packaged version of Archi and in which cases should it be used?
-A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone)
+A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone).
 
 Reports templates and scripts can easily be included in a package, which is one step less for end users.
 
@@ -43,14 +43,29 @@ C:\ArchiMate\
 .    .
 ````
 
-__**TODO**: Update the whole how-to and don't explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)__
+# Update in progress below this line.
+_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
 
 ## Instructions
-1. [Setup your workspace](#Setup your workspace)
-1. [Start with an official ZIP version of Archi](#Start with an official ZIP version of Archi)
-1. [(Optionnal) Use another JVM](#Use another JVM)
-1. 
+1. [Setup your workspace](#setup-your-workspace)
+1. [(Optional) Add some tools](#add-some-tools)
+1. [Start with an official ZIP version of Archi](#start-with-an-official-zip-version-of-archi)
+1. [(Optional) Use another JVM](#use-another-jvm)
+1. [Change configuration's defaults](#change-configurations-defaults)
+1. [(Optional) Add plugins](#add-plugins)
 
+### Setup your workspace
+
+### Add some tools
+_This step is optional_
+
+### Start with an official ZIP version of Archi
+
+### Use another JVM
+_This step is optional_
+### Change configuration's defaults
+
+### Add plugins
 
 1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
