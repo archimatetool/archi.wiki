@@ -100,10 +100,15 @@ I usually create one named `addons` containing the following tools:
 - A strip down (and portable) version of [WinFontsForAll](https://apps.walialu.com/winfontsforall/). It allows user without administration rights to load and use any font. This is especially useful if you rely on some [icon fonts](https://github.com/archimatetool/archi/issues/522#issuecomment-530726275). Download it [here](https://github.com/archimatetool/archi/files/4019920/WinFontsForAll-portable.zip).
 
 
-# Update in progress below this line.
-
 ### Use another JVM
 _This step is optional_
+
+In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM.
+
+I (JB Sarrodie) have personaly been using the [OpenJ9](https://www.eclipse.org/openj9/) based JVM built by AdoptOpenJDK for the past 6 months without any issue. OpenJ9 is supposed to use less memory than other JVM, which might be useful when working on large models with Archi. A real benchmark with Archi is still to be done.
+
+
+# Update in progress below this line.
 
 ### Add plugins
 _This step is optional_
