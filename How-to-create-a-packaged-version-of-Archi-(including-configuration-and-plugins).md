@@ -45,9 +45,10 @@ C:\ArchiMate\
 
 
 ## Instructions
+Here is the main flow of operations:
 1. [Setup your workspace](#setup-your-workspace)
-1. [(Optional) Add some tools](#add-some-tools)
 1. [Start with an official ZIP version of Archi](#start-with-an-official-zip-version-of-archi)
+1. [(Optional) Add some tools](#add-some-tools)
 1. [(Optional) Use another JVM](#use-another-jvm)
 1. [(Optional) Add plugins](#add-plugins)
 1. [Change configuration's defaults](#change-configurations-defaults)
@@ -55,17 +56,26 @@ C:\ArchiMate\
 1. [Build the package](#build-the-package)
 1. [Test the package](#test-the-package)
 
-# Update in progress below this line.
-_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
-
+_**Note:** what follows uses some features which have been added with the version 4.6 of Archi, so it is assumed that you create a package for a recent version of Archi._
 
 
 ### Setup your workspace
+In the following I will assume that everything is done under a "root" folder named `ROOT`.
+
+Define a package name that will reflect the version of Archi which is being used. For example `Archi-4.6.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-4.6.0 - collaboration+script`. From now on, I'll use `PKGNAME` to refer to the choosen package name.
+
+Under `ROOT`, create an empty folder name after `PKGNAME`.
+
+_**If you plan to create a fully portable version:**
+Under `ROOT`, create an empty folder named `LocalData`. You can then provide some custom reports under `ROOT\LocalData\jasper-reports`, or scripts (if you use jArchi) under `ROOT\LocalData\scripts`._
+
+# Update in progress below this line.
+
+### Start with an official ZIP version of Archi
 
 ### Add some tools
 _This step is optional_
 
-### Start with an official ZIP version of Archi
 
 ### Use another JVM
 _This step is optional_
@@ -74,6 +84,7 @@ _This step is optional_
 _This step is optional_
 
 ### Change configuration's defaults
+_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
 
 ### Use custom certificates
 _This step is optional_
