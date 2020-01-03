@@ -1,9 +1,11 @@
 ## What is a pre-packaged version of Archi and in which cases should it be used?
 A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone)
 
+Reports templates and scripts can easily be included in a package, which is one step less for end users.
+
 In addition, some simple configuration tricks allow different versions of Archi to be installed at the same time, making it easier to migrate from one version to another (user can use both versions depending on their constraints).
 
-
+Last, some additional tools can bee added depending on your needs (e.g. a command line git client to help troubleshot some potential issues when using coArchi, the collaboration plugin for Archi).
 
 
 ## How does this differ from a portable software, and by the way, there is already a "Portable Zip" version on main download page...
@@ -13,7 +15,7 @@ The "Portable Zip" version that you can find on the [download page](https://www.
 
 
 ## When is a pre-packaged version of Archi needed?
-- As soon as Archi is used by one (or more) teams.
+- As soon as Archi is used by one (or more) teams and some specific configuration is needed.
 - As soon as you company decide to distribute Archi through official channels.
 
 
@@ -44,6 +46,12 @@ C:\ArchiMate\
 __**TODO**: Update the whole how-to and don't explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)__
 
 ## Instructions
+1. [Setup your workspace](#Setup your workspace)
+1. [Start with an official ZIP version of Archi](#Start with an official ZIP version of Archi)
+1. [(Optionnal) Use another JVM](#Use another JVM)
+1. 
+
+
 1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
 1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
 1. Create a subfolder `Archi\settings`
