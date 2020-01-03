@@ -56,7 +56,7 @@ Here is the main flow of operations:
 1. [Build the package](#build-the-package)
 1. [Test the package](#test-the-package)
 
-_**Note:** what follows uses some features which have been added with the version 4.6 of Archi, so it is assumed that you create a package for a recent version of Archi._
+_**Note:** what follows uses some features which have been added with the version 4.5 of Archi, so it is assumed that you create a package for a recent version of Archi._
 
 
 ### Setup your workspace
@@ -69,9 +69,25 @@ Under `ROOT`, create an empty folder name after `PKGNAME`.
 _**If you plan to create a fully portable version:**
 Under `ROOT`, create an empty folder named `LocalData`. You can then provide some custom reports under `ROOT\LocalData\jasper-reports`, or scripts (if you use jArchi) under `ROOT\LocalData\scripts`._
 
-# Update in progress below this line.
 
 ### Start with an official ZIP version of Archi
+Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download). Unzip its somewhere and then move the **content** of its `Archi` folder to `ROOT\PKGNAME`. Make sure that you end up with a folder hierarchy similar to this one (no subfolder named _Archi_):
+
+````
+ROOT\
+|--- PKGNAME\
+|    |--- configuration\
+|    |--- docs\
+|    |--- features\
+|    |--- jre\
+|    |--- p2\
+|    |--- plugins\
+|    |--- [...]
+|    `--- Archi.exe
+````
+
+# Update in progress below this line.
+
 
 ### Add some tools
 _This step is optional_
@@ -94,8 +110,6 @@ _This step is optional_
 ### Test the package
 
 
-1. Download the "Windows 64-bit Portable Zip" version on the [download page](https://www.archimatetool.com/download).
-1. Unzip it somewhere. _In the following I'll assume that the root folder is named `Archi`._
 1. Create a subfolder `Archi\settings`
 1. Create a subfolder `Archi\dropins`
 1. Edit `Archi\Archi.ini` so it is as follows:
