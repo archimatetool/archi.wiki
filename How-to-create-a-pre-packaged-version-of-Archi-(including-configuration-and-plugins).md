@@ -1,17 +1,21 @@
-_Note that this howto is related to Windows OS only_
+## What is a pre-packaged version of Archi and in which cases should it be used?
+A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone)
 
-## What is a fully portable software?
-A portable software is a one:
-* that you dont have to install through a setup.exe or similar installer
-* that doesn't require you to have any administration right, neither for installation or usage
-* that can run from any folder on your computer, including removable storage like USB key
-* that stores all its files (including configuration) inside the same folder
+In addition, some simple configuration tricks allow different versions of Archi to be installed at the same time, making it easier to migrate from one version to another (user can use both versions depending on their constraints).
 
-## Why using a portable version of Archi?
-There are a number of use-cases where a fully portable version of Archi is useful. Maybe you don't have the rights to install a software on your corporate computer or maybe you want to make sure that everybody in your team uses the exact same setup.
 
-## But there is already a "Portable Zip" version on main download page...
+
+
+## How does this differ from a portable software, and by the way, there is already a "Portable Zip" version on main download page...
+A pre-packaged version is not necessarily _portable_. A portable software is a software which doesn't use OS registry or user profile and thus can be moved easily (including associated user configuration) from one computer to another (usually through a USB key). A pre-package version can (and in an enterprise context will often) make use of OS user profile.
+
 The "Portable Zip" version that you can find on the [download page](https://www.archimatetool.com/download) doesn't require administration rights but stores configuration in your user profile which is useful if you often upgrade Archi and expect you configuration to be kept, but is not the intended behavior of a true portable software.
+
+
+## When is a pre-packaged version of Archi needed?
+- As soon as Archi is used by one (or more) teams.
+- As soon as you company decide to distribute Archi through official channels.
+
 
 ## What you will get
 This how-to will allow you to build a single executable. During the installation, this self-extractible ZIP archive will prompt you to select the folder in which Archi and the local data (configuration, report templates, scripts...) will be uncompressed. This folder should not be related to a specific version of Archi as it will be used for subsequent updates.
@@ -20,7 +24,7 @@ Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up a di
 ````
 C:\ArchiMate\
 |
-|--- Archi-4.5.0\
+|--- Archi-4.x.x\
 |    |--- configuration\
 |    |--- docs\
 |    |--- features\
@@ -30,7 +34,7 @@ C:\ArchiMate\
 |    `--- Archi.exe
 |
 |--- LocalData\
-|    |--- .metadata\
+|    |--- plugins\
 |    |--- jasper-reports\
 |    |--- [...]
 .    .
