@@ -7,7 +7,7 @@ Developer
 
 About using Archi or ArchiMate
 * [Archi Command Line Interface](Archi-Command-Line-Interface)
-* [How to create a fully portable (Windows) version of Archi (including plugins)](How-to-create-a-fully-portable-(Windows)-version-of-Archi-(including-plugins))
+* [How to create a packaged version of Archi (including configuration and plugins)](How-to-create-a-packaged-version-of-Archi-(including-configuration-and-plugins))
 * [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
 * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
 * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
