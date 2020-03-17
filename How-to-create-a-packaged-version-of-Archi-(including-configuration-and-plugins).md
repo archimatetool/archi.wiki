@@ -97,7 +97,7 @@ At this stage, you might want to add some additional tools in your package. If s
 I usually create one named `addons` containing the following tools:
 - A [JGit](https://www.eclipse.org/jgit/) based command line tool (created with [Launch4J](http://launch4j.sourceforge.net)). Useful to troubleshoot issues related to git repositories when using coArchi. Download it [here](https://github.com/archimatetool/archi/files/4019889/jgit-20200103.zip).
 - [Notepad2](http://www.flos-freeware.ch/notepad2.html): an old but still very useful and lightweight text editor with syntax highlighting. Here is [my configuration file](https://github.com/archimatetool/archi/files/4019909/Notepad2.ini.zip) to use Javascript syntax highlighting with jArchi scripts.
-- A strip down (and portable) version of [WinFontsForAll](https://apps.walialu.com/winfontsforall/). It allows user without administration rights to load and use any font. This is especially useful if you rely on some [icon fonts](https://github.com/archimatetool/archi/issues/522#issuecomment-530726275). Download it [here](https://github.com/archimatetool/archi/files/4019920/WinFontsForAll-portable.zip).
+- A strip down (and portable) version of [WinFontsForAll](https://apps.walialu.com/winfontsforall/). It allows user without administration rights to load and use any font. This is especially useful if you rely on some [icon fonts](https://github.com/archimatetool/archi/issues/522#issuecomment-530726275) or [number pill](https://www.1001fonts.com/numberpile-font.html). Download it [here](https://github.com/archimatetool/archi/files/4019920/WinFontsForAll-portable.zip).
 
 
 ### Use another JVM
