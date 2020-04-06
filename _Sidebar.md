@@ -17,7 +17,7 @@
   * [[Sketch and Canvas revamp ideas|Sketch and Canvas revamp ideas]]
   * [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
   * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
-* Know issues
+* Known issues
   * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
 * Other
   * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
