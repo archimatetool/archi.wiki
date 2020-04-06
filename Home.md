@@ -22,7 +22,7 @@ Roadmap or potential new features
 * [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
 * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
 
-Knowm issues
+Known issues
 * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
 
 Other
