@@ -12,6 +12,7 @@ About using Archi or ArchiMate
 * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
 * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
 * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
+* [Label Expressions](Label-Expressions)
 
 Roadmap or potential new features
 * [HTML export v3](HTML-export-v3)
@@ -21,7 +22,7 @@ Roadmap or potential new features
 * [Ideas for a nice and elegant way to implement profiles and concepts customization](Ideas-for-a-nice-and-elegant-way-to-implement-profiles-and-concepts-customization)
 * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
 
-Know issues
+Knowm issues
 * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
 
 Other
