@@ -41,5 +41,5 @@
 | `${vfolder:property:key}` | Display the value of the Property in the parent folder of the parent View of an object whose key is "key" |
 
 ## Folders
-Some core Label expression can be used with folders. Folders inherit the label expression of their parent folder.
+Some core Label expression can be used with folders. Folder label expressions affect the display of child objects, not the folder itself. Folders inherit the label expression of their parent folder.
 
