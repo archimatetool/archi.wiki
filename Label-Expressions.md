@@ -8,10 +8,10 @@
 | `${type}` | Type of object |
 | `${viewpoint}` | Viewpoint name (applies to folders and diagram objects in ArchiMate Views) |
 | `${strength}` | Applies only to ArchiMate Influence connections and displays its Strength, if set |
+| `${property:key}` | Display the value of the Property whose key is "key"|
 | `${properties}` | Display all Property key/values in a list like "key: value" |
 | `${propertiesvalues}` | Display all Properties' values in a list |
 | `${properties:separator:key}` | Display the values of all instances of the given Property having "key" as key, concatenated using "separator" as separator |
-| `${property:key}` | Display the value of the Property whose key is "key"|
 
 ## Reference Prefixes
 
@@ -23,35 +23,42 @@
 
 `vfolder` - references the folder for the parent View of an object
 
+`source` - (only applies to a connection) references the source object of a connection
+
+`target` - (only applies to a connection) references the target object of a connection
+
 `<relationship>:source` - references the source object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`)
 
 `<relationship>:target` - references the target object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`)
 
-`connection:source` - references the source object of the first non-ArchiMate connection
+`connection:source` - references the source object of the first non-ArchiMate connection connected to the given object
 
-`connection:target` - references the target object of the first non-ArchiMate connection
+`connection:target` - references the target object of the first non-ArchiMate connection connected to the given object
+
 
 ## Examples
 
 
 | Expression  |  Display  |
 |---|---|
-| `$model{name}` | Display the value of the name of the model |
-| `$model{documentation}` | Display the value of the documentation of the model |
+| `$model{name}` | Display the name of the model |
+| `$model{documentation}` | Display the documentation of the model |
 | `$model{property:key}` | Display the value of the Property in the model whose key is "key" |
-| `$view{name}` | Display the value of the name of the parent View |
-| `$view{documentation}` | Display the value of the documentation of the parent View|
+| `$view{name}` | Display the name of the parent View |
+| `$view{documentation}` | Display the documentation of the parent View|
 | `$view{property:key}` | Display the value of the Property in the parent View whose key is "key" |
-| `$mfolder{name}` | Display the value of the name of the parent folder of an ArchiMate concept |
-| `$mfolder{documentation}` | Display the value of the documentation of the parent folder of an ArchiMate concept |
+| `$mfolder{name}` | Display the name of the parent folder of an ArchiMate concept |
+| `$mfolder{documentation}` | Display the documentation of the parent folder of an ArchiMate concept |
 | `$mfolder{property:key}` | Display the value of the Property in the parent folder of an ArchiMate concept whose key is "key" |
-| `$vfolder{name}` | Display the value of the name of the parent View of an object |
-| `$vfolder{documentation}` | Display the value of the documentation of the parent View of an object |
+| `$vfolder{name}` | Display the name of the parent View of an object |
+| `$vfolder{documentation}` | Display the documentation of the parent View of an object |
 | `$vfolder{property:key}` | Display the value of the Property in the parent folder of the parent View of an object whose key is "key" |
-| `$composition:source{name}` | Display the value of the name in the source object connected by the first Composition relationship
-| `$triggering:target{documentation}` | Display the value of the documentation in the target object connected by the first Triggering relationship
-| `$connection:source{name}` | Display the value of the name in the source object connected by the first non-ArchiMate connection
-| `$connection:target{documentation}` | Display the value of the documentation in the target object connected by the first non-ArchiMate connection
+| `$source{name}` | Display the name of the source object of a connection
+| `$target{documentation}` | Display the name of the target object of a connection
+| `$composition:source{name}` | Display the name of the source object connected by the first Composition relationship
+| `$triggering:target{documentation}` | Display the documentation of the target object connected by the first Triggering relationship
+| `$connection:source{name}` | Display the name of the source object connected by the first non-ArchiMate connection
+| `$connection:target{documentation}` | Display the documentation in the target object connected by the first non-ArchiMate connection
 
 
 ## Folders
