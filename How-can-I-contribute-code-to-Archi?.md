@@ -4,7 +4,7 @@ So you'd like to add a patch or a feature to Archi. How should you do it?
 
 If your planned contribution is to provide new functionality or bug fix please present it by opening a new Issue. This way we can discuss how, or if, it will fit into the roadmap. It may be that the feature will fit into another proposal or is dependent on some other feature or fix.
 
-**If you submit a Pull Request without prior discussion it will be rejected.**
+> **If you submit a Pull Request without prior discussion it will be rejected.**
 
 ### Contribution Overview
 
