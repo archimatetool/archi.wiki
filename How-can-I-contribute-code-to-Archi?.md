@@ -1,7 +1,5 @@
 ### So you'd like to add a feature or bug fix to Archi
 
-STOP!
-
 Do not just submit code or a Pull Request without prior agreement. It will be rejected.
 
 ### Before submitting a Pull Request
