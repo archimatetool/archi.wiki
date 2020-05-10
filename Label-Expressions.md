@@ -12,6 +12,8 @@
 | `${properties}` | Display all Property key/values in a list like "key: value" |
 | `${propertiesvalues}` | Display all Properties' values in a list |
 | `${properties:separator:key}` | Display the values of all instances of the given Property having "key" as key, concatenated using "separator" as separator |
+| `${wordwrap:count:expression}` | Break (wrap) the given text in `expression` every `count` characters. For example - `${wordwrap:12:${documentation}}` |
+
 
 ## Reference Prefixes
 
