@@ -17,6 +17,8 @@
 
 ## Reference Prefixes
 
+The following prefixes can be added to the expression (after the $ symbol) in order to reference other objects in the model.
+
 `model` - references the current Model
 
 `view` - references the current View
@@ -24,6 +26,8 @@
 `mfolder` - references the folder for the current ArchiMate concept in a View
 
 `vfolder` - references the folder for the parent View of an object
+
+`parent` - references the parent object. For an object in a View this may be the parent object or the parent View. For an object in the Models Tree this is the parent folder.
 
 `source` - (only applies to a connection) references the source object of a connection
 
@@ -55,6 +59,9 @@
 | `$vfolder{name}` | Display the name of the parent View of an object |
 | `$vfolder{documentation}` | Display the documentation of the parent View of an object |
 | `$vfolder{property:key}` | Display the value of the Property in the parent folder of the parent View of an object whose key is "key" |
+| `$parent{name}` | Display the name of the parent object |
+| `$parent{documentation}` | Display the documentation of the parent object |
+| `$parent{property:key}` | Display the value of the Property of the parent object whose key is "key" |
 | `$source{name}` | Display the name of the source object of a connection
 | `$target{documentation}` | Display the name of the target object of a connection
 | `$composition:source{name}` | Display the name of the source object connected by the first Composition relationship
