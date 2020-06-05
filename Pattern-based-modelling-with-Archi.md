@@ -17,4 +17,4 @@ This offers several advantages:
 - No more "(copy)" suffixes as the copy/paste operation is done across models
 - All attributes are copied: Elements/relations properties but also visual properties.
 
->*Related post:** https://forum.archimatetool.com/index.php?topic=187.0
+>**Related post:** https://forum.archimatetool.com/index.php?topic=187.0
