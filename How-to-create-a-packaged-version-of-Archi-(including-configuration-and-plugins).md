@@ -266,39 +266,25 @@ custom_defaults.prefs
 ### Use custom certificates
 _This step is optional_
 
+If some of your plugins rely on SSL/TLS certificates, you have can add them to the `ROOT\PKGNAME\jre\lib\security\cacerts`:
+1. Open a Windows command shell (you can use the `WIN R` keyboard shortcut to open the "Run" box, enter `cmd` and press Enter)
+1. Go the the `ROOT\PKGNAME\jre\bin` folder
+1. Enter the following command: `.\keytool -keystore ..\lib\security\cacerts -importcert -alias <alias> -file <certificate_filename>`, where `<alias>` is a short description of the certificate to be added, and `<certificate_filename>`is the full path to the certificate.
+1. Type the password for the keystore at the “Password” prompt and press Enter. The default Java password for the `cacerts` file is “changeit”.
 
 ### Build the package
+The best way to create the package is through [7-Zip](https://www.7-zip.org/).
+_Note: screenshots are in french and should be re-created using 7-Zip EN version_
 
+Open 7-Zip and go the the `ROOT`folder (you can see `PKGNAME` folder):
+![image](https://user-images.githubusercontent.com/5757396/85765304-47346100-b716-11ea-8afa-1dda53ac725c.png)
+
+Select the folder containing package content and clic on "Add" (green cross icon):
+![image](https://user-images.githubusercontent.com/5757396/85765690-a003f980-b716-11ea-9064-0276f6165c17.png)
+
+Use '7z' as archive format and select option to create an "SFX archive" (SelF eXtractible). Then validate.
+
+Congratulation, you now have a packaged version of Archi.
 
 ### Test the package
-
-
-# OBSOLETE AND BEING EDITED
-1. Create a subfolder `Archi\settings`
-1. Create a subfolder `Archi\dropins`
-1. Edit `Archi\Archi.ini` so it is as follows:
-```
--clean
---launcher.defaultAction
-openFile
--vmargs
--Dosgi.requiredJavaVersion=1.8
--Dosgi.instance.area=@user.dir/settings
---add-modules=ALL-SYSTEM
-```
-
-That's it, you now have a fully portable version of Archi.
-
-### Optional
-If your goal is to prepare a version that will be used by your team, you might want to include plugins and customized configuration.
-
-1. Add additional plugins (.JAR files) inside the `Archi\dropins`folder. A nice one to add is the [Collaboration plugin](https://github.com/archi-contribs/archi-modelrepository-plugin/releases/) which allows a team to collaborate on a model.
-1. If some of your plugins rely on SSL/TLS certificates, you have can add them to the `Archi\jre\lib\security\cacerts`:
-   1. Open a Windows command shell (you can use the `WIN R` keyboard shortcut to open the "Run" box, enter `cmd` and press Enter)
-   1. Go the the `Archi\jre\bin` folder
-   1. Enter the following command: `.\keytool -keystore ..\lib\security\cacerts -importcert -alias <alias> -file <certificate_filename>`, where `<alias>` is a short description of the certificate to be added, and `<certificate_filename>`is the full path to the certificate.
-   1. Type the password for the keystore at the “Password” prompt and press Enter. The default Java password for the `cacerts` file is “changeit”.
-1. Run `Archi\Archi.exe` and configure it like you want (set default fonts, colors, figures...)
-1. Clear the list of most recent open files (_File > Open Recent > Clear Menu_)
-1. Stop Archi
-1. Create a (Zip, 7z...) archive of the `Archi` folder and share it with your team
+Backup any existing content you have in your `Archi4` folder and remove it. Then run your package executable, select a target folder to unzip it. Once uncompressed, go to the newly created folder and run `Archi.exe` from here. You see Archi starts and use your default configuration. In case of issues, double check this procedure and try again. If this still fails, don't hesitate to open a thread on [Archi's forum](http://forum.archimatetool.com).
