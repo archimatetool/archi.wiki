@@ -1,11 +1,11 @@
 ## What is a pre-packaged version of Archi and in which cases should it be used?
 A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone).
 
-Reports templates and scripts can easily be included in a package, which is one step less for end users.
+Reports templates and scripts can optionnaly be included in a package, which is one step less for end users.
 
 In addition, some simple configuration tricks allow different versions of Archi to be installed at the same time, making it easier to migrate from one version to another (user can use both versions depending on their constraints).
 
-Last, some additional tools can bee added depending on your needs (e.g. a command line git client to help troubleshot some potential issues when using coArchi, the collaboration plugin for Archi).
+Last, some additional tools can be added depending on your needs (e.g. a command line git client to help troubleshot some potential issues when using coArchi, the collaboration plugin for Archi).
 
 
 ## How does this differ from a portable software, and by the way, there is already a "Portable Zip" version on main download page...
@@ -20,9 +20,9 @@ The "Portable Zip" version that you can find on the [download page](https://www.
 
 
 ## What you will get
-This how-to will allow you to build a single executable. During the installation, this self-extractible ZIP archive will prompt you to select the folder in which Archi and the local data (configuration, report templates, scripts...) will be uncompressed. This folder should not be related to a specific version of Archi as it will be used for subsequent updates.
+This how-to will allow you to build a single executable. During the installation, this self-extractible ZIP archive will prompt you to select the folder in which Archi will be uncompressed. This folder should not be related to a specific version of Archi as it will be used for subsequent updates.
 
-Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up a directory structure similar to:
+Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up with a directory structure similar to:
 ````
 C:\ArchiMate\
 |
@@ -34,13 +34,8 @@ C:\ArchiMate\
 |    |--- plugins\
 |    |--- [...]
 |    `--- Archi.exe
-|
-|--- LocalData\
-|    |--- plugins\
-|    |--- jasper-reports\
-|    |--- [...]
-.    .
-.    .
+.
+.
 ````
 
 
@@ -51,7 +46,7 @@ Here is the main flow of operations:
 1. [(Optional) Add some tools](#add-some-tools)
 1. [(Optional) Use another JVM](#use-another-jvm)
 1. [(Optional) Add plugins](#add-plugins)
-1. [Change configuration's defaults](#change-configurations-defaults)
+1. [Change default configuration](#change-default-configuration)
 1. [(Optional) Use custom certificates](#use-custom-certificates)
 1. [Build the package](#build-the-package)
 1. [Test the package](#test-the-package)
@@ -62,9 +57,9 @@ _**Note:** what follows uses some features which have been added with the versio
 ### Setup your workspace
 In the following I will assume that everything is done under a "root" folder named `ROOT`.
 
-Define a package name that will reflect the version of Archi which is being used. For example `Archi-4.6.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-4.6.0 - collaboration+script`. From now on, I'll use `PKGNAME` to refer to the choosen package name.
+Define a package name that will reflect the version of Archi which is being used. For example `Archi-4.6.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-4.6.0 - coArchi+jArchi`. From now on, I'll use `PKGNAME` to refer to the choosen package name.
 
-Under `ROOT`, create an empty folder name after `PKGNAME`.
+Under `ROOT`, create an empty folder named after `PKGNAME`.
 
 _**If you plan to create a fully portable version:**
 Under `ROOT`, create an empty folder named `LocalData`. You can then provide some custom reports under `ROOT\LocalData\jasper-reports`, or scripts (if you use jArchi) under `ROOT\LocalData\scripts`._
@@ -105,33 +100,36 @@ _This step is optional_
 
 In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM.
 
-I (JB Sarrodie) have personaly been using the [OpenJ9](https://www.eclipse.org/openj9/) based JVM built by AdoptOpenJDK for the past 6 months without any issue. OpenJ9 is supposed to use less memory than other JVM, which might be useful when working on large models with Archi. A real benchmark with Archi is still to be done.
+I (JB Sarrodie) have personaly tested the [OpenJ9](https://www.eclipse.org/openj9/) based JVM built by AdoptOpenJDK for more than 6 months. OpenJ9 is supposed to use less memory than other JVM, which might be useful when working on large models with Archi, but the way it manages memory can lead to some issues with jArchi scripts that are memory intensive (for example scripts loading CSV data into memory using [Papa Parse library](https://www.papaparse.com/). So I recommend to stick with default (HotSpot) JVM.
 
-
-# Update in progress below this line.
 
 ### Add plugins
 _This step is optional_
 
-If you rely on some plugins (e.g. coArchi, jArchi or some of the plugins developed by [Hervé Jouin](https://github.com/orgs/archi-contribs/people/herve91)) you can make them part of your package.
+If you rely on some plugins (e.g. coArchi, jArchi or some of the plugins developed by [Hervé Jouin](https://github.com/orgs/archi-contribs/people/herve91)) you can make them part of your package and deploy them in the `plugins` folder (they won't be visible in the Plugin Manager).
 
-There are two approaches for that:
-- Either use the new Archi's plugin manager and its `dropins` folder. This makes the plugins visible in the plugin manager and let users remove or update them easily (which might be an issue if you want to make sure everyone use the exact same version). Note that the `dropins`folder must be writable by the user.
-- Or you can make them part of Archi itself and deploy them in the `plugins` folder. They then won't be visible in the plugin manager.
+Plugins can come in two format:
+- Jar plugins which are simple `.jar` files ready to be dropped into the `plugin` folder
+- The official distribution format is based on `.archiplugin` files which are meant to be installed through the Plugin Manager. They can't simply be dropped into the `plugin` folder but have to be unpacked before. To do so, simple replace the `.archiplugin` extension by `.zip`, extract the content and remove the `archi-plugin` file.
 
-_TO BE COMPLETED_
+To include plugins into your package, simply drop the `.jar` files into `ROOT\PKGNAME\plugins`.
 
-### Change configuration's defaults
+
+### Change default configuration
 _Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
+
 
 ### Use custom certificates
 _This step is optional_
 
+
 ### Build the package
+
 
 ### Test the package
 
 
+# OBSOLETE AND BEING EDITED
 1. Create a subfolder `Archi\settings`
 1. Create a subfolder `Archi\dropins`
 1. Edit `Archi\Archi.ini` so it is as follows:
