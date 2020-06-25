@@ -116,8 +116,152 @@ To include plugins into your package, simply drop the `.jar` files into `ROOT\PK
 
 
 ### Change default configuration
-_Note to self: explain how to configure ["check for new version"](https://github.com/archimatetool/archi/issues/438)_
+Archi comes with its own set of defaults, written in the code, but there is a trick you can use to make sure people will get a specific configuration right from the begining without having to do it manually.
 
+For this, run you own version of Archi and configure it with what you consider being safe defaults for your colleagues.
+
+Then export your current configuration by opening the Preferences and using the "Export" feature:
+
+![image](https://user-images.githubusercontent.com/5757396/85753715-c755c900-b70c-11ea-9579-b0041eeb9e3b.png)
+![image](https://user-images.githubusercontent.com/5757396/85753826-e0f71080-b70c-11ea-87f3-40ce2f4cdda5.png)
+
+You should end up with a file similar to this one:
+````
+#Thu Jun 25 17:54:44 CEST 2020
+\!/=
+/instance/com.archimatetool.editor/colorChooser_0=\#027180
+/instance/com.archimatetool.editor/colorChooser_1=\#a86f04
+/instance/com.archimatetool.editor/colorChooser_10=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_11=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_12=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_13=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_14=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_15=\#f9f9f9
+/instance/com.archimatetool.editor/colorChooser_2=\#52b38d
+/instance/com.archimatetool.editor/colorChooser_3=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_4=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_5=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_6=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_7=\#ffffff
+/instance/com.archimatetool.editor/colorChooser_8=\#00aec6
+/instance/com.archimatetool.editor/colorChooser_9=\#fcd385
+/instance/com.archimatetool.editor/defaultArchiMateTextPosition=1
+/instance/com.archimatetool.jasperreports/JR_ExportOptions=10
+/instance/com.archimatetool.jasperreports/JR_Filename=report-filename
+/instance/com.archimatetool.modelimporter/ImporterUpdate=true
+/instance/com.archimatetool.script/consoleScrollLock=true
+/instance/org.eclipse.e4.ui.css.swt.theme/themeid=org.eclipse.e4.ui.css.theme.e4_default6.0,6.1,6.2,6.3,10.0
+/instance/org.eclipse.gef/Layout\ Setting=2
+/instance/org.eclipse.gef/org.eclipse.gef.psize=191
+/instance/org.opengroup.archimate.xmlexchange/ExportXMLExchangeLanguage=en
+@com.archimatetool.editor=4.7.0.202005280908
+@com.archimatetool.jasperreports=4.7.0.202005280908
+@com.archimatetool.modelimporter=4.7.0.202005280908
+@com.archimatetool.script=0.7.2.202002281003
+@org.eclipse.e4.ui.css.swt.theme=0.12.600.v20200124-0005
+@org.eclipse.gef=3.11.0.201606061308
+@org.opengroup.archimate.xmlexchange=4.7.0.202005280908
+file_export_version=3.0
+````
+
+Now keep only the lines starting with `/instance/` and then remove the `/instance/` prefix. This should now look like this:
+````
+com.archimatetool.editor/colorChooser_0=\#027180
+com.archimatetool.editor/colorChooser_1=\#a86f04
+com.archimatetool.editor/colorChooser_10=\#ffffff
+com.archimatetool.editor/colorChooser_11=\#ffffff
+com.archimatetool.editor/colorChooser_12=\#ffffff
+com.archimatetool.editor/colorChooser_13=\#ffffff
+com.archimatetool.editor/colorChooser_14=\#ffffff
+com.archimatetool.editor/colorChooser_15=\#f9f9f9
+com.archimatetool.editor/colorChooser_2=\#52b38d
+com.archimatetool.editor/colorChooser_3=\#ffffff
+com.archimatetool.editor/colorChooser_4=\#ffffff
+com.archimatetool.editor/colorChooser_5=\#ffffff
+com.archimatetool.editor/colorChooser_6=\#ffffff
+com.archimatetool.editor/colorChooser_7=\#ffffff
+com.archimatetool.editor/colorChooser_8=\#00aec6
+com.archimatetool.editor/colorChooser_9=\#fcd385
+com.archimatetool.editor/defaultArchiMateTextPosition=1
+com.archimatetool.jasperreports/JR_ExportOptions=10
+com.archimatetool.jasperreports/JR_Filename=report-filename
+com.archimatetool.modelimporter/ImporterUpdate=true
+com.archimatetool.script/consoleScrollLock=true
+org.eclipse.e4.ui.css.swt.theme/themeid=org.eclipse.e4.ui.css.theme.e4_default6.0,6.1,6.2,6.3,10.0
+org.eclipse.gef/Layout\ Setting=2
+org.eclipse.gef/org.eclipse.gef.psize=191
+org.opengroup.archimate.xmlexchange/ExportXMLExchangeLanguage=en
+````
+
+Then keep only the lines matching a configuration item which makes sens for you.
+
+If you want you can [customize the "Check for Updates..." feature](https://github.com/archimatetool/archi/issues/438#issuecomment-460592897):
+- add `com.archimatetool.editor/updateURL=` and `com.archimatetool.editor/downloadURL=` (empty values) to disable the feature
+- or set them to the URL you want to use for checking for update (`updateURL`) and downloading new version (`downloadURL`).
+
+If you did add any useful add-ons, make sure you use a relative path. For example, if choose to use Notepad2.exe, you'll most certainly want to add this:
+````
+com.archimatetool.script/scriptEditor=.\\addons\\Notepad2\\Notepad2.exe
+````
+
+Save the resulting content in `ROOT\PKGNAME\custom_defaults.prefs`.
+
+And then edit `ROOT\PKGNAME\Archi.ini` to make Archi use this as default when running the first time:
+<pre>
+-clean
+--launcher.defaultAction
+openFile
+<b>-pluginCustomization
+custom_defaults.prefs</b>
+-vmargs
+-Dosgi.requiredJavaVersion=1.8
+-Dosgi.instance.area=@user.home/AppData/Roaming/Archi4
+-Dosgi.configuration.area=@user.home/AppData/Roaming/Archi4/.config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi4/dropins
+--add-modules=ALL-SYSTEM
+</pre>
+
+At this stage, you can further customize `Archi.ini` file:
+
+#### Custom splash screen
+you can set an alternate splash screen by creating a `ROOT\PKGNAME\custom_splash.bmp` image (use `ROOT\PKGNAME\plugin\com.archimatetool.editor_x.y.z.timestamp\splash.bmp` as a template and don't change its size of format) and reference it like that:
+
+<pre>
+-clean
+--launcher.defaultAction
+openFile
+<b>-showSplash
+custom_splash.bmp</b>
+-pluginCustomization
+custom_defaults.prefs
+-vmargs
+-Dosgi.requiredJavaVersion=1.8
+-Dosgi.instance.area=@user.home/AppData/Roaming/Archi4
+-Dosgi.configuration.area=@user.home/AppData/Roaming/Archi4/.config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi4/dropins
+--add-modules=ALL-SYSTEM
+</pre>
+
+#### Custom path for `Archi4` user profile folder
+By default Archi stores all user configuration and files (report templates, scripts...) in an `Archi4` folder located into the `AppData/Roaming/` subfolder of Windows user profile folder (usually `C:\Users\`_`user_id`_) which makes it difficult for users to find it (`AppData` is a hidden folder).
+
+If you plan to use the jArchi scripting plugin, then you might want to make `Archi4` a direct subfolder of Windows user profile folder:
+
+<pre>
+-clean
+--launcher.defaultAction
+openFile
+-showSplash
+custom_splash.bmp
+-pluginCustomization
+custom_defaults.prefs
+-vmargs
+-Dosgi.requiredJavaVersion=1.8
+<b>-Dosgi.instance.area=@user.home/Archi4
+-Dosgi.configuration.area=@user.home/Archi4/.config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/Archi4/dropins</b>
+--add-modules=ALL-SYSTEM
+</pre>
 
 ### Use custom certificates
 _This step is optional_
