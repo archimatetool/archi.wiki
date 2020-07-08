@@ -3,13 +3,13 @@
   * [Developer Documentation](Developer-Documentation)
   * [How to create a theme for Archi?](How-to-create-a-theme-for-Archi)
 * About using Archi or ArchiMate
+  * [Label Expressions](Label-Expressions)
   * [Archi Command Line Interface](Archi-Command-Line-Interface)
   * [How to create a packaged version of Archi (including configuration and plugins)](How-to-create-a-packaged-version-of-Archi-(including-configuration-and-plugins))
   * [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
   * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
   * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
   * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
-  * [Label Expressions](Label-Expressions)
 * Roadmap or potential new features
   * [HTML export v3](HTML-export-v3)
   * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
