@@ -169,9 +169,7 @@ The plug-ins will be exported as folders to the destination directory in a "plug
 
 By this stage you have translated the language strings that are specific to Archi. However, remember that Archi is built upon the Eclipse platform which itself consists of a number of plug-ins. These plug-ins also need translating. Luckily this work has been done for some languages in the <a href="http://www.eclipse.org/babel/">Eclipse Babel Project</a>.
 
-Pick the language packs necessary for the "Oxygen" release. You will need one for the Eclipse workbench. For example for the Russian language you will need the following language pack:
-
-* BabelLanguagePack-eclipse-ru_4.7.0.v20171231020002.zip
+Pick the language packs necessary for the Eclipse release. You will need one for the Eclipse workbench.
 
 Unzip this somewhere. The "eclipse" folder contains two sub-folders, "features" and "plugins".
 
