@@ -1,3 +1,5 @@
+> Please note that these instructions may now be out of date or incorrect. Please feel free to update any errors.
+
 > 14 February 2018 - Konstantin Borisov has created a Git repository that contains the English language pack that you may find easier to work with. For more information see https://github.com/smeagol74/archi-nls
 
 ## Pre-requisites
