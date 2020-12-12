@@ -71,9 +71,8 @@ Options:
                                                            ",")
    --csv.exportEncoding <encoding>                         Encoding to use for CSV export. One of "UTF-8", "UTF-8 BOM" or "ANSI" (optional,
                                                            default is "UTF-8",)
+   --csv.exportExcelCompatible                             Make Excel compatible (optional, default is false).
    --csv.exportFilenamePrefix <prefix>                     Prefix for file names to use for CSV export (optional, default is none).
-   --csv.exportLeadingZeros                                Use Excel leading zeros/spaces workaround for CSV export (optional, default is
-                                                           false).
    --csv.exportStripNewLines                               Strip newline characters for CSV export (optional, default is false).
    --csv.import <*.csv file>                               Import into the current model in CSV format from the supplied csv file.
    --html.createReport <path>                              Create a HTML Report from the current model to the folder set at <path>.
