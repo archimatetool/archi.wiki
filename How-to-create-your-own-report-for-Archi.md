@@ -9,4 +9,4 @@ So lets start with Frequently Asked Questions:
 
 * **Is there a way to create some SQL like queries ?** Short answer: no. Long answer: yes, there is now support for this in the HTML report.
 
-* **So how the hell can I extract information from my model, how does it work ?** You will in fact use java methods to access information. These methods starts with `com.archimatetool.jasperreports.data.` and are not documented yet (I will do my best to cover this topic in the near futur), so you will have to figure yourself how to use them.
+* **So how do I extract information from my model, how does it work ?** You will in fact use java methods to access information. These methods starts with `com.archimatetool.jasperreports.data.` and are not documented yet (I will do my best to cover this topic in the near futur), so you will have to figure yourself how to use them.
