@@ -15,6 +15,12 @@ openFile
 
 This allows Archi to open `*.archimate` files from the desktop.
 
+```
+-vm
+<path>
+```
+Location of the bundled Java Runtime.
+
 
 ```
 -Dosgi.instance.area=@user.home/...
