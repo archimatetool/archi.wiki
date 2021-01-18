@@ -1,3 +1,31 @@
-## The `Archi.ini` file 
+## The Archi.ini file 
 
 This is an explanation of the entries in the `Archi.ini` file that is used by Archi for various settings.
+
+These are some of the settings as of Archi version 4.8.1:
+
+`-cleanConfig`
+
+This will clean the configuration area after Archi exits to avoid stale cached data when Archi plug-ins are installed. See [this issue](https://github.com/archimatetool/archi/issues/703) for why we do this. In short, you can remove this if you are sure that you will not change the location of Archi's installation or its `dropins` folder.
+
+```
+--launcher.defaultAction
+openFile
+```
+
+This allows Archi to open `*.archimate` files from the desktop.
+
+
+```
+-Dosgi.instance.area=@user.home/...
+```
+The location of the `.metadata` folder that stores Archi's preferences.
+
+```
+-Dosgi.configuration.area=@user.home/...
+```
+The location of the `.config` folder that stores various Eclipse caches.
+```
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/...
+```
+The location of the folder where Archi's plug-ins are installed.
