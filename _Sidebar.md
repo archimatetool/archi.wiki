@@ -10,6 +10,7 @@
   * [Pattern based modelling with Archi](Pattern-based-modelling-with-Archi)
   * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
   * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
+  * [The Archi.ini File](The-Archi.ini-file)
 * Roadmap or potential new features
   * [HTML export v3](HTML-export-v3)
   * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
