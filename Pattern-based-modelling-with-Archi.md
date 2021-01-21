@@ -1,6 +1,6 @@
 When managing models, it is often interresting to group related elements and relations, together with their properties and visual attributes (size, font, color...). Such groups are usually called Patterns and grouped inside customizable Toolboxes.
 
-By default Archi doesn't support this, but in fact you can easily used it in a very similar way. For this I create a standalone model whose sole purpose is to contain such Patterns inside one or several views. I call such model a Toolbox. 
+By default Archi doesn't support this, but in fact you can easily use it in a very similar way. For this I create a standalone model whose sole purpose is to contain such Patterns inside one or several views. I call such model a Toolbox. 
 
 Here is an example:
 
