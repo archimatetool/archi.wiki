@@ -37,7 +37,7 @@ In the following, assume the following notation:
    * Archimate Relation = AR
  * A Diagram Element is shorthanded to DE, this can be either a
    * Diagram Object = DO or
-   * Diagram Element = DE
+   * Diagram Element = DE (comment by SJ: Do you mean "Diagram Relation" or is "Diagram Relation" missing?)
  * If one needs to explicitly indicate which AE a DE is associated with, the AE is put in ()
    * DO_0(AO_0) indicates that the Diagram Element 0 is associated with the Archimate Object 0.
    * DR_4(AR_7) indicates that Diagram Relation 4 is associated with the Archimate Relation 7.
