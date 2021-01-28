@@ -1,10 +1,19 @@
 ### Problem 
 
-When using the "Import Remote Model to Workplace" feature in Archi 4.7 or later and accessing a version 4.6 model you get a pop-up dialogue that announces "Error in model" and then a list of the errors referring to relationships between elements. This is despite your model loading without any problems when using version 4.6 of Archi.
+When using Archi 4.7 or superior, you get a message dialog "Error in model" with a list of diagram connection sith the wrong source or target like this one:
+![image](https://user-images.githubusercontent.com/5757396/106193053-4a606580-61ad-11eb-824b-2c1f103d631b.png)
 
-### What gives?
+You face this issue in one of those cases
+- When saving a model
+- When using coArchi and the "Import Remote Model to Workplace", "Refresh" or "Publish" feature
 
-This happens because your model got corrupted at some point, but the older versions of Archi don't detect / trap these specific errors in the model. Archi 4.7 and later include better model validation controls and now won't allow you to load or save a corrupt model (one of the steps done automatically by coArchi).
+### Why does this happen?
+
+Archi 4.7 and later include better model validation controls and now won't allow you save a model in which the connection's ends in a view don't match the underlying model relationship's ends. This inconsistency should never appear in Archi, but in some (hopefully rare) cases, using coArchi and having people doing some weird things could lead to this.
+
+So if this happened in the past on previous version of Archi, you might already own a model that can no more be saved on Archi 4.7 and superior. If this model is still shared through coArchi, you won't be able to import in because on import coArchi needs to load it in memory and save it.
+
+In addition, while refreshing or publishing a model, you might raise this issue. Which will lead to the same error as the end of the refresh or publication process requires to save the model.
 
 ### So how did my model get corrupted?
 
@@ -15,18 +24,19 @@ It's not possible to say exactly how your particular model became corrupted, how
 * User B changes R so that it now goes from A to C, then publishes.
 * The result is a model in which a view V exists with a connection from A to B, this connection is related to relationship R which is between A and C !
 
-### Plan of action
+### How to solve it?
 
 So we need to do the following steps to resolve this problem:
 
+If this issue happened during a refresh or a publication, it might be easier to just restore the model from the commit which was the latest on the server, just before your action. If this is not possible, then:
 * Make a backup of Archi Model (just in case).
-* Open the model on a machine running Archi 4.6.
+* Open the model on a machine running Archi 4.6 and jArchi
 * Use a script to identify what is wrong (faulty relationships) with the model.
 * Document the model so we know how how to recreate the faulty relationships once they have been removed.
 * Run the script again, but this time use it to remove the faulty relationships.
 * Recreate the relationships in the model that were removed.
-* Commit and publish the fixed model back into GitHub.
-* Open the model on a machine running Archi 4.7 and make sure everything is now working.
+* Commit and publish the fixed model back into your git server.
+* Open the model on a machine running a recent version of Archi and make sure everything is now working.
 
 ### Step by Step
 
@@ -71,4 +81,4 @@ Now you should have a clean model, the next step is to add back in the relations
 
 #### Checking the fix
 
-Finally, you can now open your model in Archi 4.7. This time you shouldn't get any errors.
+Finally, you can now open your model in a recent version of Archi. This time you shouldn't get any errors.
