@@ -25,7 +25,7 @@ Roadmap or potential new features
 
 Known issues
 * [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
-* [Archi won't load a version 4.6 model into later version of Archi but instead gives pop-up dialogue _**Error in model**_](Archi-won't-load-a-version-4.6-model-into-a-version-4.7-of-Archi-but-instead-gives-%22Error-in-model%22)
+* [Archi 4.7 (or superior) can't save a model or (if using coArchi) can't import, refresh or publish a model but instead gives "Error in model"](https://github.com/archimatetool/archi/wiki/Archi-4.7-(or-superior)-can't-save-a-model-or-(if-using-coArchi)-can't-import,-refresh-or-publish-a-model-but-instead-gives-%22Error-in-model%22)
 
 Other
 * [Selecting, Copying, Duplicating and Merging](Selecting,-Copying,-Duplicating-and-Merging)
