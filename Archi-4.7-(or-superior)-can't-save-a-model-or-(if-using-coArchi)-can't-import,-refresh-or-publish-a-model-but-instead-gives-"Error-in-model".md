@@ -1,6 +1,7 @@
 ### Problem 
 
 When using Archi 4.7 or superior, you get a message dialog "Error in model" with a list of diagram connection sith the wrong source or target like this one:
+
 ![image](https://user-images.githubusercontent.com/5757396/106193053-4a606580-61ad-11eb-824b-2c1f103d631b.png)
 
 You face this issue in one of those cases
