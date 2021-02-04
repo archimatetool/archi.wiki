@@ -142,14 +142,6 @@ To load a given model from file and set this to the CM and then export to CSV in
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export "\path\output"```
 
-If you have any images in the model like Business Model Canvas, archimate-file will be zip-file. At first you need to unzip archimate-file:
-
-```unzip mymodel.archimate model.xml # Unzip only model.xml```
-
-The next use the "model.xml":
-
-```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "model.xml" --csv.export "/path/output"```
-
 ## Running on Linux without graphics (headless)
 
 Because some libraries depend on having a display driver, if you run the ACLI from Linux you may need to install and run certain libraries like gtk3 and xvfb (apt -y install libgtk3.0-cil xvfb) . For example:
