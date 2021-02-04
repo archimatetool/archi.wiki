@@ -1,5 +1,5 @@
 # Introduction
-Since version 4.2, some Archi functions can be invoked from the Archi Command Line Interface (ACLI). This can be useful for automating tasks. It means that Archi runs without launching a GUI.
+Some Archi functions can be invoked from the Archi Command Line Interface (ACLI). This can be useful for automating tasks. It means that Archi runs without launching a GUI.
 
 ## Basic format
 The basic format of the CLI is as follows.
@@ -130,17 +130,21 @@ There is the notion of the "Current Model" (CM). This is the current ArchiMate m
 
 ## Some examples
 
-To create a blank, empty model and set this to the CM:
+Create a blank, empty model and set this to the CM:
 
 ```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --createEmptyModel```
 
-To load a given model from file and set this to the CM:
+Load a model from file and set this to the CM:
 
-```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate"```
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "/path/mymodel.archimate"```
 
-To load a given model from file and set this to the CM and then export to CSV in the set output folder:
+Load a model from file, set this to the CM and then export to CSV in a folder:
 
-```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "\path\mymodel.archimate" --csv.export "\path\output"```
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --loadModel "/path/mymodel.archimate" --csv.export "/path/output"```
+
+Import a model from an ArchiMate Exchange Format file, set this to the CM, and then export to a HTML report in a folder:
+
+```Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --xmlexchange.import "/path/mymodel.xml" --html.createReport "/path/output"```
 
 ## Running on Linux without graphics (headless)
 
