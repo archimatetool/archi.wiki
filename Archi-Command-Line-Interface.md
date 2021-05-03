@@ -164,4 +164,4 @@ xvfb-run Archi -application com.archimatetool.commandline.app -consoleLog -nospl
 ```
 
 ## Related
-Additional information can be find in [this issue](https://github.com/archimatetool/archi/issues/333#issuecomment-353290656).
+Additional information can be found in [this issue](https://github.com/archimatetool/archi/issues/333#issuecomment-353290656).
