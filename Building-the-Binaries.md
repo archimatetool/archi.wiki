@@ -9,6 +9,6 @@ To create the binaries for Windows, Linux and Mac there are two ways to do this.
 #### (Deprecated, Eclipse PDE Build is no longer maintained)
 1. In Eclipse's Package Explorer find the product file, "com.archimatetool.editor.product/archi.product", and open the file in the Eclipse Product Configuration Editor by double-clicking on it
 1. Click on the "Eclipse Product export wizard"
-1. Set options in the wizard
+1. Set options in the wizard and click "Finish"
 
 Note that you might have to re-organise some of the output files to get the desired file structure (especially for the Mac).
