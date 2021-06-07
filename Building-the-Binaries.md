@@ -3,7 +3,8 @@ To create the binaries for Windows, Linux and Mac there are two ways to do this.
 ## Maven
 1. Run `mvn clean package -P product,!tests` in the Archi sources folder (top level `pom.xml` file)
 1. Products are exported in sub-directories of `com.archimatetool.editor.product/target/products/com.archimatetool.editor.product`
-1. Note that the generated `Archi.ini` files are very basic and do not include the options that are included in the shipped `Archi.ini` files
+
+Note that the generated `Archi.ini` files do not include all the options that are included in the shipped `Archi.ini` files
 
 ## Eclipse Product Export
 #### (Deprecated, Eclipse PDE Build is no longer maintained)
