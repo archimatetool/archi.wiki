@@ -5,7 +5,8 @@ To create the binaries for Windows, Linux and Mac there are two ways to do this.
 1. Products are exported in sub-directories of `com.archimatetool.editor.product/target/products/com.archimatetool.editor.product`
 1. Note that the generated `Archi.ini` files are very basic and do not include the options that are included in the shipped `Archi.ini` files
 
-## Eclipse Product Export (deprecated, Eclipse PDE Build is no longer maintained)
+## Eclipse Product Export
+#### (Deprecated, Eclipse PDE Build is no longer maintained)
 1. In Eclipse's Package Explorer find the product file, "com.archimatetool.editor.product/archi.product", and open the file in the Eclipse Product Configuration Editor
 1. Click on the "Eclipse Product export wizard"
 1. Set options in the wizard
