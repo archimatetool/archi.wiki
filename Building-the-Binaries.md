@@ -5,10 +5,12 @@
 1. Run `mvn clean package -P product` in the Archi sources folder (top level `pom.xml` file)
 1. Products are exported in sub-directories of `com.archimatetool.editor.product/target/products/com.archimatetool.editor.product`
 
-Note that the generated `Archi.ini` files do not include all the options that are included in the shipped `Archi.ini` files. Also, the generated `Info.plist` file for Mac contains references to Eclipse. The `Info.plist` that ships with Archi is accurate.
+Notes:
+- The generated `Archi.ini` files do not include all the options that are included in the shipped `Archi.ini` files
+- The generated `Info.plist` file for Mac contains references to Eclipse. The `Info.plist` that ships with Archi is accurate
+- Documentation and other artefacts that ship with Archi are not included in this build
 
-## Eclipse Product Export
-#### (Deprecated, Eclipse PDE Build is no longer maintained)
+## Eclipse Product Export (Deprecated, no longer maintained)
 1. In Eclipse's Package Explorer find the product file, "com.archimatetool.editor.product/archi.product", and open the file in the Eclipse Product Configuration Editor by double-clicking on it
 1. Click on the "Eclipse Product export wizard"
 1. Set options in the wizard and click "Finish"
