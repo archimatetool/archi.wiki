@@ -2,7 +2,7 @@
 
 ## Maven
 1. In order not to contaminate your source project files it might be better to copy the root source folder containing the projects and invoke Maven on that folder
-1. Run `mvn clean package -P product,!tests` in the Archi sources folder (top level `pom.xml` file)
+1. Run `mvn clean package -P product` in the Archi sources folder (top level `pom.xml` file)
 1. Products are exported in sub-directories of `com.archimatetool.editor.product/target/products/com.archimatetool.editor.product`
 
 Note that the generated `Archi.ini` files do not include all the options that are included in the shipped `Archi.ini` files. Also, the generated `Info.plist` file for Mac contains references to Eclipse. The `Info.plist` that ships with Archi is accurate.
