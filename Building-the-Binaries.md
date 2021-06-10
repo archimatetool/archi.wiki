@@ -10,7 +10,7 @@ Notes:
 - The generated `Info.plist` file for Mac is not the same as the `Info.plist` that ships with Archi
 - Documentation and other artefacts that ship with Archi are not generated in this build
 
-## Eclipse Product Export (Deprecated, no longer maintained)
+## Eclipse Product Export (deprecated, no longer maintained)
 1. In Eclipse's Package Explorer find the product file, "com.archimatetool.editor.product/archi.product", and open the file in the Eclipse Product Configuration Editor by double-clicking on it
 1. Click on the "Eclipse Product export wizard"
 1. Set options in the wizard and click "Finish"
