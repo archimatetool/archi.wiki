@@ -14,6 +14,7 @@ About using Archi or ArchiMate
 * [ArchiMate language customization in Archi](ArchiMate-language-customization-in-Archi)
 * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
 * [The Archi.ini file](The-Archi.ini-file)
+* [SQL queries in the HTML report]
 
 Roadmap or potential new features
 * [HTML export v3](HTML-export-v3)
