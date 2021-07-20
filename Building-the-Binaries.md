@@ -9,6 +9,7 @@ Notes:
 - The generated `Archi.ini` files do not include all the options that are included in the shipped `Archi.ini` files
 - The generated `Info.plist` file for Mac is not the same as the `Info.plist` that ships with Archi
 - Documentation and other artefacts that ship with Archi are not generated in this build
+- Embedded JREs that ship with are not generated 
 
 ## Eclipse Product Export (deprecated, no longer maintained)
 1. In Eclipse's Package Explorer find the product file, "com.archimatetool.editor.product/archi.product", and open the file in the Eclipse Product Configuration Editor by double-clicking on it
