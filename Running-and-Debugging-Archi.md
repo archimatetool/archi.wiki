@@ -20,3 +20,7 @@ To Run/Debug Archi from Eclipse:
 2. In the editor, click "Launch an Eclipse Application in Debug mode" (bottom left of the editor)
 
 Note - each time that you run Archi from the "Launch an Eclipse Application in Debug mode" link in the archi.product file it will reset any customisations that you might have made in the Debug/Run Configuration. If you have manually added other plug-ins or fragments to the Debug/Run Configuration they will be removed. To fix this, once you have run Archi from the archi.product file, edit and customise the Debug/Run Configuration and, thereafter, run it from the Eclipse toolbar or Run menu.
+
+## Other Settings
+
+To simulate 200% scaling on a non Hi-DPI monitor use the program argument `-Dswt.autoScale=200` on Windows and set the environment setting `GDK_SCALE=2` on Linux.
