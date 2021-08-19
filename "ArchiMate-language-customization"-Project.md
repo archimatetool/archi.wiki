@@ -27,10 +27,10 @@ Language customization in Archi should cover:
 - [ ] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
   - [x] **Same model.** Everything (reference to specialization and custom image) should be copied.
   - [x] **Different model, no specialization.** Custom image (if any) should be copied.
-  - [ ] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, import only specialization that already exist with the same type/name in the target, import all specializations needed).
-- [ ] Format Painter
-- [ ] Potential impact on model templates
-- [ ] Potential impact on Canvas template
+  - [x] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, import only specialization that already exist with the same type/name in the target, import all specializations needed).
+- [ ] **Format Painter.** The format painter should take care of applying custom image (not specialization image) to target visual object (in smae or different model).
+- [ ] **Potential impact on model templates**
+- [ ] **Potential impact on Canvas template**
 - [ ] **Label Expression.** First level of support is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
 
 ## Status update
