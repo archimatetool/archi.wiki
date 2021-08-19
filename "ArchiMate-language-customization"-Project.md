@@ -13,12 +13,22 @@ Language customization in Archi should cover:
 
 ### Core features
 - [ ] **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties.
-- [ ] **Definition of specialization.** In ArchiMate, a specialization is a new type of concept (element or relationship) forked off a _native_ ArchiMate concept type. Even though the word is the same, this is not related at all to specialization relationship. Specialization relationships are used _inside_ your model (e.g. to model that both _Prospects_ and _Customers_ are both _Third Parties_) while specialization mecanism is used _outside_ your model but _inside_ your tool (e.g. to make it possible for you to use a new element type "Database" which inherits from "Artifact"). A specialization is a special kind of profile and this can come with a set of properties.
-- [ ] **Custom icon for specialization.** The most basic notation for specialized concepts uses the guillemet notation (add "<< specialization_name >>" to the concept label on views), but it is usually better to make it more explicit by replacing the default ArchiMate icon that most elements show on their top right corner. When a custom icon is set in the specialization definition, it should be used by default for "instances" of this specialization (ie. concept of this custom type). 
-- [ ] **Custom Image in views.** For communication purposes, it can make sense to complement or replace the default notation by using custom, arbitrary images. This feature should make it possible on a per view basis (i.e. using a custom image inside an element in a view has no impact on other views that use the same element).
+- [x] **Definition of specialization.** In ArchiMate, a specialization is a new type of concept (element or relationship) forked off a _native_ ArchiMate concept type. Even though the word is the same, this is not related at all to specialization relationship. Specialization relationships are used _inside_ your model (e.g. to model that both _Prospects_ and _Customers_ are both _Third Parties_) while specialization mecanism is used _outside_ your model but _inside_ your tool (e.g. to make it possible for you to use a new element type "Database" which inherits from "Artifact"). A specialization is a special kind of profile and this can come with a set of properties.
+- [x] **Custom icon for specialization.** The most basic notation for specialized concepts uses the guillemet notation (add "<< specialization_name >>" to the concept label on views), but it is usually better to make it more explicit by replacing the default ArchiMate icon that most elements show on their top right corner. When a custom icon is set in the specialization definition, it should be used by default for "instances" of this specialization (ie. concept of this custom type). 
+- [x] **Custom Image in views.** For communication purposes, it can make sense to complement or replace the default notation by using custom, arbitrary images. This feature should make it possible on a per view basis (i.e. using a custom image inside an element in a view has no impact on other views that use the same element).
 
 ### Complementary features
-- 
+- [ ] **User Guide**
+- [ ] **Model import feature.** Importing a model inside another model should also import profiles/specialization definition. A profile/specialization definition should be identified by its name and the type of concept targeted.
+- [ ] **Jasper Report.**
+- [ ] HTML Report
+- [ ] HTML Report (query engine)
+- [ ] **CSV export/import..** A Specialization column shoujd be added on `elements.csv` and `relations.csv`. This columns should be the last one (in case someone uses the columns order) and should contain the name of the specialization of the element or relationship (or an empty string if none defined).
+- [ ] Copy/Paste (inside same or different models
+- [ ] Format Painter
+- [ ] Potential impact on model templates
+- [ ] Potential impact on Canvas template
+- [ ] **Label Expression.** First level of support is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
 
 ## Status update
 
