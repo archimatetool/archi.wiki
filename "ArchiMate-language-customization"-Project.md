@@ -24,14 +24,19 @@ Language customization in Archi should cover:
 - [ ] **HTML Report.** I suggest to add the specialization name inside parenthesis after the concept type in "Elements" and "Relationships" tabs of views pages, but to add a dedicated line showing the specialization name in elements and relationships pages (similar to relationships' source and target)
 - [ ] **HTML Report (query engine).** Add a "specialization" column in tables "Elements" and "Relationships". Maybe also add a "Profiles" table listing profiles with a boolean flag to know if they are specializations or not. This table could later contain the profile/specialization documentation. 
 - [ ] **CSV export/import..** A Specialization column shoujd be added on `elements.csv` and `relations.csv`. This columns should be the last one (in case someone uses the columns order) and should contain the name of the specialization of the element or relationship (or an empty string if none defined).
-- [ ] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
+- [x] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
   - [x] **Same model.** Everything (reference to specialization and custom image) should be copied.
   - [x] **Different model, no specialization.** Custom image (if any) should be copied.
-  - [x] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, import only specialization that already exist with the same type/name in the target, import all specializations needed).
+  - [x] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, use only specialization that already exist with the same type/name in the target, import all specializations needed). **Note:" using specializations if they exist in target model will be needed for toolbox support.
 - [x] **Format Painter.** The format painter should take care of applying custom image (not specialization image) to target visual object (in same or different model).
-- [ ] **Potential impact on model templates**
-- [ ] **Potential impact on Canvas template**
-- [ ] **Label Expression.** First level of support is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
+- [x] **Label Expression.** First level of support (for MVP) is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
+- [ ] **jArchi support:** (note: profiles, specializations and images are not similar to other objects and thus should not be manipulated through collection as no methods would apply)
+  - [ ] `model.createImage(data)` where `data` is the base64 representation of an image to add (which format?). Return the newly created _Image object_. An _Image object_ is a (read-only?) structure with two attributes: `id` (_String_) and `data` (base64 representation of image data as _String_).
+  - [ ] `model.images` should return the list of _Images objects_ contained in the model (image themselves, not their usage in views).
+  - [ ] `model.createSpecialization(specializationName, type, image)` where `type` is the name of the concept type this specialization extends, and `image` is an _Image object_. Returns the newly created _Specialization object_.
+  - [ ] `model.specializations` should return the list of _Specializations objects_. A _Specialization object_ is a read-only structure with three attributes: `name` (_String_), `type` (_String_) and `image` (_Image object_).
+
+WORK IN PROGRESS
 
 ## Status update
 
