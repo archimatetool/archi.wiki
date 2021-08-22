@@ -22,7 +22,7 @@ The (read-only) URI for the Archi Git repository is:
 
 ![import_git3](https://user-images.githubusercontent.com/600504/43651095-5ac98d70-9739-11e8-87d9-b2443d4cf892.png)
 
-5. Ensure that the "master" branch is selected (ignore all other branches taht you may see) and then click "Next"
+5. Ensure that the "master" branch is selected (ignore all other branches) and then click "Next"
 
 ![import_git4](https://user-images.githubusercontent.com/600504/43651139-7c546ab4-9739-11e8-94b2-3748c14c1b97.png)
 
@@ -34,7 +34,7 @@ The (read-only) URI for the Archi Git repository is:
 
 ![import_git6](https://user-images.githubusercontent.com/600504/43651221-b444683e-9739-11e8-8ce3-cc0b01e45972.png)
 
-8. Import all of the projects and then click "Finish"
+8. Import all of the projects except for "archi" and "archi/tests" (these are folders, not projects) and then click "Finish"
 
 ![import_git7](https://user-images.githubusercontent.com/600504/43651225-b5ca892c-9739-11e8-8706-f13f1fb6b120.png)
 
