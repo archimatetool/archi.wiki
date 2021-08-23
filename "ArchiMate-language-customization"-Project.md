@@ -23,7 +23,7 @@ Language customization in Archi should cover:
 - [x] **Jasper Report.** Wherever we show concept type, we should add the specialization name inside parenthesis in the same field (better not to lose some screen real estate by adding another column).
 - [x] **HTML Report.** I suggest to add the specialization name inside parenthesis after the concept type in "Elements" and "Relationships" tabs of views pages, but to add a dedicated line showing the specialization name in elements and relationships pages (similar to relationships' source and target)
 - [x] **HTML Report (query engine).** Add a "specialization" column in tables "Elements" and "Relationships". Maybe also add a "Profiles" table listing profiles with a boolean flag to know if they are specializations or not. This table could later contain the profile/specialization documentation. 
-- [ ] **CSV export/import..** A Specialization column shoujd be added on `elements.csv` and `relations.csv`. This columns should be the last one (in case someone uses the columns order) and should contain the name of the specialization of the element or relationship (or an empty string if none defined).
+- [ ] **CSV export/import..** A Specialization column should be added on `elements.csv` and `relations.csv`. This columns should be the last one (in case someone uses the columns order) and should contain the name of the specialization of the element or relationship (or an empty string if none defined).
 - [x] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
   - [x] **Same model.** Everything (reference to specialization and custom image) should be copied.
   - [x] **Different model, no specialization.** Custom image (if any) should be copied.
