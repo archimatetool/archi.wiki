@@ -12,7 +12,7 @@ It borrows ideas from and should cover or replace:
 Language customization in Archi should cover:
 
 ### Core features
-- [ ] **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties.
+- [ ] **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties. This requirement has been removed from the MVP which focuses on specialization profiles only.
 - [x] **Definition of specialization.** In ArchiMate, a specialization is a new type of concept (element or relationship) forked off a _native_ ArchiMate concept type. Even though the word is the same, this is not related at all to specialization relationship. Specialization relationships are used _inside_ your model (e.g. to model that both _Prospects_ and _Customers_ are both _Third Parties_) while specialization mecanism is used _outside_ your model but _inside_ your tool (e.g. to make it possible for you to use a new element type "Database" which inherits from "Artifact"). A specialization is a special kind of profile and this can come with a set of properties.
 - [x] **Custom icon for specialization.** The most basic notation for specialized concepts uses the guillemet notation (add "<< specialization_name >>" to the concept label on views), but it is usually better to make it more explicit by replacing the default ArchiMate icon that most elements show on their top right corner. When a custom icon is set in the specialization definition, it should be used by default for "instances" of this specialization (ie. concept of this custom type). 
 - [x] **Custom Image in views.** For communication purposes, it can make sense to complement or replace the default notation by using custom, arbitrary images. This feature should make it possible on a per view basis (i.e. using a custom image inside an element in a view has no impact on other views that use the same element).
@@ -44,7 +44,38 @@ Language customization in Archi should cover:
 
 ## Status update
 
-### 2021/08/19
+### 2021/08/23
+_Most of the work has been tracked through issues [#705](https://github.com/archimatetool/archi/issues/705) and [#704](https://github.com/archimatetool/archi/issues/740)_
+
+Core features have been implemented in Archi:
+
+#### Definition of specialization
+It is now possible to access a new Specialization Manager from the `Tools` menu:
+![image](https://user-images.githubusercontent.com/5757396/130416935-392443cb-569c-4ace-bdb8-9b2664636870.png)
+
+Once defined, it becomes possible to set the specialization on an element or relationship through the new "Specialization" field in the properties tabs. Note that you can also access the Specialization Manager through the "tree dots" button on the right of the "Specialization" field:
+![image](https://user-images.githubusercontent.com/5757396/130417194-16970d69-1b7e-4c07-82bf-b165d37454b3.png)
+
+#### Custom icon for specialization
+When a specialization has been set on an element, the default ArchiMate icon (on the top right corner) is replaced by the specialization's image if one has been defined in the Specialization Manager.
+
+#### Custom Image in views
+In all cases, a new "Image" property tab has been added:
+![image](https://user-images.githubusercontent.com/5757396/130418142-6ebb248a-ded2-4a73-901c-15c07891530a.png)
+
+It works as follows for ArchiMate elements:
+- **Show Icon** makes it possible to show/hide the original ArchiMate icon associated with the "native" element type. possible values are: _Always_, _Never_ and _If no image defined_. This last value (which is the default one) will make sure that, by default, only the specialization image is visible if one has been defined in the Specialization Manager.
+- **Image** makes it possible to define which image should be used: either the one coming _From Specialization_, or a _Custom_ one.
+- **Custom Image** makes it possible to define the custom image to use (if _Image_ has been set to _Custom_).
+- **Position** makes it possible to choose the location of the image inside the figure (default is top-right).
+
+Non ArchiMate objects (e.g. visual notes) only have two options:
+- **Image** makes it possible to define the image to use.
+- **Position** makes it possible to choose the location of the image inside the figure (default is top-right).
+
+#### Copy/Paste (inside same or different models)
+
+Copy/Paste MVP has been implemented. In this version pasting a concept from another model will not import/set the specialization.
 
 __WORK IN PROGRESS__
 
