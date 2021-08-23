@@ -22,7 +22,7 @@ Language customization in Archi should cover:
 - [ ] **Model import feature.** Importing a model inside another model should also import profiles/specialization definition. A profile/specialization definition should be identified by its name and the type of concept targeted.
 - [x] **Jasper Report.** Wherever we show concept type, we should add the specialization name inside parenthesis in the same field (better not to lose some screen real estate by adding another column).
 - [x] **HTML Report.** I suggest to add the specialization name inside parenthesis after the concept type in "Elements" and "Relationships" tabs of views pages, but to add a dedicated line showing the specialization name in elements and relationships pages (similar to relationships' source and target)
-- [ ] **HTML Report (query engine).** Add a "specialization" column in tables "Elements" and "Relationships". Maybe also add a "Profiles" table listing profiles with a boolean flag to know if they are specializations or not. This table could later contain the profile/specialization documentation. 
+- [x] **HTML Report (query engine).** Add a "specialization" column in tables "Elements" and "Relationships". Maybe also add a "Profiles" table listing profiles with a boolean flag to know if they are specializations or not. This table could later contain the profile/specialization documentation. 
 - [ ] **CSV export/import..** A Specialization column shoujd be added on `elements.csv` and `relations.csv`. This columns should be the last one (in case someone uses the columns order) and should contain the name of the specialization of the element or relationship (or an empty string if none defined).
 - [x] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
   - [x] **Same model.** Everything (reference to specialization and custom image) should be copied.
@@ -91,6 +91,22 @@ It is now possible to reference the specialization's name through `${specializat
 #### Jasper Report
 
 Jasper Report now exposes specialization.
+
+#### HTML Report
+
+HTML Report now show the specialization next to concept type in tables and in a dedicated line in concepts' details:
+
+![image](https://user-images.githubusercontent.com/5757396/130464380-b6920af0-07d4-4c14-b030-895ded22c59c.png)
+
+![image](https://user-images.githubusercontent.com/5757396/130464458-49c4d018-320d-4170-9692-7661d4c7fff0.png)
+
+![image](https://user-images.githubusercontent.com/5757396/130464502-5efcc272-555a-48e9-be76-a2626f9c7bc0.png)
+
+![image](https://user-images.githubusercontent.com/5757396/130464574-7d2a3e70-a490-46c2-969e-5fed3cab6ef9.png)
+
+Embedded Alasql database now includes a new 'specialization' column in tables `Elements` and `Relationships`:
+
+![image](https://user-images.githubusercontent.com/5757396/130464233-45d73ebf-ed62-4aa1-be2f-f01e0172a3b6.png)
 
 ## Related Public Releases
 
