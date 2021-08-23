@@ -27,7 +27,7 @@ Language customization in Archi should cover:
 - [x] **Copy/Paste (inside same or different models).** Can be splitted in several categories:
   - [x] **Same model.** Everything (reference to specialization and custom image) should be copied.
   - [x] **Different model, no specialization.** Custom image (if any) should be copied.
-  - [x] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, use only specialization that already exist with the same type/name in the target, import all specializations needed). **Note:" using specializations if they exist in target model will be needed for toolbox support.
+  - [ ] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, use only specialization that already exist with the same type/name in the target, import all specializations needed). **Note:" using specializations if they exist in target model will be needed for toolbox support.
 - [x] **Format Painter.** The format painter should take care of applying custom image (not specialization image) to target visual object (in same or different model).
 - [x] **Label Expression.** First level of support (for MVP) is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
 - [ ] **jArchi API support:** (note: profiles, specializations and images are not similar to other objects and thus should not be manipulated through collection as no usual methods would apply. But they should all have a `type` attribute and a `delete()` method like all other objects)
@@ -47,7 +47,7 @@ Language customization in Archi should cover:
 ### 2021/08/23
 _Most of the work has been tracked through issues [#705](https://github.com/archimatetool/archi/issues/705) and [#704](https://github.com/archimatetool/archi/issues/740)_
 
-Core features have been implemented in Archi:
+Features implemented to date:
 
 #### Definition of specialization
 It is now possible to access a new Specialization Manager from the `Tools` menu:
@@ -78,9 +78,19 @@ Non ArchiMate objects (e.g. visual notes) only have two options:
 
 #### Copy/Paste (inside same or different models)
 
-Copy/Paste MVP has been implemented. In this version pasting a concept from another model will not import/set the specialization.
+Copy/Paste MVP has been implemented. In this version pasting a concept from another model will not import/set the specialization. **This means that toolbox views cannot be used as they rely on another model.**
 
-__WORK IN PROGRESS__
+#### Format Painter
+
+The format painter now also apply custom image (not specialization).
+
+#### Label Expression
+
+It is now possible to reference the specialization's name through `${specialization}`.
+
+#### Jasper Report
+
+Jasper Report now exposes specialization.
 
 ## Related Public Releases
 
