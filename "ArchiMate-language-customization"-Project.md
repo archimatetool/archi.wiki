@@ -51,9 +51,11 @@ Core features have been implemented in Archi:
 
 #### Definition of specialization
 It is now possible to access a new Specialization Manager from the `Tools` menu:
+
 ![image](https://user-images.githubusercontent.com/5757396/130416935-392443cb-569c-4ace-bdb8-9b2664636870.png)
 
 Once defined, it becomes possible to set the specialization on an element or relationship through the new "Specialization" field in the properties tabs. Note that you can also access the Specialization Manager through the "tree dots" button on the right of the "Specialization" field:
+
 ![image](https://user-images.githubusercontent.com/5757396/130417194-16970d69-1b7e-4c07-82bf-b165d37454b3.png)
 
 #### Custom icon for specialization
@@ -61,6 +63,7 @@ When a specialization has been set on an element, the default ArchiMate icon (on
 
 #### Custom Image in views
 In all cases, a new "Image" property tab has been added:
+
 ![image](https://user-images.githubusercontent.com/5757396/130418142-6ebb248a-ded2-4a73-901c-15c07891530a.png)
 
 It works as follows for ArchiMate elements:
