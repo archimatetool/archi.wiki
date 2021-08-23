@@ -30,17 +30,23 @@ Language customization in Archi should cover:
   - [x] **Different model, specialization used.** In this case we might accept in the MVP that specialization and its image are not copied into the target model (a possible workaround would be to use model import). It would be nice in the future to let the user decide what to do (don't import specialization, use only specialization that already exist with the same type/name in the target, import all specializations needed). **Note:" using specializations if they exist in target model will be needed for toolbox support.
 - [x] **Format Painter.** The format painter should take care of applying custom image (not specialization image) to target visual object (in same or different model).
 - [x] **Label Expression.** First level of support (for MVP) is to add a new `${specialization}` expression that returns the name of the specialization. Other helper expressions (e.g. `${if(condition:string}` and `${if:condition:string:string}`) may be needed to support some use-cases (such as adding the guillemet notation only if a specialization is defined).
-- [ ] **jArchi support:** (note: profiles, specializations and images are not similar to other objects and thus should not be manipulated through collection as no methods would apply)
-  - [ ] `model.createImage(data)` where `data` is the base64 representation of an image to add (which format?). Return the newly created _Image object_. An _Image object_ is a (read-only?) structure with two attributes: `id` (_String_) and `data` (base64 representation of image data as _String_).
+- [ ] **jArchi API support:** (note: profiles, specializations and images are not similar to other objects and thus should not be manipulated through collection as no usual methods would apply. But they should all have a `type` attribute and a `delete()` method like all other objects)
+  - [ ] `model.createImage(data)` where `data` is the base64 representation of an image to add (which format?). Returns the newly created _Image object_. An _Image object_ is a (read-only?) structure with two attributes: `id` (_String_) and `data` (base64 representation of image data as _String_).
   - [ ] `model.images` should return the list of _Images objects_ contained in the model (image themselves, not their usage in views).
   - [ ] `model.createSpecialization(specializationName, type, image)` where `type` is the name of the concept type this specialization extends, and `image` is an _Image object_. Returns the newly created _Specialization object_.
-  - [ ] `model.specializations` should return the list of _Specializations objects_. A _Specialization object_ is a read-only structure with three attributes: `name` (_String_), `type` (_String_) and `image` (_Image object_).
-
-WORK IN PROGRESS
+  - [ ] `model.specializations` should return the list of _Specializations objects_. A _Specialization object_ is a read-only structure with three attributes: `name` (_String_, no null), `type` (_String_, not null) and `image` (_Image object_, could be null).
+  - [ ] Elements and relationships should have a new _String_ attribute named `specialization`. Reading this attribute returns the specialization name (or null if none defined), setting this attribute to a string sets the specialization (or unsets it if null).
+  - [ ] Visual objects should be updated to enable access to new, image related, attributes, such as:
+      - [ ] `showIcon` (only for ArchiMate related objects), with new constants defined: `SHOW_ICON.ALWAYS`, `SHOW_ICON.NEVER` and `SHOW_ICON.IF_NO_IMAGE`)
+      - [ ] `imageSource` (only for ArchiMate related objects), with new constants defined: `IMAGE_SOURCE.SPECIALIZATION` and `IMAGE_SOURCE.CUSTOM`
+      - [ ] `image`, returns/sets the (_custom_ for ArchiMate related objects) image
+      - [ ] `imagePosition`, with new constants defined: `IMAGE_POSITION.TOP_RIGHT`, `IMAGE_POSITION.TOP_CENTER`...
 
 ## Status update
 
 ### 2021/08/19
+
+__WORK IN PROGRESS__
 
 ## Related Public Releases
 
