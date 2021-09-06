@@ -13,6 +13,9 @@
 | `${propertiesvalues}` | Display all Properties' values in a list |
 | `${properties:separator:key}` | Display the values of all instances of the given Property having "key" as key, concatenated using "separator" as separator |
 | `${wordwrap:count:expression}` | Break (wrap) the given text in `expression` every `count` characters. For example - `${wordwrap:12:${documentation}}` |
+| `${if:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display `display_value` else display nothing. For example, the following expression will display the name of the object's Specialization surrounded by angle brackets if it has one  - `${if:${specialization}:<<${specialization}}>>`
+| `${if:condition:display_value1:display_value2}` | Conditional display of first value else second value. If the condition evaluates to not empty then display `display_value1` else display `display_value1`. For example, the following expression will display the name of the object's Specialization surrounded by angle brackets if it has one else will display the object's type surrounded by parentheses - `${if:${specialization}:<<${specialization}>>:(${type})}`
+| `${nvl:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display its value, else display `display_value`. For example, the following expression will display the name of the object's Specialization if it has one else will display the object's type surrounded by parentheses - `(${nvl:${specialization}:${type}})`
 
 
 ## Reference Prefixes
