@@ -71,7 +71,7 @@ The following prefixes can be added to the expression (after the $ symbol) in or
 | `$triggering:target{documentation}` | Display the documentation of the target object connected by the first Triggering relationship
 | `$connection:source{name}` | Display the name of the source object connected by the first non-ArchiMate connection
 | `$connection:target{documentation}` | Display the documentation in the target object connected by the first non-ArchiMate connection
-| `${if:${specialization}:<<${specialization}}>>` | Display the name of the object's Specialization surrounded by angle brackets if it has one, else display nothing
+| `${if:${specialization}:<<${specialization}>>}` | Display the name of the object's Specialization surrounded by angle brackets if it has one, else display nothing
 |  `${if:${specialization}:<<${specialization}>>:(${type})}` | Display the name of the object's Specialization surrounded by angle brackets if it has one, else display the object's type surrounded by parentheses
 | `(${nvl:${specialization}:${type}})` | Display the name of the object's Specialization if it has one, else display the object's type surrounded by parentheses
 
