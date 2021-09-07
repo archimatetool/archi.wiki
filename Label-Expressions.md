@@ -22,27 +22,19 @@
 
 The following prefixes can be added to the expression (after the $ symbol) in order to reference other objects in the model.
 
-`model` - references the current Model
-
-`view` - references the current View
-
-`mfolder` - references the folder for the current ArchiMate concept in a View
-
-`vfolder` - references the folder for the parent View of an object
-
-`parent` - references the parent object. For an object in a View this may be the parent object or the parent View. For an object in the Models Tree this is the parent folder.
-
-`source` - (only applies to a connection) references the source object of a connection
-
-`target` - (only applies to a connection) references the target object of a connection
-
-`<relationship>:source` - references the source object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`)
-
-`<relationship>:target` - references the target object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`)
-
-`connection:source` - references the source object of the first non-ArchiMate connection connected to the given object
-
-`connection:target` - references the target object of the first non-ArchiMate connection connected to the given object
+| Prefix  |  Reference  |
+|---|---|
+| `model` | References the current Model |
+| `view` | References the current View |
+| `mfolder` | References the folder for the current ArchiMate concept in a View |
+| `vfolder` | References the folder for the parent View of an object |
+| `parent` | References the parent object. For an object in a View this may be the parent object or the parent View. For an object in the Models Tree this is the parent folder. |
+| `source` | References the source object of a connection (only applies to a connection) |
+| `target` | References the target object of a connection (only applies to a connection) |
+| `<relationship>:source` | References the source object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`) |
+| `<relationship>:target` | References the target object of the first connected relationship with the given name (`triggering`, `access`, `specialization`, `composition`, `assignment`, `aggregation`, `realization`, `serving`, `influence`, `flow`, `association`) |
+| `connection:source` | References the source object of the first non-ArchiMate connection connected to the given object |
+| `connection:target` | References the target object of the first non-ArchiMate connection connected to the given object |
 
 
 ## Examples
