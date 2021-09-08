@@ -13,9 +13,9 @@
 | `${propertiesvalues}` | Display all Properties' values in a list |
 | `${properties:separator:key}` | Display the values of all instances of the given Property having "key" as key, concatenated using "separator" as separator |
 | `${wordwrap:count:expression}` | Break (wrap) the given text in `expression` every `count` characters. For example - `${wordwrap:12:${documentation}}` |
-| `${if:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display `display_value` else display nothing
-| `${if:condition:display_value1:display_value2}` | Conditional display of first value else second value. If the condition evaluates to not empty then display `display_value1` else display `display_value1`
-| `${nvl:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display its value, else display `display_value`
+| `${if:condition:display_value}` (Since 4.9) | Conditional display of a value. If the condition evaluates to not empty then display `display_value` else display nothing
+| `${if:condition:display_value1:display_value2}` (Since 4.9) | Conditional display of first value else second value. If the condition evaluates to not empty then display `display_value1` else display `display_value1`
+| `${nvl:condition:display_value}` (Since 4.9) | Conditional display of a value. If the condition evaluates to not empty then display its value, else display `display_value`
 
 
 ## Reference Prefixes
