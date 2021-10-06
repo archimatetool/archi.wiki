@@ -2,6 +2,10 @@
 
 This is an explanation of the entries in the `Archi.ini` file that is used by Archi for various settings.
 
+The Archi.ini file is located alongside the Archi.exe file on Windows, the Archi executable on Linux, and in `Archi.app/Contents/Eclipse/` on Mac.
+
+### Settings
+
 These are some of the settings as of Archi version 4.8.1:
 
 `-cleanConfig`
