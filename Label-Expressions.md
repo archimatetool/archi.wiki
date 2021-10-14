@@ -6,6 +6,7 @@
 | `${documentation}` | Documentation |
 | `${content}` | Text content of a Note |
 | `${type}` | Type of object |
+| `${specialization}` | Specialization of object |
 | `${viewpoint}` | Viewpoint name (applies to folders and diagram objects in ArchiMate Views) |
 | `${strength}` | Applies only to ArchiMate Influence connections and displays its Strength, if set |
 | `${property:key}` | Display the value of the Property whose key is "key"|
