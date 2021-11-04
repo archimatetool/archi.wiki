@@ -106,13 +106,13 @@ I (JB Sarrodie) have personaly tested the [OpenJ9](https://www.eclipse.org/openj
 ### Add plugins
 _This step is optional_
 
-If you rely on some plugins (e.g. coArchi, jArchi or some of the plugins developed by [Hervé Jouin](https://github.com/orgs/archi-contribs/people/herve91)) you can make them part of your package and deploy them in the `plugins` folder (they won't be visible in the Plugin Manager).
+If you rely on some plugins (e.g. coArchi, jArchi or some of the plugins developed by [Hervé Jouin](https://github.com/orgs/archi-contribs/people/herve91)) you can make them part of your package and deploy them in the `dropins` folder.
 
 Plugins can come in two format:
-- Jar plugins which are simple `.jar` files ready to be dropped into the `plugin` folder
-- The official distribution format is based on `.archiplugin` files which are meant to be installed through the Plugin Manager. They can't simply be dropped into the `plugin` folder but have to be unpacked before. To do so, simple replace the `.archiplugin` extension by `.zip`, extract the content and remove the `archi-plugin` file.
+- Jar plugins which are simple `.jar` files ready to be dropped into the `dropins` folder
+- The official distribution format is based on `.archiplugin` files which are meant to be installed through the Plugins Manager. They can't simply be dropped into the `dropins` folder but have to be unpacked before. To do so, simple replace the `.archiplugin` extension by `.zip`, extract the content and remove the `archi-plugin` file.
 
-To include plugins into your package, simply drop the `.jar` files into `ROOT\PKGNAME\plugins`.
+To include plug-ins into your package, simply drop the `.jar` files into `ROOT\PKGNAME\dropins`.
 
 
 ### Change default configuration
