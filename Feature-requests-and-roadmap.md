@@ -1,4 +1,4 @@
-_The goal of this section is to collecte as many feature requests as possible and group them into topics that make sens as a whole. Grouping them by use case could also be a potential reusable material for the ["Tips & Tricks"](http://www.archimatetool.com/res/tips) website section. The idea being to see the whole enterprise and thus focus on several workflows/use cases Architects develop around Archi._
+_The goal of this section is to collecte as many feature requests as possible and group them into topics that make sense as a whole. Grouping them by use case could also be a potential reusable material for the ["Tips & Tricks"](http://www.archimatetool.com/res/tips) website section. The idea being to see the whole enterprise and thus focus on several workflows/use cases Architects develop around Archi._
 
 _Please read the [guidelines](Feature-requests-and-roadmap-\(guidelines\)) before contributing._
 
@@ -20,7 +20,7 @@ This is the default category used when collecting information from various sourc
  * Secondly, any quantitative performance analysis of models as they are adapted will be more easily compared against performance analysis of past models, for example, if particular bottlenecks in different tagged versions are able to be compared (the Properties of the Elements can be captured n the repository at each point-in-time based on the 'tags', and these Properties could hold Response Times, Frequency of events being triggered, etc.). See [this post on LinkedIn](http://www.linkedin.com/groups/Is-there-anyone-who-uses-50758.S.5831485904207773699)
 
 #### Miscellaneous UI enhancements
-_This has to be sorted/splitted_
+_This has to be sorted/split_
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
@@ -35,14 +35,14 @@ _This has to be sorted/splitted_
  * Controlled manipulations: merge and split operations, type change - so I can change the type of an object, merge two objects, make two connected objects from one... This includes promotion of objects from the Sketch views and Canvases. And why not use model objects in Sketch Views and Canvases.
  * Present all relations in navigators and magic connector without regard to direction (so I stand on one object and choose either "uses" or "used by", or similar).
  * Copy views between one model to another model
- * Merging two elements together (to remove duplicates elements eg)
+ * Merging two elements together (to remove duplicates elements e.g.)
  * Find items / relationships / models with property values
  * The searchbar should search into properties keys **and** values
  * Add left and right scroll to SHIFT-MOUSEWHEEL-DOWN and SHIFT-MOUSEWHEEL-UP respectively.  This is common to Visio, Adobe and other tools.
 
 
 #### Reporting
-* This section is further worked out in: [[Generate Delivarbles (Reporting) Requirements|Generate Delivarbles (Reporting) Requirements]] 
+* This section is further worked out in: [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]] 
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
@@ -65,7 +65,7 @@ _This has to be sorted/splitted_
  * [Heatmaps](http://sourceforge.net/p/archimate/feature-requests/88/)
  * CMDB synchronization.
  * Scripts in read only mode. This would be mainly for extraction/reporting purposes, offering a similar feature as what BIZZdesign Architect include. No issues with undo/redo stack so can be seen as a potential Archi feature or plugin. If GroovyConsole doesn't integrate well with eclipse, a simple UI can be created.
- * Scripts in update mode. This would be mainly for model maniulation purposes. Undo/redo stack could be an issue, so this could be (at least at the begining) a companion tool, but not integrated into Archi itself. In this case, GroovyConsole UI is  perfect so we just have to focus on EMF integration through [Beans](http://groovy.codehaus.org/Using+the+Eclipse+Modeling+Framework+\(EMF\)) and/or [EMF Builder](http://dinkla.net/en/programming/groovy-emf.html).
+ * Scripts in update mode. This would be mainly for model manipulation purposes. Undo/redo stack could be an issue, so this could be (at least at the beginning) a companion tool, but not integrated into Archi itself. In this case, GroovyConsole UI is  perfect so we just have to focus on EMF integration through [Beans](http://groovy.codehaus.org/Using+the+Eclipse+Modeling+Framework+\(EMF\)) and/or [EMF Builder](http://dinkla.net/en/programming/groovy-emf.html).
  * A tool for content analysis so that the result could create a color view or text view for instance : What are the application components used by this process ? what processes are impacted by a device failure ? This kind of query should be possible with any element of the base ARCHI.
 * **Description:** After some research, it seams that groovy is a good candidate (can be used as a standalone script engine) and a cool way of doing it is through an embedded groovy console. This would allow us to work on EMF model with the help of EMF Builder and thus access all elements and properties without (to many) issues.
 
@@ -99,15 +99,15 @@ _This has to be sorted/splitted_
 * **Rationale:** 
 * **Use cases:** 
 * **Description:**
- * Use real archimate figures. This would make image export more attractive.
- * Filter element types through archimate viewpoints. On rich models, the Visualizer output gets clutter. Been able to apply dynamic viewpoint would allow to focus on context dependent needs.
+ * Use real ArchiMate figures. This would make image export more attractive.
+ * Filter element types through ArchiMate viewpoints. On rich models, the Visualizer output gets clutter. Been able to apply dynamic viewpoint would allow to focus on context dependent needs.
  * Group elements on subgraphs based on architecture layers and use a Tree Layout Algorithm. This would allow to create a layered view.
  * With all these enhancements, we could create a new concept: the "virtual view". A "virtual view" could be seen as a saved Visualizer context (selected object, rendering configuration). Of course the rendering would never be as good as a manually created view, but this could help managing big models.
 
 #### Matrices
 * **Rationale:** 
 * **Use cases:** 
-* **Description:** A customizable tabular view that can display selected propetries and relations between one or two types of elements. "For all Requirements, show me the content of property Name and property X",  "For all Business Functions and all Actors, show me for which combinations a Assignment Relations excist".
+* **Description:** A customizable tabular view that can display selected properties and relations between one or two types of elements. "For all Requirements, show me the content of property Name and property X",  "For all Business Functions and all Actors, show me for which combinations a Assignment Relations exist".
 The tabular view could be editable to allow for each update of properties across many elements, or deletion of unwanted properties. The tabular view could be exportable as a rtf document.
 
 #### Custom/Property based Viewpoint
