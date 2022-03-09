@@ -1,7 +1,7 @@
 ## What is a pre-packaged version of Archi and in which cases should it be used?
 A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone).
 
-Reports templates and scripts can optionnaly be included in a package, which is one step less for end users.
+Reports templates and scripts can optionnaly be included in a package, which is one less step for end users.
 
 In addition, some simple configuration tricks allow different versions of Archi to be installed at the same time, making it easier to migrate from one version to another (user can use both versions depending on their constraints).
 
@@ -15,8 +15,8 @@ The "Portable Zip" version that you can find on the [download page](https://www.
 
 
 ## When is a pre-packaged version of Archi needed?
-- As soon as Archi is used by one (or more) teams and some specific configuration is needed.
-- As soon as you company decide to distribute Archi through official channels.
+- As soon as Archi is used by one (or more) team and some specific configuration is needed.
+- As soon as your company decides to distribute Archi through its official (internal) channels.
 
 
 ## What you will get
