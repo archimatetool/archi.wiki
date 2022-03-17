@@ -29,7 +29,7 @@ You might want to set up your Eclipse installation with more Eclipse plug-ins. S
 You can add these plug-ins from within Eclipse itself:
 
 1. Choose Help-->Install New Software... to invoke the wizard
-2. In the "Work with" combo box select `2019-09 - http://download.eclipse.org/releases/2019-09`
+2. In the "Work with" combo box select `2022-03 - https://download.eclipse.org/releases/2022-03`
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
 ![2019-09](https://user-images.githubusercontent.com/600504/65391683-e7162600-dd63-11e9-9594-e3213f01e841.png)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
