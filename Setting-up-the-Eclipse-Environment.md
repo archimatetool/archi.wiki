@@ -5,11 +5,11 @@ Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_P
 Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but we recommend <a href="https://adoptopenjdk.net/" target="_blank">AdoptOpenJDK</a>. Make sure you choose the right version for your platform and that you choose JDK 11. Archi does not yet support JDK 12 and greater.
 
 ## Download Eclipse
-Download the Eclipse IDE version 4.22 (December 2021) from <a href="https://www.eclipse.org/downloads/packages/release/2021-12/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+Download the Eclipse IDE version 4.23 (March 2022) from <a href="https://www.eclipse.org/downloads/packages/release/2022-03/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
 To be honest, the variety of packages available is confusing for a beginner. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
-Note - I find that the Eclipse packages are not really suited to my needs. I use the Eclipse SDK and manually add Git integration as described below.
+Note - I find that the Eclipse packages are not really suited to my needs. I use the Eclipse SDK (https://download.eclipse.org/eclipse/downloads/) and manually add Git integration as described below.
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
