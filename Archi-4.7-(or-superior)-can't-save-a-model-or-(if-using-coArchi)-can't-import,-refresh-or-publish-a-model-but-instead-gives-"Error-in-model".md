@@ -31,7 +31,7 @@ So we need to do the following steps to resolve this problem:
 
 If this issue happened during a refresh or a publication, it might be easier to just restore the model from the commit which was the latest on the server, just before your action. If this is not possible, then:
 * Make a backup of Archi Model (just in case).
-* Open the model on a machine running Archi 4.6 and jArchi
+* Close Archi and start it from command line adding the `-noModelCheck` option
 * Use a script to identify what is wrong (faulty relationships) with the model.
 * Document the model so we know how how to recreate the faulty relationships once they have been removed.
 * Run the script again, but this time use it to remove the faulty relationships.
@@ -43,7 +43,7 @@ If this issue happened during a refresh or a publication, it might be easier to 
 
 As always when trying to fix a problem, don't make it worse, so start by making sure you take a copy / backup of your Archi model.
 
-Next on a machine that has Archi 4.6 and the jArchi script plugin open the offending model.
+Close Archi and start it again, but from command line adding the `-noModelCheck` option.
 
 You now need to use a simple jArchi script that can identify what is wrong with the model and also remove the offending relationships from the model. Below is an example script provided by Jean-Baptiste Sarrodie that I used:
 
