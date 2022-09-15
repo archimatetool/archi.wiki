@@ -1,15 +1,15 @@
 ## Eclipse Environment
 Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_Platform" target="_blank">Eclipse Rich Client Platform</a> (RCP) and is also developed using the <a href="http://www.vogella.de/articles/Eclipse/article.html" target="_blank">Eclipse Integrated Development Environment</a> (IDE). This section deals with setting up the Eclipse IDE ready for development.
 
-## Make sure you have the correct Java JDK installed
-Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but we recommend <a href="https://adoptopenjdk.net/" target="_blank">AdoptOpenJDK</a>. Make sure you choose the right version for your platform and that you choose JDK 11. Archi does not yet support JDK 12 and greater.
+## Make sure you have a Java JDK 11 installed
+Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but Archi is targeted at JDK 11.
 
 ## Download Eclipse
-Download the Eclipse IDE version 4.23 (March 2022) from <a href="https://www.eclipse.org/downloads/packages/release/2022-03/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+Download the Eclipse IDE version 4.25 (September 2022) from <a href="https://www.eclipse.org/downloads/packages/release/2022-09/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
-To be honest, the variety of packages available is confusing for a beginner. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
+The variety of Eclipse packages available can be confusing. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
-Note - I find that the Eclipse packages are not really suited to my needs. I use the Eclipse SDK (https://download.eclipse.org/eclipse/downloads/) and manually add Git integration as described below.
+I find that the Eclipse packages linked above are not really suited to my needs. I use the basic Eclipse SDK (https://download.eclipse.org/eclipse/downloads/) and manually add Git integration as described below.
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
@@ -21,7 +21,7 @@ Note - I find that the Eclipse packages are not really suited to my needs. I use
 > Important!
 > Ensure that you set Eclipse to use the JDK installed on your system, otherwise you won't be able to debug Java code. Set this up in Preferences, Java, Installed JREs and add the JDK.
 > 
-> **Note - Archi does not currently support Java 12.**
+> **Note - Archi is targeted for JDK 11.**
 
 ## Adding additional plug-ins
 You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git integration. If this is the case you can add more plug-ins to your Eclipse IDE.
