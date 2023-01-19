@@ -21,7 +21,7 @@ I find that the Eclipse packages linked above are not really suited to my needs.
 > Important!
 > Ensure that you set Eclipse to use the JDK installed on your system, otherwise you won't be able to debug Java code. Set this up in Preferences, Java, Installed JREs and add the JDK.
 > 
-> **Note - Archi is targeted for JDK 11.**
+> **Note - Archi is targeted for JDK 17.**
 
 ## Adding additional plug-ins
 You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git integration. If this is the case you can add more plug-ins to your Eclipse IDE.
