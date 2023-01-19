@@ -5,7 +5,7 @@ Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_P
 Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but Archi is targeted at JDK 17.
 
 ## Download Eclipse
-Download the Eclipse IDE version 4.25 (September 2022) from <a href="https://www.eclipse.org/downloads/packages/release/2022-09/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+Download the Eclipse IDE version 4.26 (December 2022) from <a href="https://www.eclipse.org/downloads/packages/release/2022-12/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
 The variety of Eclipse packages available can be confusing. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
