@@ -6,17 +6,18 @@
 | `${documentation}` | Documentation |
 | `${content}` | Text content of a Note |
 | `${type}` | Type of object |
-| `${specialization}` (Since 4.9) | Specialization of object |
+| `${specialization}` | Specialization of object |
 | `${viewpoint}` | Viewpoint name (applies to folders and diagram objects in ArchiMate Views) |
 | `${strength}` | Applies only to ArchiMate Influence connections and displays its Strength, if set |
+| `${accessType}` (Since 5.0) | Applies only to ArchiMate Access connections and displays its type, if set |
 | `${property:key}` | Display the value of the Property whose key is "key"|
 | `${properties}` | Display all Property key/values in a list like "key: value" |
 | `${propertiesvalues}` | Display all Properties' values in a list |
 | `${properties:separator:key}` | Display the values of all instances of the given Property having "key" as key, concatenated using "separator" as separator |
 | `${wordwrap:count:expression}` | Break (wrap) the given text in `expression` every `count` characters. For example - `${wordwrap:12:${documentation}}` |
-| `${if:condition:display_value}` (Since 4.9) | Conditional display of a value. If the condition evaluates to not empty then display `display_value` else display nothing
+| `${if:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display `display_value` else display nothing
 | `${if:condition:display_value1:display_value2}` (Since 4.9) | Conditional display of first value else second value. If the condition evaluates to not empty then display `display_value1` else display `display_value1`
-| `${nvl:condition:display_value}` (Since 4.9) | Conditional display of a value. If the condition evaluates to not empty then display its value, else display `display_value`
+| `${nvl:condition:display_value}` | Conditional display of a value. If the condition evaluates to not empty then display its value, else display `display_value`
 
 
 ## Reference Prefixes
