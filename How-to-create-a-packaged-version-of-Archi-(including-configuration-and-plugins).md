@@ -1,7 +1,7 @@
 ## What is a pre-packaged version of Archi and in which cases should it be used?
 A pre-packaged version of Archi is a package that doesn't require admin-right to be installed or used, already comes with some addtional plugins, and is pre-configured with chosen company defaults (grid size, default icons, defaults fonts and colors...) which is very often needed when team's members collaborate (otherwise each user should follow a written procedure to configure its local Archi install, which is long and error prone).
 
-Reports templates and scripts can optionnaly be included in a package, which is one less step for end users.
+Reports templates and scripts can optionally be included in a package, which is one less step for end users.
 
 In addition, some simple configuration tricks allow different versions of Archi to be installed at the same time, making it easier to migrate from one version to another (user can use both versions depending on their constraints).
 
@@ -26,14 +26,15 @@ Assuming you've selected `C:\ArchiMate` as the target folder, you'll end up with
 ````
 C:\ArchiMate\
 |
-|--- Archi-4.x.x\
+|--- Archi\
 |    |--- configuration\
 |    |--- docs\
 |    |--- features\
 |    |--- jre\
+|    |--- p2\
 |    |--- plugins\
+|    |--- Archi.exe
 |    |--- [...]
-|    `--- Archi.exe
 .
 .
 ````
@@ -51,13 +52,13 @@ Here is the main flow of operations:
 1. [Build the package](#build-the-package)
 1. [Test the package](#test-the-package)
 
-_**Note:** what follows uses some features which have been added with the version 4.5 of Archi, so it is assumed that you create a package for a recent version of Archi._
+_**Note:** what follows is based on Archi 5._
 
 
 ### Setup your workspace
 In the following I will assume that everything is done under a "root" folder named `ROOT`.
 
-Define a package name that will reflect the version of Archi which is being used. For example `Archi-4.6.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-4.6.0 - coArchi+jArchi`. From now on, I'll use `PKGNAME` to refer to the choosen package name.
+Define a package name that will reflect the version of Archi which is being used. For example `Archi-5.0.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-5.0.0 - coArchi+jArchi`. From now on, I'll use `PKGNAME` to refer to the chosen package name.
 
 Under `ROOT`, create an empty folder named after `PKGNAME`.
 
@@ -77,8 +78,8 @@ ROOT\
 |    |--- jre\
 |    |--- p2\
 |    |--- plugins\
+|    |--- Archi.exe
 |    |--- [...]
-|    `--- Archi.exe
 ````
 
 _**Note:** Remember that `ROOT`and `PKGNAME` are not actual folder names, but instead refer to the folder names you choose previously._
@@ -98,7 +99,7 @@ I usually create one named `addons` containing the following tools:
 ### Use another JVM
 _This step is optional_
 
-In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM.
+In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM. This has to be at least Java 17.
 
 I (JB Sarrodie) have personaly tested the [OpenJ9](https://www.eclipse.org/openj9/) based JVM built by AdoptOpenJDK for more than 6 months. OpenJ9 is supposed to use less memory than other JVM, which might be useful when working on large models with Archi, but the way it manages memory can lead to some issues with jArchi scripts that are memory intensive (for example scripts loading CSV data into memory using [Papa Parse library](https://www.papaparse.com/). So I recommend to stick with default (HotSpot) JVM.
 
@@ -193,7 +194,7 @@ org.eclipse.gef/org.eclipse.gef.psize=191
 org.opengroup.archimate.xmlexchange/ExportXMLExchangeLanguage=en
 ````
 
-Then keep only the lines matching a configuration item which makes sens for you.
+Then keep only the lines matching a configuration item which makes sense for you.
 
 If you want you can [customize the "Check for Updates..." feature](https://github.com/archimatetool/archi/issues/438#issuecomment-460592897):
 - add `com.archimatetool.editor/updateURL=` and `com.archimatetool.editor/downloadURL=` (empty values) to disable the feature
@@ -207,18 +208,27 @@ com.archimatetool.script/scriptEditor=.\\addons\\Notepad2\\Notepad2.exe
 Save the resulting content in `ROOT\PKGNAME\custom_defaults.prefs`.
 
 And then edit `ROOT\PKGNAME\Archi.ini` to make Archi use this as default when running the first time:
+
 <pre>
--clean
+-startup
+plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+--launcher.library
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+-cleanConfig
 --launcher.defaultAction
 openFile
 <b>-pluginCustomization
 custom_defaults.prefs</b>
+-eclipse.keyring
+@user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=1.8
--Dosgi.instance.area=@user.home/AppData/Roaming/Archi4
--Dosgi.configuration.area=@user.home/AppData/Roaming/Archi4/.config
--Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi4/dropins
+-Dosgi.requiredJavaVersion=17
+-Declipse.p2.data.area=@config.dir/p2
+-Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
+-Dosgi.instance.area=@user.home/AppData/Roaming/Archi
+-Dosgi.configuration.area=@user.home/AppData/Roaming/Archi/config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi/dropins
 </pre>
 
 At this stage, you can further customize `Archi.ini` file:
@@ -227,41 +237,57 @@ At this stage, you can further customize `Archi.ini` file:
 you can set an alternate splash screen by creating a `ROOT\PKGNAME\custom_splash.bmp` image (use `ROOT\PKGNAME\plugin\com.archimatetool.editor_x.y.z.timestamp\splash.bmp` as a template and don't change its size of format) and reference it like that:
 
 <pre>
--clean
+-startup
+plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+--launcher.library
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+-cleanConfig
 --launcher.defaultAction
 openFile
 <b>-showSplash
 custom_splash.bmp</b>
 -pluginCustomization
 custom_defaults.prefs
+-eclipse.keyring
+@user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=1.8
--Dosgi.instance.area=@user.home/AppData/Roaming/Archi4
--Dosgi.configuration.area=@user.home/AppData/Roaming/Archi4/.config
--Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi4/dropins
+-Dosgi.requiredJavaVersion=17
+-Declipse.p2.data.area=@config.dir/p2
+-Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
+-Dosgi.instance.area=@user.home/AppData/Roaming/Archi
+-Dosgi.configuration.area=@user.home/AppData/Roaming/Archi/config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/AppData/Roaming/Archi/dropins
 </pre>
 
-#### Custom path for `Archi4` user profile folder
-By default Archi stores all user configuration and files (report templates, scripts...) in an `Archi4` folder located into the `AppData/Roaming/` subfolder of Windows user profile folder (usually `C:\Users\`_`user_id`_) which makes it difficult for users to find it (`AppData` is a hidden folder).
+### Custom path for `Archi` user data folder
+By default Archi stores all user configuration files (Archi plug-ins, config, .metadata folder) in an `Archi` folder located in the `AppData/Roaming/` subfolder of the Windows user profile folder (usually `C:\Users\`_`user_id`_) which makes it difficult for users to find it (`AppData` is a hidden folder).
 
-If you plan to use the jArchi scripting plugin, then you might want to make `Archi4` a direct subfolder of Windows user profile folder:
+You might want to make `Archi` a direct subfolder of the Windows user profile folder:
 
 <pre>
--clean
+-startup
+plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+--launcher.library
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+-cleanConfig
 --launcher.defaultAction
 openFile
--showSplash
-custom_splash.bmp
--pluginCustomization
-custom_defaults.prefs
+-eclipse.keyring
+@user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=1.8
-<b>-Dosgi.instance.area=@user.home/Archi4
--Dosgi.configuration.area=@user.home/Archi4/.config
--Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/Archi4/dropins</b>
+-Dosgi.requiredJavaVersion=17
+-Declipse.p2.data.area=@config.dir/p2
+-Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
+<b>-Dosgi.instance.area=@user.home/Archi
+-Dosgi.configuration.area=@user.home/Archi/config
+-Dorg.eclipse.equinox.p2.reconciler.dropins.directory=%user.home%/Archi/dropins</b>
 </pre>
+
+Note that Archi stores all user data (jArchi scripts, Jasper report templates, coArchi repositories) in a `C:\Users\`_`user_id`_`\Documents\Archi` folder so you may not need to change this.
+
+Please see the [wiki](https://github.com/archimatetool/archi/wiki/The-Archi.ini-file) for more on editing the Archi.ini file.
 
 ### Use custom certificates
 _This step is optional_
@@ -287,4 +313,4 @@ Use '7z' as archive format and select option to create an "SFX archive" (SelF eX
 Congratulation, you now have a packaged version of Archi.
 
 ### Test the package
-Backup any existing content you have in your `Archi4` folder and remove it. Then run your package executable, select a target folder to unzip it. Once uncompressed, go to the newly created folder and run `Archi.exe` from here. You see Archi starts and use your default configuration. In case of issues, double check this procedure and try again. If this still fails, don't hesitate to open a thread on [Archi's forum](http://forum.archimatetool.com).
+Backup any existing content you have in your `Archi` folder and remove it. Then run your package executable, select a target folder to unzip it. Once uncompressed, go to the newly created folder and run `Archi.exe` from here. You see Archi starts and use your default configuration. In case of issues, double check this procedure and try again. If this still fails, don't hesitate to open a thread on [Archi's forum](http://forum.archimatetool.com).
