@@ -117,9 +117,9 @@ Note:
 The default "dropins" folder is located in the following places:
 
 ```
-Windows: %user.home%/AppData/Roaming/Archi4/dropins
-Mac: %user.home%/Library/Application Support/Archi4/dropins
-Linux: %user.home%/.archi4/dropins
+Windows: %user.home%/AppData/Roaming/Archi/dropins
+Mac: %user.home%/Library/Application Support/Archi/dropins
+Linux: %user.home%/.archi/dropins
 
 ("%user.home%" denotes your home directory.)
 ```
