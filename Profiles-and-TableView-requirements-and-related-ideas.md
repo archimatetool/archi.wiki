@@ -1,45 +1,56 @@
-## Profiles
+# Profiles
 
-As per ArchiMate specifications, a profile is a named group of properties that can be defined and use (applied) on concepts.
+## Context
+The projet [ArchiMate language customization (specialization and custom notation)](https://github.com/archimatetool/archi/projects/6) has been launched in 2021 to support language customization [as described in the specification](https://pubs.opengroup.org/architecture/archimate3-doc/chap15.html#_Toc10045464). Its progress has been tracked in a [dedicated wiki page](https://github.com/archimatetool/archi/wiki/%22ArchiMate-language-customization%22-Project) and even though most of the requirements have been implemented, a last one remains:
+- **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties. This requirement has been removed from the MVP which focused on specialization profiles only.
 
-A Profile can be empty (i.e. it has a name but contains no properties).
+## Requirements
 
-A Profile can be generic (i.e. can be deployed onto any type of concept) or specific (i.e can be deployed only on a specific type of concept).
+### Core features
+- [ ] A profile is a named group of properties
+  - [ ] A profile has a name
+  - [ ] A profile can be empty (i.e. it contains no properties)
+  - [ ] A profile can contains a list of properties
+  - [ ] A property can be set as mandatory
+  - [ ] A profile can (optionally) be restricted to a specific type of ArchiMate concept (element or relationship)
+- [ ] A profile can be set as a _specialization profile_ (Specialization profiles are what we simply call _specializations_ today in Archi.)...
+  - [ ] in such case the profile **must** be restricted to a specific type of ArchiMate concept
+  - [ ] An optional image can be set on a specialization profile
+- [ ] A profile can be applied/assigned on concepts
+  - [ ] The list of profiles applied/assigned to a concept must be shown somewhere on the concept Properties' View (either into the _Properties_ tab on into a new _Profile_ tab)
+  - [ ] The properties defined in the profile must be visible so that the user can set their value
+  - [ ] The model should not be saved if mandatory properties are left unset
+
+### Complementary features
+- [ ] Profile's properties can be typed using built-in/simple types (exact list of types yet to be defined, but could be inspired by the types allowed by [the ModelExchange File Format](http://www.opengroup.org/xsd/archimate/3.1/html-model/archimate3_Model.html#DataType): string, number, date, time, boolean).
+- [ ] Profile's properties can be types using custom/structured types:
+  - [ ] A structured type can be defined: it has a name and a list of (named) attributes
 
 ### Example
 One could define a "Cost" profile which contains two properties:
-- "Development Cost" (optional)
-- "Running Cost" (mandatory)
+- "One-time Cost" (optional)
+- "Running Costs" (mandatory)
 
-These two properties uses the custom type/structure "Currency" which is defined as a number (value) and a string (currency)
-
-When applied to a concept, for example a "SAP" Application Component, then the user should see these two properties somewhere and be forced to enter a value for "Running Cost".
-
-### Relation with Specialization
-A specialization is in fact nothing more than a (potentially empty) Profile. In such case it is called a Specialization Profile. A Specialization Profile is always specific (relates to a specific type of concept).
+These two properties could use the structured type "Amount" which is defined as a number (_Value_) and a string (_Currency_)
 
 ### Implementation Guidelines
-The Specializations Manager should be renamed Profile Manager and should support the following feature:
-- Allow definition of custom/structured types. A new structured type has a name (e.g. 'Cost') and a list of typed, named attributes (e.g. 'Value' as number and 'Currency' as string). Attributes types are native/simple types such as number, string, date...
-- Allow definition of Profiles, which have
-  - a name,
-  - an optional ArchiMate type,
-  - an optional 'Is Specialization' boolean attribute (if set to 'true', then the ArchiMate type becomes mandatory, and an optional image can be defined),
-  - a (potentially empty) list of properties, each of which is defined by a name, a type (which can be either native/simple type of a custom/structured type), an optional default value, and an optional 'Mandatory' boolean attribute.
 
-On each ArchiMate Element, it is still possible to set a specialization (taken from the list of profiles having the 'Is Specialization' attribute set to 'true'). In such case it also applies the Profile to the concept (see below).
+#### For core features
+The Specializations Manager should be renamed Profile Manager and should support the core features (related to profile definition) listed previously. On each ArchiMate concept, it is still possible to set a specialization (taken from the list of specialization profiles), in such case it also applies the profile to the concept.
 
-In addition, a new 'Profiles' sub tab of the Properties view should be added (ie. alongside the usual 'Main', 'Properties' and 'Annalysis' sub tabs). This could be very similar to the current 'Properties' tab and should support the following feature:
-- on the right...
-  - a '+' (add) button allows the user to apply a Profile on the concept.
-  - a 'x' (remove) button allows the user to remove a Profile from the concept.
-  - a 'cog' button allows the user to access the Profiles Manager.
-- on the left...
-  - a table shows three columns: Profile, Property Name, Property Value
-  - as soon as a Profile is applied to a concept, each of its properties is shown on this table (one row each), and the user can then enter a value for each of them. If a mandatory property is unset, then the user should not be allowed to select another concept or another UI element.
+A simple way to apply/remove/fill-in profiles could be implemented by extending the current Properties tab of the Properties View:
+- In the table, rows could be grouped by profiles (in such case the name of the group is the name of the profile) and _ad-hoc_ properties could be shown at the end. Here's a mockup:
+
+  ![image](https://github.com/archimatetool/archi/assets/5757396/d8d67067-9f88-46a5-95e9-065804ea3940)
+
+- In the vertical toolbar on the right, new buttons should be added to apply/remove profiles (when removing a profile, the associated properties are removed too)
+
+I suggest the following mechanisms to ensure mandatory properties are set:
+- When applying a profile to a concept (through the new "apply profile" button from the properties tab), make it impossible to leave the properties tab or to select another UI element if mandatory properties have not been filled in.
+- When saving a model, add a check which ensure that all mandatory properties have been filled in. This is needed because at some point it will be possible to assigned profiles through scripts (or worse, to manually edit a `.archimate` file) and in this case we won't be able to check it "in real time".
 
 ### Known challenges
-- Managing custom/structured types can be painful: how does it look like when the user enter a 'Cost' value? Maybe a small dialog appears when the user clicks somewhere into the 'Property Value' cell, and shows the list of attributes ('Value' and 'Currency')?
+**For complementary features:** Managing custom/structured types can be painful: how does it look like when the user enter a 'Cost' value? Maybe a small dialog appears when the user clicks somewhere into the 'Property Value' cell, and shows the list of attributes ('Value' and 'Currency')?
 
 
-## TableView
+# TableView
