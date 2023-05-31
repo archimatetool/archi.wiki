@@ -2,7 +2,9 @@
 
 ## Context
 The projet [ArchiMate language customization (specialization and custom notation)](https://github.com/archimatetool/archi/projects/6) has been launched in 2021 to support language customization [as described in the specification](https://pubs.opengroup.org/architecture/archimate3-doc/chap15.html#_Toc10045464). Its progress has been tracked in a [dedicated wiki page](https://github.com/archimatetool/archi/wiki/%22ArchiMate-language-customization%22-Project) and even though most of the requirements have been implemented, a last one remains:
-- **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties. This requirement has been removed from the MVP which focused on specialization profiles only.
+- **Definition of profiles.** in ArchiMate, a profile is a named set of properties that can be then _applied_ to any kind of concept. Profiles are often used to centrally manage sets of properties with a common goal. For example, one could define a "Cost" profile containing two properties "One-time Cost" and "Running Costs" and apply them to elements used to model company assets such as servers, applications, facilities... You can also see profiles as name spaces for properties.
+
+This requirement has been removed from the MVP which focused on specialization profiles only.
 
 ## Requirements
 
