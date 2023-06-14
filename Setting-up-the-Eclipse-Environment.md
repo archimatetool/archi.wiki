@@ -5,7 +5,7 @@ Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_P
 Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but Archi is targeted at JDK 17.
 
 ## Download Eclipse
-Download the Eclipse IDE version 4.27 (March 2023) from <a href="https://www.eclipse.org/downloads/packages/release/2023-03/r" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+Download the Eclipse IDE version 4.28 (June 2023) from <a href="https://www.eclipse.org/downloads/packages/release/2023-06" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
 The variety of Eclipse packages available can be confusing. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
@@ -29,7 +29,7 @@ You might want to set up your Eclipse installation with more Eclipse plug-ins. S
 You can add these plug-ins from within Eclipse itself:
 
 1. Choose Help-->Install New Software... to invoke the wizard
-2. In the "Work with" combo box select `2023-03 - https://download.eclipse.org/releases/2023-03`
+2. In the "Work with" combo box select `2023-06 - https://download.eclipse.org/releases/2023-06`
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
 ![2019-09](https://user-images.githubusercontent.com/600504/65391683-e7162600-dd63-11e9-9594-e3213f01e841.png)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
