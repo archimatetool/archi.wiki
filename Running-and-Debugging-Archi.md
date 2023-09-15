@@ -33,6 +33,8 @@ If you're launching Archi from Eclipse and have macOS set to dark mode, Archi's 
 2. In Eclipse open the "Debug Configurations..." menu item
 3. Edit the `archi.product` launch configuration (it might be named something else if you renamed it)
 4. Select the `Environment` tab in the dialog
-5. Add a new entry with the variable name as `CFProcessPath` and the value as ``
+5. Add a new entry with the variable name as `CFProcessPath` and the value as `/Applications/Arch.app/Contents` (or the path to wherever you have installed Archi)
+6. Click "Apply"
+7. Launch Archi from Eclipse
 
 For more information read [this](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540357#c1).
