@@ -24,3 +24,11 @@ Note - each time that you run Archi from the "Launch an Eclipse Application in D
 ## Other Settings
 
 To simulate 200% scaling on a non Hi-DPI monitor use the program argument `-Dswt.autoScale=200` on Windows and set the environment setting `GDK_SCALE=2` on Linux.
+
+## Run/Debug Archi on Mac in dark mode
+
+If you're launching Archi from Eclipse and have macOS set to dark mode, Archi's UI will not render properly. To fix this problem, you need to edit the Launch configuration and add an environment variable.
+
+1. 
+
+For more information read [this](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540357).
