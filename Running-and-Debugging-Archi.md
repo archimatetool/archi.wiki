@@ -27,7 +27,7 @@ To simulate 200% scaling on a non Hi-DPI monitor use the program argument `-Dswt
 
 ## Run/Debug Archi on Mac in dark mode
 
-If you're launching Archi from Eclipse and have macOS set to dark mode, Archi's UI will not render properly. This is because there is no `Info.plist` file with the setting `NSRequiresAquaSystemAppearance` set to true. To fix this problem, you need to edit the Launch configuration and add an environment variable.
+If you're launching Archi from Eclipse and have macOS set to dark mode, Archi's UI will not render properly. This is because there is no `Info.plist` file with the setting `NSRequiresAquaSystemAppearance` set to true. To fix this problem, you need make sure you have a runtime binary of Archi installed on your system and to edit the Launch configuration and add an environment variable.
 
 1. Ensure that you have a binary version of Archi installed on your system, say in the `Applications` folder.
 2. In Eclipse open the "Debug Configurations..." menu item
