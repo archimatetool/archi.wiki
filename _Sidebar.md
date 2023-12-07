@@ -4,6 +4,7 @@
   * [How to create a theme for Archi?](How-to-create-a-theme-for-Archi)
 * About using Archi or ArchiMate
   * [Label Expressions](Label-Expressions)
+  * [Add letters to elements to distinguish between layers](Add-letters-to-distinguish-between-layers)
   * [Archi Command Line Interface](Archi-Command-Line-Interface)
   * [How to create a packaged version of Archi (including configuration and plugins)](How-to-create-a-packaged-version-of-Archi-(including-configuration-and-plugins))
   * [How to create your own report for Archi](How-to-create-your-own-report-for-Archi)
