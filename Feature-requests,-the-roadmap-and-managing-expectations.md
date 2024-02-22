@@ -19,6 +19,8 @@ And so what about the roadmap? Well, there is no defined roadmap other than what
 ## But what about my feature request?
 There are several feature requests in the [Issue Tracker](https://github.com/archimatetool/archi/issues). Given the above, some of those feature requests will never be implemented, unless someone else is willing to do so and submit a pull request.
 
+If a feature request is not too onerous and would benefit the majority of Archi users (and if Phil has time for it), it may get implemented depending on workload.
+
 Have you considered that it might be possible to implement your feature request using jArchi, the scripting plug-in?
 
 Please note that replying to feature requests in the issue tracker with comments like "Any update on this?", "Our stakeholders need this feature now!" and the like will be referred to this wiki page.
