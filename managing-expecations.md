@@ -16,4 +16,8 @@ And so what about the roadmap? Well, there is no defined roadmap other than what
 - Support the Eclipse 4.31 as the foundation framework for Archi
 - jArchi features
 - Bug fixes
+- Maintenance
+
+## But what about my feature request?
+There are several feature requests in the [Issue Tracker](https://github.com/archimatetool/archi/issues). Given the above, some of those feature requests will never be implemented, unless someone else is willing to do so and submit a pull request.
 
