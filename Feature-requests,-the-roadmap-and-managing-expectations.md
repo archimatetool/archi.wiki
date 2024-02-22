@@ -1,9 +1,7 @@
 ## Background
 Archi has been in development since 2010. There are two main developers -  [Phil Beauvoir](https://www.github.com/phillipus) and [J-B Sarrodie](https://github.com/jbsarrodie). Phil does most of the actual coding and development, while J-B is product manager, Archi evangelist, contributor and advisor. J-B is also the chair of the ArchiMate Forum.
 
-Effectively this means that new features and bug fixes are implemented by Phil. Phil works on Archi, coArchi, coArchi 2, jArchi and all of the maintenance and build tasks associated with these projects. Phil works on these things mostly _every single day_. That's _one person_ maintaining all of these projects, all year round.
-
-Archi is free and open source software.
+Effectively this means that new features and bug fixes are implemented by Phil. Phil works on Archi, coArchi, coArchi 2, jArchi and all of the maintenance and build tasks associated with these projects.
 
 ## Roadmap
 A lot of time is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and bug fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. If he didn't do this Archi would not work at all.
