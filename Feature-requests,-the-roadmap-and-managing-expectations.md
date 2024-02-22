@@ -23,5 +23,4 @@ If a feature request is not too onerous and would benefit the majority of Archi 
 
 Have you considered that it might be possible to implement your feature request using jArchi, the scripting plug-in?
 
-Please note that replying to feature requests in the issue tracker with comments like "Any update on this?", "Our stakeholders need this feature now!" and the like will be referred to this wiki page.
-
+Please note that replies to feature requests in the issue tracker along the lines of "Any update on this?" or "Our stakeholders need this feature now!" will be responded to with a link to this wiki page.
