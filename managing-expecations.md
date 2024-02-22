@@ -6,3 +6,6 @@ Archi has been in development since 2010. There are two main developers -  [Phil
 Effectively this means that new features and bug fixes are implemented by Phil. Phil works on Archi, coArchi, coArchi 2, jArchi and all of the maintenance and build tasks associated with these projects. Phil works on these things effectively _every single day_. That's _one person_ maintaining all of these projects, all year round.
 
 Archi is free and open source software. Donations are welcome. Any donations go to Phil who relies on these donations as his only income.
+
+## Roadmap
+A lot of time is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and big fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. 
