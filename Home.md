@@ -27,7 +27,6 @@ Roadmap or potential new features
 * [Roadmap for Archi 2.8](Roadmap-for-Archi-2.8)
 
 Known issues
-* [Archi crashes under Linux, with a reference to libwebkit WebKitGtk](Archi-crashes-under-Linux,-with-a-reference-to-libwebkit-WebKitGtk)
 * [Archi 4.7 (or superior) can't save a model or (if using coArchi) can't import, refresh or publish a model but instead gives "Error in model"](https://github.com/archimatetool/archi/wiki/Archi-4.7-(or-superior)-can't-save-a-model-or-(if-using-coArchi)-can't-import,-refresh-or-publish-a-model-but-instead-gives-%22Error-in-model%22)
 
 Other
