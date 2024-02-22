@@ -18,6 +18,7 @@ About using Archi or ArchiMate
 * [The Archi.ini file](The-Archi.ini-file)
 
 Roadmap or potential new features
+* [[Feature requests, the roadmap and managing expectations|managing-expecations]]
 * [HTML export v3](HTML-export-v3)
 * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
 * [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]]
