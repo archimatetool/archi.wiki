@@ -8,4 +8,12 @@ Effectively this means that new features and bug fixes are implemented by Phil. 
 Archi is free and open source software. Donations are welcome. Any donations go to Phil who relies on these donations as his only income.
 
 ## Roadmap
-A lot of time is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and big fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. 
+A lot of time is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and big fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. If he didn't do this Archi would not work at all.
+
+And so what about the roadmap? Well, there is no defined roadmap other than what one person (Phil) can work on at any one time given all of the other tasks maintaining Archi. Having said that, what is Phil working on right now?
+
+- [coArchi 2](https://github.com/archimatetool/archi-modelrepository-plugin2)
+- Support the Eclipse 4.31 as the foundation framework for Archi
+- jArchi features
+- Bug fixes
+
