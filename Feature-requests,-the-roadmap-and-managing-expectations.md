@@ -21,3 +21,5 @@ There are several feature requests in the [Issue Tracker](https://github.com/arc
 
 Have you considered that it might be possible to implement your feature request using jArchi, the scripting plug-in?
 
+Please note that replying to feature requests in the issue tracker with comments like "Any update on this?", "Our stakeholders need this feature now!" and the like will be referred to this wiki page.
+
