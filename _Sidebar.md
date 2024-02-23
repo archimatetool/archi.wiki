@@ -14,7 +14,7 @@
   * [How to disable the "Check for Updates..." menu item](How-to-disable-the-"Check-for-Updates..."-menu-item)
   * [The Archi.ini File](The-Archi.ini-file)
 * Roadmap or potential new features
-  * [[Feature requests, the roadmap and managing expectations]]
+  * [Feature requests, the roadmap and managing expectations](Feature-requests-the-roadmap-and-managing-expectations)
   * [HTML export v3](HTML-export-v3)
   * [List of feature requests and potential roadmap items](Feature-requests-and-roadmap)
   * [[Generate Deliverables (Reporting) Requirements|Generate Deliverables (Reporting) Requirements]]
