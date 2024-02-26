@@ -9,7 +9,7 @@
 | `${specialization}` | Specialization of object |
 | `${viewpoint}` | Viewpoint name (applies to folders and diagram objects in ArchiMate Views) |
 | `${strength}` | Applies only to ArchiMate Influence connections and displays its Strength, if set |
-| `${accessType}` (Since 5.0) | Applies only to ArchiMate Access connections and displays its type, if set |
+| `${accessType}` | Applies only to ArchiMate Access connections and displays its type, if set |
 | `${property:key}` | Display the value of the Property whose key is "key"|
 | `${properties}` | Display all Property key/values in a list like "key: value" |
 | `${propertiesvalues}` | Display all Properties' values in a list |
