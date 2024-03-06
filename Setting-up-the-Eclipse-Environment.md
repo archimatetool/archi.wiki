@@ -5,7 +5,7 @@ Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_P
 Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but Archi is targeted at JDK 17.
 
 > [!IMPORTANT]
-> If you developing on Mac and are using macOS Sonoma or later, the latest versions of Temurin JDK 17 will result in Archi showing a blank screen when debugging Archi from Eclipse. See [here](https://github.com/eclipse-platform/eclipse.platform.swt/issues/1012). To avoid this, install Temurin JDK 17.0.9+9 ([download link](https://adoptium.net/temurin/archive/?version=17)).
+> If you developing on Mac and are using macOS Sonoma or later and a Temurin JDK, the latest versions of Temurin JDK 17 will result in Archi showing a blank screen when debugging Archi from Eclipse. See [here](https://github.com/eclipse-platform/eclipse.platform.swt/issues/1012). To avoid this, install Temurin JDK 17.0.9+9 ([download link](https://adoptium.net/temurin/archive/?version=17)) or use a JDK from a different vendor.
 
 ## Download Eclipse
 Download the Eclipse IDE version 4.30 (December 2023) from <a href="https://www.eclipse.org/downloads/packages/release/2023-12" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
