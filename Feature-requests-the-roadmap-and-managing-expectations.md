@@ -17,8 +17,10 @@ And so what about the roadmap? Well, there is no defined roadmap other than what
 ## But what about my feature request?
 There are several feature requests in the [Issue Tracker](https://github.com/archimatetool/archi/issues). Given the above, it's unlikely that some of those feature requests will be implemented, unless someone else is willing to do so and submit a pull request.
 
-If a feature request is not too onerous and would benefit the majority of Archi users (and if Phil has time for it), it may get implemented depending on workload.
+- If a feature request is not too onerous and would benefit the majority of Archi users (and if Phil has time for it), it may get implemented depending on workload.
 
-Have you considered that it might be possible to implement your feature request using jArchi, the scripting plug-in?
+- Have you considered that it might be possible to implement your feature request using jArchi, the scripting plug-in?
+
+- At the end of the day, Archi (and its plug-ins) is free and open source. This gives the user the freedom to implement the feature themselves.
 
 Please note that replies to feature requests in the issue tracker along the lines of "Any update on this?" or "Our stakeholders need this feature now!" will be responded to with a link to this wiki page.
