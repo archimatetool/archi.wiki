@@ -8,7 +8,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run a single test
   * Project: `com.archimatetool.tests`
   * Test class: `com.archimatetool.tests.AllTests`
-* Test runner: **JUnit 4**
+* Test runner: **JUnit 5**
 * Keep JUnit running after a test run when debugging: **off**
 * Run in UI thread: **off**
 
