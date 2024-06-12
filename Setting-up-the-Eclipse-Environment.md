@@ -8,11 +8,11 @@ Eclipse runs on top of Java so you need to ensure that you have installed the co
 > If you developing on Mac and are using macOS Sonoma or later and a Temurin JDK, the latest versions of Temurin JDK 17 will result in Archi showing a blank screen when debugging Archi from Eclipse. See [here](https://github.com/eclipse-platform/eclipse.platform.swt/issues/1012). To avoid this, install Temurin JDK 17.0.9+9 ([download link](https://adoptium.net/temurin/archive/?version=17)) or use a JDK from a different vendor.
 
 ## Download Eclipse
-Download the Eclipse IDE version 4.28 (June 2023) from <a href="https://www.eclipse.org/downloads/packages/release/2023-06" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
+Download the Eclipse IDE version 4.32 (June 2024) from <a href="https://www.eclipse.org/downloads/packages/release/2024-06" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development. If you choose a basic package you will have to manually install additional Eclipse plug-ins (for example, Git integration).
 
 The variety of Eclipse packages available can be confusing. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
-I find that the Eclipse packages linked above are not really suited to my needs. I use the basic Eclipse SDK (https://archive.eclipse.org/eclipse/downloads/drops4/R-4.28-202306050440/) and manually add Git integration as described below.
+I find that the Eclipse packages linked above are not really suited to my needs. I use the basic Eclipse SDK (https://download.eclipse.org/eclipse/downloads/drops4/R-4.32-202406010610/) and manually add Git integration as described below.
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
