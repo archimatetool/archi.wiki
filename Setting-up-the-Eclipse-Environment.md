@@ -1,11 +1,13 @@
 ## Eclipse Environment
 Archi is built upon the <a href="http://wiki.eclipse.org/index.php/Rich_Client_Platform" target="_blank">Eclipse Rich Client Platform</a> (RCP) and is also developed using the <a href="http://www.vogella.de/articles/Eclipse/article.html" target="_blank">Eclipse Integrated Development Environment</a> (IDE). This section deals with setting up the Eclipse IDE ready for development.
 
-## Make sure you have a Java JDK 17 installed
-Eclipse runs on top of Java so you need to ensure that you have installed the correct Java Development Kit (JDK). Which distribution you use is up to you, but Archi is targeted at JDK 17.
+## Eclipse requires a Java JDK
+Eclipse runs on top of Java so you need to ensure that you have installed a Java Development Kit (JDK). Some Eclipse distributions contain a bundled JDK so you don't need to do this.
+
+Archi itself is targeted toward JDK 17.
 
 > [!IMPORTANT]
-> If you developing on Mac and are using macOS Sonoma or later and a Temurin JDK, the latest versions of Temurin JDK 17 will result in Archi showing a blank screen when debugging Archi from Eclipse. See [here](https://github.com/eclipse-platform/eclipse.platform.swt/issues/1012). To avoid this, install Temurin JDK 17.0.9+9 ([download link](https://adoptium.net/temurin/archive/?version=17)) or use a JDK from a different vendor.
+> If you developing on Mac and are using macOS Sonoma or later and are targeting the latest version of Temurin JDK 17 (or 21), Archi will show a blank screen when debugging Archi from Eclipse. See [here](https://github.com/eclipse-platform/eclipse.platform.swt/issues/1012). To avoid this, target Archi toward Temurin JDK 17.0.9+9 ([download link](https://adoptium.net/temurin/archive/?version=17)) or use a JDK from a different vendor.
 
 ## Download Eclipse
 Download the Eclipse IDE version 4.32 (June 2024) from <a href="https://www.eclipse.org/downloads/packages/release/2024-06" target="_blank">Eclipse Downloads</a>. Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development.
