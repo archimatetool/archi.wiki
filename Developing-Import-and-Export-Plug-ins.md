@@ -21,7 +21,7 @@ The simplest way to do this is to copy and modify the `com.archimatetool.importe
 
 ![export-plug2](https://user-images.githubusercontent.com/600504/43652227-7e35f46c-973c-11e8-8094-35bed4e3a058.png)
 
-7. To test that it is working create a Launch configuration to Run Archi. See [[Running and Debugging Archi|Running-and-Debugging-Archi]] for details on how to set this up. Ensure that your plug-in is included on the list of plug-ins:
+7. To test that it is working create a Launch configuration to Run Archi. See [[Running and Debugging Archi|Running-and-Debugging-Archi]] for details on how to set this up. Select "Plug-ins selected below" in the "Launch with" dropdown list. Ensure that your plug-in is included on the list of plug-ins:
 
 ![export-plug4](https://user-images.githubusercontent.com/600504/43652292-b3329026-973c-11e8-805e-748f3445bc81.png)
 
