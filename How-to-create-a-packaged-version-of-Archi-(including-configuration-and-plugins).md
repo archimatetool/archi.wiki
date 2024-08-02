@@ -287,7 +287,7 @@ openFile
 
 Note that Archi stores all user data (jArchi scripts, Jasper report templates, coArchi repositories) in a `C:\Users\`_`user_id`_`\Documents\Archi` folder so you may not need to change this.
 
-Please see the [wiki](https://github.com/archimatetool/archi/wiki/The-Archi.ini-file) for more on editing the Archi.ini file.
+Please see [The Archi.ini file](https://github.com/archimatetool/archi/wiki/The-Archi.ini-file) for more information about editing the Archi.ini file.
 
 ### Use custom certificates
 _This step is optional_
@@ -300,17 +300,17 @@ If some of your plugins rely on SSL/TLS certificates, you have can add them to t
 
 ### Build the package
 The best way to create the package is through [7-Zip](https://www.7-zip.org/).
-_Note: screenshots are in french and should be re-created using 7-Zip EN version_
+_Note: screenshots are in French and should be re-created using 7-Zip EN version_
 
 Open 7-Zip and go the the `ROOT`folder (you can see `PKGNAME` folder):
 ![image](https://user-images.githubusercontent.com/5757396/85765304-47346100-b716-11ea-8afa-1dda53ac725c.png)
 
-Select the folder containing package content and clic on "Add" (green cross icon):
+Select the folder containing package content and click on "Add" (green cross icon):
 ![image](https://user-images.githubusercontent.com/5757396/85765690-a003f980-b716-11ea-9064-0276f6165c17.png)
 
 Use '7z' as archive format and select option to create an "SFX archive" (SelF eXtractible). Then validate.
 
-Congratulation, you now have a packaged version of Archi.
+Congratulations, you now have a packaged version of Archi.
 
 ### Test the package
-Backup any existing content you have in your `Archi` folder and remove it. Then run your package executable, select a target folder to unzip it. Once uncompressed, go to the newly created folder and run `Archi.exe` from here. You see Archi starts and use your default configuration. In case of issues, double check this procedure and try again. If this still fails, don't hesitate to open a thread on [Archi's forum](http://forum.archimatetool.com).
+Backup any existing content you have in your `Archi` folder and remove it. Then run your package executable, select a target folder to unzip it. Once uncompressed, go to the newly created folder and run `Archi.exe` from here. You see Archi starts and use your default configuration. In case of issues, double check this procedure and try again.
