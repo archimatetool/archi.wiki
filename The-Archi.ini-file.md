@@ -6,7 +6,7 @@ The Archi.ini file is located alongside the Archi.exe file on Windows, the Archi
 
 ### Settings
 
-These are some of the settings as of Archi version 5.0.1:
+These are some of the settings that might be of interest as of Archi version 5.3:
 
 #### `-cleanConfig`
 
@@ -26,7 +26,7 @@ This allows Archi to open `*.archimate` files from the desktop.
 @user.home/...
 ```
 
-The location of the secure keyring used to store  secure credentials.
+The location of the secure keyring used to store secure credentials.
 
 
 #### `-vm`
@@ -35,6 +35,14 @@ The location of the secure keyring used to store  secure credentials.
 <path>
 ```
 Location of the bundled Java Runtime.
+
+#### `-Declipse.p2.data.area`
+```
+-Declipse.p2.data.area=@config.dir/p2
+```
+
+Location of Eclipse's internal data store. It's safer not to change this.
+
 
 #### `-Ddata.location`
 ```
