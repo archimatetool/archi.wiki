@@ -26,8 +26,8 @@ I find that the Eclipse packages linked above are not really suited to my needs.
 > 
 > **Note - Archi is targeted for JDK 17.**
 
-## Adding additional plug-ins
-You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git integration. If this is the case you can add more plug-ins to your Eclipse IDE.
+## Adding additional plug-ins (manual setup)
+You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git or EMF SDK integration. If this is the case you can add more plug-ins to your Eclipse IDE.
 
 You can add these plug-ins from within Eclipse itself:
 
