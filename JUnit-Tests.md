@@ -17,7 +17,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run an application: **[No Application] - Headless Mode**
 
 ### Arguments
-* VM Arguments: Add `-Xshare:off` to suppress warning "OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended" when using Mockito
+* VM Arguments: Add `-Xshare:off -XX:+EnableDynamicAgentLoading` to suppress warnings when using Mockito
 * On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
 
 ### Plug-ins
