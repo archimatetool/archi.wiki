@@ -22,6 +22,9 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Use features from workspace if available: **on** (You must select this!!)
 * Validate Plug-ins automatically prior to launching: **off**
 
+### Arguments
+* VM Arguments: Add `-Xshare:off` to suppress warning "OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended" when using Mockito
+
 ### Configuration
 * Use default location: **on**
 * Clear the configuration area before launching: **on**
