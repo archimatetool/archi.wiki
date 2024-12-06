@@ -16,15 +16,15 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Clear: **workspace**
 * Run an application: **[No Application] - Headless Mode**
 
+### Arguments
+* VM Arguments: Add `-Xshare:off` to suppress warning "OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended" when using Mockito
+* On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
+
 ### Plug-ins
 * Launch with: **features selected below**
   * `com.archimatetool.tests.feature`
 * Use features from workspace if available: **on** (You must select this!!)
 * Validate Plug-ins automatically prior to launching: **off**
-
-### Arguments
-* VM Arguments: Add `-Xshare:off` to suppress warning "OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended" when using Mockito
-* On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
 
 ### Configuration
 * Use default location: **on**
