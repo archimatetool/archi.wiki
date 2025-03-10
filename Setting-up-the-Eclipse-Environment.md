@@ -4,7 +4,7 @@ Archi is built upon the [Eclipse Rich Client Platform](http://wiki.eclipse.org/i
 ## Eclipse requires a Java JDK
 Eclipse runs on top of Java so you need to ensure that you have installed a Java Development Kit (JDK). Some Eclipse distributions contain a bundled JDK so you don't need to do this.
 
-Archi itself is targeted toward JDK 17.
+Archi itself is targeted toward JDK 21.
 
 ## Download Eclipse
 Download the Eclipse IDE from [Eclipse Downloads](https://www.eclipse.org/downloads/packages/). Ensure that you download a package that is correct for your OS and includes the Git client and support for Eclipse plug-in and RCP (Rich Client Platform) development.
