@@ -17,7 +17,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run an application: **[No Application] - Headless Mode**
 
 ### Arguments
-* VM Arguments: Add `-Xshare:off -XX:+EnableDynamicAgentLoading` to suppress warnings when using Mockito
+* VM Arguments: Add `-Xshare:off -XX:+EnableDynamicAgentLoading` to suppress warnings when using Mockito (see [this](https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3))
 * On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
 
 ### Plug-ins
