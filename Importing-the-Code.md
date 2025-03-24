@@ -7,6 +7,8 @@ The Archi code is stored in a <a href="http://en.wikipedia.org/wiki/Git_%28softw
 The (read-only) URI for the Archi Git repository is:
 <a href="https://github.com/archimatetool/archi">https://github.com/archimatetool/archi.git</a>
 
+The easiest way to import the code is using Git as explained below. If you have EGit installed in Eclipse you can use that method.
+
 ## Importing the code with Git
 
 1. From the command line in an empty folder type `git clone https://github.com/archimatetool/archi.git`
