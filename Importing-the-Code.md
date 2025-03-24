@@ -13,7 +13,7 @@ The (read-only) URI for the Archi Git repository is:
 2. In Eclipse choose "File -> Import... -> General -> Existing Projects into Workspace"
 3. Choose the folder that you cloned into and then select all of the Archi projects to import into the workspace
 
-You're not done yet! You'll see that the various projects have red crosses on them. We need to fix that in the next stage.
+You're not done yet! You'll see that the various projects have red crosses on them. We need to fix that in the [next stage](https://github.com/archimatetool/archi/wiki/Running-and-Debugging-Archi).
 
 ## Importing the code with the inbuilt EGit in Eclipse
 
