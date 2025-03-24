@@ -10,6 +10,10 @@ To set up the target platform:
 2. In the editor, at the top-right, click **"Set as Active Target Platform"**. NOTE - in some cases this may read **"Reload Target Platform"**
 3. Now let Eclipse download all the required dependencies. This might take a while, so be patient! Progress can be seen in the lower right part of the status bar.
 
+### Warnings in Eclipse
+
+You may see some warning in Eclipse's "Problems" view. Usually these are to do with serialVersionUID, NLS, or other minor compilation issues. You can ignore these warnings or set these in Eclipse's Preferences to "Ignore" rather than "Warning".
+
 ## Running Archi from Eclipse
 
 Once you have set up the target platform you can now run and debug Archi from within Eclipse.
