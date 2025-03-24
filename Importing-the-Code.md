@@ -7,6 +7,14 @@ The Archi code is stored in a <a href="http://en.wikipedia.org/wiki/Git_%28softw
 The (read-only) URI for the Archi Git repository is:
 <a href="https://github.com/archimatetool/archi">https://github.com/archimatetool/archi.git</a>
 
+## Importing the code with Git
+
+1. From the command line in an empty folder type `git clone https://github.com/archimatetool/archi.git`
+2. In Eclipse choose "File -> Import... -> General -> Existing Projects into Workspace"
+3. Choose the folder that you cloned into and then select all of the Archi projects to import into the workspace
+
+You're not done yet! You'll see that the various projects have red crosses on them. We need to fix that in the next stage.
+
 ## Importing the code with the inbuilt EGit in Eclipse
 
 1. From within Eclipse choose "File -> Import..."
