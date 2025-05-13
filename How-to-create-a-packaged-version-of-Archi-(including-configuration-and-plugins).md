@@ -52,13 +52,13 @@ Here is the main flow of operations:
 1. [Build the package](#build-the-package)
 1. [Test the package](#test-the-package)
 
-_**Note:** what follows is based on Archi 5._
+_**Note:** what follows is based on Archi 5.6_
 
 
 ### Setup your workspace
 In the following I will assume that everything is done under a "root" folder named `ROOT`.
 
-Define a package name that will reflect the version of Archi which is being used. For example `Archi-5.0.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-5.0.0 - coArchi+jArchi`. From now on, I'll use `PKGNAME` to refer to the chosen package name.
+Define a package name that will reflect the version of Archi which is being used. For example `Archi-5.6.0`. If you plan to add some plugins, you can also add their name: e.g. if you plan to add coArchi and jArchi, the package name could be `Archi-5.6.0 - coArchi+jArchi`. From now on, I'll use `PKGNAME` to refer to the chosen package name.
 
 Under `ROOT`, create an empty folder named after `PKGNAME`.
 
@@ -211,18 +211,18 @@ And then edit `ROOT\PKGNAME\Archi.ini` to make Archi use this as default when ru
 
 <pre>
 -startup
-plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+plugins/org.eclipse.equinox.launcher_1.6.800.v20240513-1750.jar
 --launcher.library
-plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1000.v20240507-1834
 -cleanConfig
 --launcher.defaultAction
 openFile
 <b>-pluginCustomization
-custom_defaults.prefs</b>
+path_to/custom_defaults.prefs</b>
 -eclipse.keyring
 @user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=17
+-Dosgi.requiredJavaVersion=21
 -Declipse.p2.data.area=@config.dir/p2
 -Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
@@ -238,20 +238,20 @@ you can set an alternate splash screen by creating a `ROOT\PKGNAME\custom_splash
 
 <pre>
 -startup
-plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+plugins/org.eclipse.equinox.launcher_1.6.800.v20240513-1750.jar
 --launcher.library
-plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1000.v20240507-1834
 -cleanConfig
 --launcher.defaultAction
 openFile
 <b>-showSplash
-custom_splash.bmp</b>
+path_to/custom_splash.bmp</b>
 -pluginCustomization
-custom_defaults.prefs
+path_to/custom_defaults.prefs
 -eclipse.keyring
 @user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=17
+-Dosgi.requiredJavaVersion=21
 -Declipse.p2.data.area=@config.dir/p2
 -Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
@@ -267,16 +267,16 @@ You might want to make `Archi` a direct subfolder of the Windows user profile fo
 
 <pre>
 -startup
-plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar
+plugins/org.eclipse.equinox.launcher_1.6.800.v20240513-1750.jar
 --launcher.library
-plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.700.v20221108-1024
+plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1000.v20240507-1834
 -cleanConfig
 --launcher.defaultAction
 openFile
 -eclipse.keyring
 @user.home/AppData/Roaming/Archi/secure_storage
 -vmargs
--Dosgi.requiredJavaVersion=17
+-Dosgi.requiredJavaVersion=21
 -Declipse.p2.data.area=@config.dir/p2
 -Ddata.location=@user.home/Documents/Archi
 --add-modules=ALL-SYSTEM
