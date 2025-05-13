@@ -99,9 +99,9 @@ I usually create one named `addons` containing the following tools:
 ### Use another JVM
 _This step is optional_
 
-In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM. This has to be at least Java 17.
+In some situation, you might want to use a different JVM than the one provided by default with Archi (which comes with the free, HotSpot based, JVM built by [AdoptOpenjJDK](https://adoptopenjdk.net/)). In such case, remove the `ROOT\PKGNAME\jre` folder and replace it with the one from your chosen JVM. This has to be at least Java 21.
 
-I (JB Sarrodie) have personaly tested the [OpenJ9](https://www.eclipse.org/openj9/) based JVM built by AdoptOpenJDK for more than 6 months. OpenJ9 is supposed to use less memory than other JVM, which might be useful when working on large models with Archi, but the way it manages memory can lead to some issues with jArchi scripts that are memory intensive (for example scripts loading CSV data into memory using [Papa Parse library](https://www.papaparse.com/). So I recommend to stick with default (HotSpot) JVM.
+
 
 
 ### Add plugins
