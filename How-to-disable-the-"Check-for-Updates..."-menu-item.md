@@ -14,6 +14,8 @@ On Linux:
 
 `<user_home>/.archi/.metadata/.plugins/org.eclipse.core.runtime/.settings/com.archimatetool.editor.prefs`
 
+If this file does not exist, create it.
+
 Ensure Archi is not running and edit this file by adding this line:
 
 `updateURL=`
