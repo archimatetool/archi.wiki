@@ -2,7 +2,7 @@
 
 This is an explanation of the entries in the `Archi.ini` file that is used by Archi for various settings.
 
-The Archi.ini file is located alongside the Archi.exe file on Windows, the Archi executable on Linux, and in `Archi.app/Contents/Eclipse/` on Mac.
+The Archi.ini file is located alongside the Archi.exe file on Windows, the Archi executable on Linux, and in `Archi.app/Contents/Eclipse/` on Mac. Note - you may have to enable file name extensions to see the full name `Archi.ini`.
 
 ### Settings
 
