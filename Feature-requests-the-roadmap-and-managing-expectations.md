@@ -1,10 +1,10 @@
 ## Background
 Archi has been in development since 2010. There are two main developers -  [Phil Beauvoir](https://www.github.com/phillipus) and [J-B Sarrodie](https://github.com/jbsarrodie). Phil does most of the actual coding and development, while J-B is product manager, Archi evangelist, contributor and advisor. J-B is also the chair of the ArchiMate Forum.
 
-Effectively this means that new features and bug fixes are implemented by Phil. Phil works on Archi, coArchi, coArchi 2, jArchi and all of the maintenance and build tasks associated with these projects.
+Effectively this means that new features and bug fixes are implemented by **one person**. _For free._ Phil works on Archi, coArchi, coArchi 2, jArchi and all of the maintenance and build tasks associated with these projects.
 
 ## Roadmap
-A lot of time is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and bug fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. If he didn't do this Archi would not work at all.
+A _lot_ of effort is spent on maintenance tasks to do with build and release engineering, support, forum maintenance, bug fixing and so on. It might be surprising but that takes a lot of time. Archi is built on the Eclipse platform which itself requires a lot of maintenance and bug fixing from end users and developers. Phil is an Eclipse committer and he spends a lot of time reporting and fixing Eclipse issues. If he didn't do this Archi would not work at all.
 
 And so what about the roadmap? Well, there is no defined roadmap other than what one person (Phil) can work on at any one time given all of the other tasks maintaining Archi. Having said that, what is Phil working on right now?
 
@@ -29,3 +29,6 @@ Please note that replies to feature requests in the issue tracker along the line
 This is a common tactic to try and get a feature implemented (usually with a qualifying sentence along the lines of "this would be a great enhancement to Archi").
 
 Think about what's being said here - you expect a single individual to develop enterprise-level features for free, while a commercial company, with its team of paid developers, charges for the same functionality, just so you or your company can cut costs. If this is not good enough then you should consider paying for, and using, commercial tool X, Y or Z.
+
+## End note
+I shouldn't have to post the above. It should be obvious that _one person working for free on open source software owes you nothing_.
