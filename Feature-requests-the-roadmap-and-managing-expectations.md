@@ -14,6 +14,9 @@ And so what about the roadmap? Well, there is no defined roadmap other than what
 - Bug fixes
 - Maintenance
 
+## "But commercial tool X, Y or Z has got this feature!"
+This is a common tactic to try and get a feature implemented. Think about what's being said here - you expect a single individual to develop enterprise-level features for free, while a commercial company, with its team of paid developers, charges for the same functionality, just so you or your company can cut costs.
+
 ## But what about my feature request?
 There are several feature requests in the [Issue Tracker](https://github.com/archimatetool/archi/issues). Given the above, it's unlikely that some of those feature requests will be implemented, unless someone else is willing to do so and submit a pull request.
 
