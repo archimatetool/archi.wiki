@@ -31,4 +31,4 @@ This is a common tactic to try and get a feature implemented (usually with a qua
 Think about what's being said here - you expect a single individual to develop enterprise-level features for free, while a commercial company, with its team of paid developers, charges for the same functionality, just so you or your company can cut costs. If this is not good enough then you should consider paying for, and using, commercial tool X, Y or Z.
 
 ## End note
-I shouldn't have to post the above. It should be obvious that _one person working for free on open source software owes you nothing_.
+I shouldn't have to write the above. It should be obvious that _one person working for free on open source software owes you nothing_.
