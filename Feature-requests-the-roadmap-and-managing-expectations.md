@@ -26,4 +26,4 @@ There are several feature requests in the [Issue Tracker](https://github.com/arc
 Please note that replies to feature requests in the issue tracker along the lines of "Any update on this?" or "Our stakeholders need this feature now!" will be responded to with a link to this wiki page.
 
 ## But commercial tool X, Y or Z has got this feature!
-Think about what's being said here - you expect a single individual to develop enterprise-level features for free, while a commercial company, with its team of paid developers, charges for the same functionality, just so you or your company can cut costs. If commercial tool X, Y or Z has got this feature then use commercial tool X, Y or Z.
+Think about what's being said here - you expect a single individual to develop enterprise-level features for free, while a commercial company, with its team of paid developers, charges for the same functionality, just so you or your company can cut costs. If commercial tool X, Y or Z has this feature and Archi doesn't, then use commercial tool X, Y or Z!
