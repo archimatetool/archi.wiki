@@ -1,3 +1,5 @@
+### Contents
+
 Using Archi
 * [Label Expressions](Label-Expressions)
 * [Archi Command Line Interface](Archi-Command-Line-Interface)
