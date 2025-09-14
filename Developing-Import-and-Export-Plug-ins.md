@@ -9,19 +9,19 @@ You can copy this plug-in but you need to rename the project name in the `.proje
 These are simple examples meant to get you started. Other examples of import and export can be found in Archi's [CSV](https://github.com/archimatetool/archi/tree/master/com.archimatetool.csv) and [Exchange Format](https://github.com/archimatetool/archi/tree/master/org.opengroup.archimate.xmlexchange) bundles.
 
 
-## Deploying the Plug-in
+## Deploying a Plug-in
 
-The instructions given so far show you how to develop and run the plug-in from within Eclipse as a developer. The end-user will need to deploy your plug-in in their Archi installation separately in their "plugins" folder. You will therefore need to:
+The end-user will need to deploy a plug-in in their Archi installation separately in their "dropins" folder. You will need to:
 
 1. Export the plug-in as a jar file from Eclipse (File -> Export -> Deployable plug-ins and fragments)
 2. Make the plug-in jar available to Archi users
 
-The Archi user will need to:
+The end user will need to:
 
 1. Close Archi if it is open
-2. Copy the plug-in to the Archi's "dropins" folder (if this does not exist you will need to create it)
+2. Copy the plug-in to Archi's "dropins" folder (if this does not exist you will need to create it)
 3. Relaunch Archi
-4. After relaunching Archi, the new export or import menu will be available in Archi.
+4. After relaunching Archi, the plug-in will be available in Archi.
 
 Note:
 
