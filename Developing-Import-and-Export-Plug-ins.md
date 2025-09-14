@@ -11,10 +11,10 @@ These are simple examples meant to get you started. Other examples of import and
 
 ## Deploying a Plug-in
 
-The end-user will need to deploy a plug-in in their Archi installation separately in their "dropins" folder. You will need to:
+The end-user will need to deploy the plug-in in their Archi installation in their "dropins" folder. You will need to:
 
 1. Export the plug-in as a jar file from Eclipse (File -> Export -> Deployable plug-ins and fragments)
-2. Make the plug-in jar available to Archi users
+2. Make the plug-in jar(s) available to Archi users
 
 The end user will need to:
 
