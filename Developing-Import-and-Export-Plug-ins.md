@@ -4,7 +4,7 @@ To create a plug-in for Archi that allows you to export or import certain file t
 
 There are two example classes, `MyExporter.java` and `MyImporter.java` that illustrate how to achieve this.
 
-You can copy this plug-in but you need to rename the project name in the `.project` file and rename the bundles and other namespaces in the project to match yours. 
+You can copy this plug-in but you need to rename the project name in the `.project` file and rename the bundles, namespaces and packages in the files `plugin.xml` and `MANIFEST.MF` to match yours.
 
 
 ## Deploying the Plug-in
