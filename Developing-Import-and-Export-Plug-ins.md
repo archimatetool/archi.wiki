@@ -2,7 +2,7 @@
 
 To create a plug-in for Archi that allows you to export or import certain file types into or out of Archi take a look at the example plug-in, `com.archimatetool.importexportexample` in the source code [here](https://github.com/archimatetool/archi/tree/master/other/com.archimatetool.importexportexample).
 
-You can copy this plug-in but you need to rename the project name in the `.project` file and rename the bundles, namespaces in the files `plugin.xml` and `MANIFEST.MF` and rename the example Java classes and packages to match yours.
+You can copy this plug-in but you'll need to rename the project name in the `.project` file and rename the bundles, namespaces in the files `plugin.xml` and `MANIFEST.MF`, and rename the example Java classes and packages to match yours.
 
 These are simple examples meant to get you started. Other examples of import and export can be found in Archi's [CSV](https://github.com/archimatetool/archi/tree/master/com.archimatetool.csv) and [Exchange Format](https://github.com/archimatetool/archi/tree/master/org.opengroup.archimate.xmlexchange) bundles.
 
@@ -23,14 +23,14 @@ The end user will need to:
 
 Note:
 
-The default "dropins" folder is located in the following places:
+The default "dropins" folder is located in the following file locations:
 
 ```
 Windows: ~/AppData/Roaming/Archi/dropins
 Mac: ~/Library/Application Support/Archi/dropins
 Linux: ~/.archi/dropins
 
-("~" denotes the home directory.)
+("~" is the user's home directory)
 ```
 
 Or you can manually create a "dropins" folder alongside the Archi installation's "plugins" folder.
