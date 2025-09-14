@@ -6,6 +6,8 @@ There are two example classes, `MyExporter.java` and `MyImporter.java` that illu
 
 You can copy this plug-in but you need to rename the project name in the `.project` file and rename the bundles, namespaces and packages in the files `plugin.xml` and `MANIFEST.MF` to match yours.
 
+These are simple examples meant to get you started. Other examples of import and export can be found in Archi's [CSV](https://github.com/archimatetool/archi/tree/master/com.archimatetool.csv) and [Exchange Format](https://github.com/archimatetool/archi/tree/master/org.opengroup.archimate.xmlexchange) bundles.
+
 
 ## Deploying the Plug-in
 
