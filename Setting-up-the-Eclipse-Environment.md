@@ -12,7 +12,7 @@ Download the Eclipse IDE from [Eclipse Downloads](https://www.eclipse.org/downlo
 The variety of Eclipse packages available can be confusing. You need a package that supports both Java and RCP (Rich Client Platform) development. If you're not sure, choose the Eclipse for RCP and RAP Developers package.
 
 > [!TIP]
-I find that the Eclipse packages linked above are not really suited to my needs. I download the basic [Eclipse SDK](https://download.eclipse.org/eclipse/downloads/drops4/R-4.34-202411201800/) and manually add the Git and EMF SDK plug-ins as described below.
+I find that the Eclipse packages linked above are not really suited to my needs. I download the basic [Eclipse SDK](https://download.eclipse.org/eclipse/downloads/) and manually add the Git and EMF SDK plug-ins as described below.
 
 ## Setting up Eclipse
 * Extract the Eclipse IDE files somewhere on your development machine. This will create an "eclipse" folder (Or an "Eclipse" app on Mac)
