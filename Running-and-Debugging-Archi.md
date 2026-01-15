@@ -25,10 +25,6 @@ To Run/Debug Archi from Eclipse:
 
 Note - each time that you run Archi from the "Launch an Eclipse Application in Debug mode" link in the `archi.product` file it will reset any customisations that you might have made in the Debug/Run Configuration. If you have manually added other plug-ins or fragments to the Debug/Run Configuration they will be removed. To fix this, once you have run Archi from the `archi.product file`, edit and customise the Debug/Run Configuration and, thereafter, run it from the Eclipse toolbar or Run menu.
 
-## Other Settings
-
-To simulate 200% scaling on a non Hi-DPI monitor use the program argument `-Dswt.autoScale=200` on Windows and set the environment setting `GDK_SCALE=2` on Linux.
-
 ## Run/Debug Archi on Mac in dark mode
 
 If you're launching Archi from Eclipse and have macOS set to dark mode, Archi's UI will not render properly. This is because there is no `Info.plist` file with the setting `NSRequiresAquaSystemAppearance` set to true. To fix this problem, you need to have a runtime binary of Archi installed on your system and to edit the Launch configuration and add an environment variable.
