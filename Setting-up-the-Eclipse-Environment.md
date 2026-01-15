@@ -24,7 +24,7 @@ I find that the Eclipse packages linked above are not really suited to my needs.
 > [!IMPORTANT]
 > Ensure that you set Eclipse to use the JDK installed on your system, otherwise you won't be able to debug Java code. Set this up in Preferences, Java, Installed JREs and add the JDK.
 > 
-> **Note - Archi is targeted for JDK 17.**
+> **Note - Archi is targeted for JDK 21.**
 
 ## Adding additional plug-ins (manual setup)
 You might want to set up your Eclipse installation with more Eclipse plug-ins. Some Eclipse packages don't include Git or EMF SDK integration. If this is the case you can add more plug-ins to your Eclipse IDE.
@@ -32,7 +32,7 @@ You might want to set up your Eclipse installation with more Eclipse plug-ins. S
 You can add these plug-ins from within Eclipse itself:
 
 1. Choose Help-->Install New Software... to invoke the wizard
-2. In the "Work with" combo box select `2024-12 - https://download.eclipse.org/releases/2024-12` (this date might be different)
+2. In the "Work with" combo box select `2025-12 - https://download.eclipse.org/releases/2024-15` (this date might be different)
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
 ![2019-09](https://user-images.githubusercontent.com/600504/65391683-e7162600-dd63-11e9-9594-e3213f01e841.png)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
