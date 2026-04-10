@@ -17,7 +17,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run an application: **[No Application] - Headless Mode**
 
 ### Arguments
-* VM Arguments: On later versions of GEF/Darw2d Add `-Ddraw2d.enableAutoscale=false` if testing locally on Windows and a display with scaling > 100%
+* VM Arguments: On later versions of GEF/Draw2d Add `-Ddraw2d.enableAutoscale=false` if testing locally on Windows and a display with scaling > 100%
 * On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
 
 ### Plug-ins
