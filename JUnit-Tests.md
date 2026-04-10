@@ -17,7 +17,7 @@ Important settings for each tab (if a setting is not shown below, it is optional
 * Run an application: **[No Application] - Headless Mode**
 
 ### Arguments
-* VM Arguments: Add `-Xshare:off -XX:+EnableDynamicAgentLoading` to suppress warnings when using Mockito (see [this](https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3)) (This is not needed since 2025-12-29 as we don't use Mockito since then)
+* VM Arguments: On later versions of GEF/Darw2d Add `-Ddraw2d.enableAutoscale=false` if testing locally on Windows and a display with scaling > 100%
 * On Mac `Use the -XstartOnFirstThread argument when launching` has to be **on**
 
 ### Plug-ins
