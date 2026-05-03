@@ -8,6 +8,11 @@ If your planned contribution is to provide a new feature please present it by op
 
 > **If you submit a Pull Request without prior discussion it will be rejected.**
 
+### LLM / AI Policy
+No LLMs for issues.
+
+If you have used a LLM to create a Pull Request please say so. We value contributors who understand the code rather then AI generated contributions, although it may help.
+
 ### Contribution Overview
 
 If it is agreed to proceed and you then create a Pull Request please choose the **"Draft"** option. It can be converted to a normal Pull Request later after agreement and review
