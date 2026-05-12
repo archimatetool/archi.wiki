@@ -60,7 +60,7 @@ $ git commit -a
 $ git push origin myfeature
 # Pushes the changes from your local repo, branch "myfeature" too your forked repo, branch myfeature
 ```
-After you have pushed your changes to your forked repo on github, visit [Archi at GitHub](https://github.com/Phillipus/archi) and create a Draft Pull Request from your recently pushed branch.
+After you have pushed your changes to your forked repo on github, create a Draft Pull Request from your recently pushed branch.
 
 Please try to describe in as much detail as possible what the Draft Pull Request is for - does it fix a bug? Does it fulfil a feature request? 
 
