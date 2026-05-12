@@ -70,6 +70,18 @@ $ git -D myfeature
 $ git checkout master
 ```
 
+### Code Style
+- Use spaces instead of tabs with a tab size of 4. If you use Eclipse this can be set in Eclipse preferences under `Java -> Code Style - Formatter -> Edit... -> Indentation -> Tab Policy` 
+- Use full opening and closing braces in `if/else` blocks:
+    ```java
+    if(conditon) {
+        doThis();
+    }
+    else {
+        doThat();
+    }
+    ```
+
 ### Additional Notes
 
 - The default branch for Archi is the "master" branch. We use a partial implementation of the "Git Flow" method, using feature and release branches. Please see [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for an explanation of the Git Flow methodology
