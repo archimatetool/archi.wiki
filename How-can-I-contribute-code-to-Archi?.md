@@ -2,10 +2,13 @@
 
 If your planned contribution is to provide a new feature please present it by opening a new issue. This way we can discuss how, or if, it will fit into the roadmap. It may be that the feature will fit into another proposal or is dependent on some other feature or fix.
 
-### LLM / AI Policy
-No LLMs for issues.
+### Testing
+Have you tested your PR? Have you provided JUnit tests that prove the PR works?
 
-If you have used a LLM to create a Pull Request please make this clear. We value contributors who understand the code rather then AI generated contributions, although it may help.
+### LLM / AI Policy
+No LLMs for Issues.
+
+If you have used a LLM to create a Pull Request please make this clear in the description of the PR. We value contributors who understand the code rather then submitting AI generated contributions that no-one understands. AI can be useful in crafting a PR but not in blindly creating one.
 
 ### Contribution Overview
 
