@@ -90,4 +90,4 @@ $ git checkout master
 - The default branch for Archi is the "master" branch. We use a partial implementation of the "Git Flow" method, using feature and release branches. Please see [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) for an explanation of the Git Flow methodology
 - Git commit messages should be short and to the point. See [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) and search on Google for best practice. We can't always get this 100% right, but we can try.
 - Make sure that your pull request branch is rebased onto the latest upstream `master` branch.
-- Unless there's a good reason to have more than one commit in a PR quash all intermediary commits into one commit.
+- Unless there's a good reason to have more than one commit in a PR squash all commits into one commit.
