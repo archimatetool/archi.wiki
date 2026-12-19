@@ -32,7 +32,7 @@ You might want to set up your Eclipse installation with more Eclipse plug-ins. S
 You can add these plug-ins from within Eclipse itself:
 
 1. Choose Help-->Install New Software... to invoke the wizard
-2. In the "Work with" combo box select `2026-06 - https://download.eclipse.org/releases/2026-06` (this date might be different)
+2. In the "Work with" combo box select `2026-09 - https://download.eclipse.org/releases/2026-09` (this date might be different)
 3. Wait for the dialog list to populate (You will see a "Pending..." message. Sometimes this can take a long time...)
 4. From the list under "Collaboration" select "Git integration for Eclipse"
 5. From the list under "Modeling" select "EMF - Eclipse Modeling Framework SDK"
